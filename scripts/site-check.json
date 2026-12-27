@@ -1,6 +1,7 @@
 {
   "search": {
-    "ch-01-a-brief-history-of-classical-mechanics": true
+    "ch-01-a-brief-history-of-classical-mechanics": true,
+    "sources": false
   },
   "maxWebBytes": 20000000,
   "maxExportBytes": 1000000
