@@ -377,7 +377,7 @@ Comparison of the relative merits of using a non-inertial frame versus an inerti
 :::{figure} ../images/lt-21209-10.8.2.png
 :label: fig-12-8-2
 :enumerator: 12.8.2
-:alt: Figure
+:alt: A spring pendulum hangs at angle θ from the vertical. Its support accelerates upward and its length varies as the spring stretches.
 :::
 
 ### Inertial frame
@@ -481,7 +481,7 @@ Both $L_{fulcrum}$ and $H_{fulcrum}$ are time independent and thus the fulcrum H
 :::{figure} ../images/lt-21210-10.8.3.png
 :label: fig-12-8-3
 :enumerator: 12.8.3
-:alt: Figure
+:alt: The liquid surface rises away from the rotation axis. At a surface point the diagram resolves the normal force into vertical and radial components.
 :::
 
 Find the shape of the surface of liquid in a bucket that rotates with angular speed $\omega$ as shown in the adjacent figure. Assume that the liquid is at rest in the frame of the bucket. Therefore, in the coordinate system rotating with the bucket of liquid, the centrifugal force is important whereas the Coriolis, translational, and transverse forces are zero. The external force

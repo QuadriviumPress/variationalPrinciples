@@ -1582,7 +1582,7 @@ $$
       :::{figure} ../images/lt-21162-6.w.1.png
       :label: fig-6-E-1
       :enumerator: 6.E.1
-      :alt: Figure
+      :alt: A double pendulum has masses at the joint and the free end. Each link angle is measured from the vertical.
       :::
 
 8. Consider the system shown in the figure which consists of a mass
@@ -1616,7 +1616,7 @@ $$
       :::{figure} ../images/lt-21163-6.w.2.png
       :label: fig-6-E-2
       :enumerator: 6.E.2
-      :alt: Figure
+      :alt: A spring pulls a horizontal slider connected by a rigid link to a mass constrained to move vertically.
       :::
 
 9. Consider a pendulum, with mass
@@ -1668,7 +1668,7 @@ $$
        :::{figure} ../images/lt-21360-6.e.1.png
        :label: fig-6-E-3
        :enumerator: 6.E.3
-       :alt: Figure
+       :alt: A rod hangs from a string. The diagram shows both angles from vertical, the weight at the rod’s center and a horizontal force at its tip.
        :::
 
 ## 6.S: Lagrangian Dynamics (Summary)

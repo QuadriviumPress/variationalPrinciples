@@ -1145,7 +1145,7 @@ Consider a point $P(x_1, x_2, x_3) = P(3, 4, 5)$ in the unprimed coordinate syst
 :::{figure} ../images/lt-23021-d1.png
 :label: fig-19-5-1
 :enumerator: 19.5.1
-:alt: Figure
+:alt: The primed axes are rotated 60 degrees about the common first axis. The point P lies in the plane of the other two axes.
 :::
 
 Thus the rotation matrix is

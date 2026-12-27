@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import html as html_lib
+import json
 import re
 from pathlib import Path
 from urllib.parse import urljoin, urlparse, unquote
@@ -117,6 +118,9 @@ def figure_enumerator(caption: str) -> tuple[str, str]:
 
 def figure_label(enum: str) -> str:
     return "fig-" + enum.replace(".", "-")
+
+
+FIGURE_ALT = json.loads(Path(__file__).with_name("figure-alt.json").read_text(encoding="utf-8"))
 
 
 def alt_text(caption: str, fallback: str) -> str:
@@ -491,14 +495,15 @@ class HtmlToMyst:
         if not body and not title:
             return ""
 
-        # Four colons so nested figures (which use three) still close cleanly.
-        head = f"::::{{admonition}} {title}" if title else "::::{note}"
+        # A nested list-table already uses four colons.
+        fence = ":::::" if "::::{list-table}" in body else "::::"
+        head = fence + (f"{{admonition}} {title}" if title else "{note}")
         lines = [head]
         if title:
             lines.append(f":class: {kind}")
         lines.append("")
         lines.append(body)
-        lines.append("::::")
+        lines.append(fence)
         return "\n".join(lines)
 
     def _figure(self, node: Tag) -> str:
@@ -523,7 +528,8 @@ class HtmlToMyst:
             lines.append(":enumerated: false")
         # LibreTexts alt text is just the source filename; the caption is a far
         # better description for anyone using a screen reader.
-        lines.append(f":alt: {alt_text(caption_text, alt)}")
+        description = FIGURE_ALT.get(Path(path).name) or alt_text(caption_text, alt)
+        lines.append(f":alt: {description}")
         if caption_text:
             lines.append("")
             lines.append(caption_text)
@@ -546,7 +552,7 @@ class HtmlToMyst:
         return (
             f":::{{figure}} {path}\n"
             f":enumerated: false\n"
-            f":alt: {alt_text('', alt)}\n:::"
+            f":alt: {FIGURE_ALT.get(Path(path).name) or alt_text('', alt)}\n:::"
         )
 
     # LibreTexts ships an instructional first table in every glossary, with a

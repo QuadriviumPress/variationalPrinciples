@@ -912,7 +912,7 @@ Consider the following two possible scenarios for motion of a flexible, heavy, f
 :::{figure} ../images/lt-21606-9.7.1.png
 :label: fig-8-7-1
 :enumerator: 8.7.1
-:alt: Figure
+:alt: A chain hangs in a U with one end fixed and the other a distance y lower. The two straight lengths add to L.
 :::
 
 The folded chain of length $L$ and mass-per-unit-length $\mu =\frac{M}{L}$ hangs vertically downwards in a gravitational field $g$ with both ends held initially at the same height. The fixed end is attached to a fixed support while the free end of the chain is dropped at time $t=0$ with the free end at the same height and adjacent to the fixed end. Let $y$ be the distance the falling free end is below the fixed end. Using an idealized one-dimensional assumption, the Lagrangian $\mathcal{L}$ is given by
@@ -977,7 +977,7 @@ The unusual feature of variable mass problems, such as the folded chain problem,
 :::{figure} ../images/lt-21607-9.7.2.png
 :label: fig-8-7-2
 :enumerator: 8.7.2
-:alt: Figure
+:alt: A chain lies in a heap on a table with a vertical length y hanging through an opening.
 :::
 
 The "falling chain", scenario assumes that one end of the chain is hanging down through a hole in a frictionless, smooth, rigid, horizontal table, with the stationary partition of the chain lying on the frictionless table surrounding the hole. The falling section of this chain is being pulled out of the stationary pile by the hanging partition. The analysis for the problem of the falling chain behaves differently from the folded chain. For the "falling- chain" let $y$ be the falling distance of the lower end of the chain measured with respect to the table top. The Lagrangian and Hamiltonian are given by 
@@ -1112,7 +1112,7 @@ d) The Hamiltonian is not conserved and does not equal the mechanical total ener
 :::{figure} ../images/lt-21608-8.e.1.png
 :label: fig-8-E-1
 :enumerator: 8.E.1
-:alt: Figure
+:alt: A spring runs parallel to an inclined plane from a fixed upper support to a sliding block of mass m.
 :::
 
 12. . A fly-ball governor comprises two masses $m$ connected by 4 hinged arms of length $l$ to a vertical shaft and to a mass $M$ which can slide up or down the shaft without friction in a uniform vertical gravitational field as shown in the figure The assembly is constrained to rotate around the axis of the vertical shaft with same angular velocity as that of the vertical shaft. Neglect the mass of the arms, air friction, and assume that the mass $M$ has a negligible moment of inertia. Assume that the whole system is constrained to rotate with a constant angular velocity $\omega _{0}$.
@@ -1132,7 +1132,7 @@ d) The Hamiltonian is not conserved and does not equal the mechanical total ener
 :::{figure} ../images/lt-21612-8.e.2.png
 :label: fig-8-E-2
 :enumerator: 8.E.2
-:alt: Figure
+:alt: Four links form a diamond around a rotating vertical shaft. Two masses move outward as the lower collar rises.
 :::
 
 13. A rigid straight, frictionless, massless, rod rotates about the $z$ axis at an angular velocity $\dot{\theta}$. A mass $m$ slides along the frictionless rod and is attached to the rod by a massless spring of spring constant $\kappa$.
@@ -1150,7 +1150,7 @@ d) The Hamiltonian is not conserved and does not equal the mechanical total ener
 :::{figure} ../images/lt-21609-8.e.3.png
 :label: fig-8-E-3
 :enumerator: 8.E.3
-:alt: Figure
+:alt: A mass slides along a horizontal rod rotating about a vertical axis. A spring connects it to the axis.
 :::
 
 14. A thin uniform rod of length $2L$ and mass $M$ is suspended from a massless string of length $l$ tied to a nail. Initially the rod hangs vertically. A weak horizontal force $F$ is applied to the rod’s free end.
@@ -1164,7 +1164,7 @@ d) The Hamiltonian is not conserved and does not equal the mechanical total ener
 :::{figure} ../images/lt-21610-8.e.4.png
 :label: fig-8-E-4
 :enumerator: 8.E.4
-:alt: Figure
+:alt: A string supports one end of a tilted rod. Gravity acts at its center and a horizontal force acts at its free end.
 :::
 
 15. A uniform ladder of mass $M$ and length $2L$ is leaning against a frictionless vertical wall with its feet on a frictionless horizontal floor. Initially the stationary ladder is released at an angle $\theta _{0}=60^{\circ }$ to the floor. Assume that gravitation field $g=9.81m/s^{2}$ acts vertically downward and that the moment of inertia of the ladder about its midpoint is $I=\frac{1}{3}ML^{2}$.
@@ -1182,7 +1182,7 @@ d) The Hamiltonian is not conserved and does not equal the mechanical total ener
 :::{figure} ../images/lt-21611-8.e.5.png
 :label: fig-8-E-5
 :enumerator: 8.E.5
-:alt: Figure
+:alt: A ladder leans against a vertical wall. Each half has length L, and the diagram marks the midpoint and angle with the floor.
 :::
 
 16. The classical mechanics exam induces Jacob to try his hand at bungee jumping. Assume Jacob’s mass $m$ is suspended in a gravitational field by the bungee of unstretched length $b$ and spring constant $k$. Besides the longitudinal oscillations due to the bungee jump, Jacob also swings with plane pendulum motion in a vertical plane. Use polar coordinates $r,\phi$, neglect air drag, and assume that the bungee always is under tension.

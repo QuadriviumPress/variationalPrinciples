@@ -1624,7 +1624,7 @@ Thus the impulsive torque $\mathbf{T}$ equals the change in angular momentum $\D
 :::{figure} ../images/lt-21306-3.12.9.png
 :label: fig-2-12-8
 :enumerator: 2.12.8
-:alt: Figure
+:alt: A ball strikes a vertical bat below its center of mass. Distances are marked from the pivot to the center and the impact point.
 :::
 
 When an impulsive force $P$ strikes a bat of mass $M$ at a distance $\mathbf{s}$ from the center of mass, then both the linear momentum of the center of mass, and angular momenta about the center of mass, of the bat are changed. Assume that the ball strikes the bat with an impulsive force $P = \Delta p ^{ball}$ perpendicular to the symmetry axis of the bat at the strike point $S$ which is a distance $s$ from the center of mass of the bat. The translational impulse given to the bat equals the change in linear momentum of the ball as given by Equation [2.136](#eq-2-136) coupled with the conservation of linear momentum
@@ -2274,7 +2274,7 @@ $$
 :::{figure} ../images/lt-21310-3.e.1.png
 :label: fig-2-E-1
 :enumerator: 2.E.1
-:alt: Figure
+:alt: Two equal masses hang from arms sloping down on either side of a peg balanced on a pointed support.
 :::
 
 1. Find an expression for the potential energy of the teeter toy as a function of $\theta$ when the teeter toy is cocked at an angle $\theta$ about the pivot point. For simplicity, consider only rocking motion in the vertical plane.
@@ -2371,7 +2371,7 @@ $$
 :::{figure} ../images/lt-21109-2.e.1.png
 :label: fig-2-E-2
 :enumerator: 2.E.2
-:alt: Figure
+:alt: A cylinder rolls down an incline. The diagram marks its center, rotation angle and horizontal and vertical coordinates.
 :::
 
 14. If the gravitational field vector is independent of the radial distance within a sphere, find the function describing the mass density $\rho (r)$ of the sphere.

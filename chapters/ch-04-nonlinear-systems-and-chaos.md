@@ -230,7 +230,7 @@ The limit cycle is unusual in that the periodic motion tends asymptotically to t
 :::{figure} ../images/lt-21128-4.4.1.png
 :label: fig-4-4-1
 :enumerator: 4.4.1
-:alt: The Poincaré-Bendixson theorem allows the following three scenarios for two-dimensional autonomous systems. (1) Closed paths as illustrated by the undamped harmonic oscillator. (2) Terminate at an equilibrium point as t\rightarrow \infty, as illustrated by the damped harmonic oscillator, and (3) …
+:alt: Three phase portraits show a closed path, a spiral approaching a fixed point and trajectories approaching a limit cycle.
 
 The Poincaré-Bendixson theorem allows the following three scenarios for two-dimensional autonomous systems. (1) Closed paths as illustrated by the undamped harmonic oscillator. (2) Terminate at an equilibrium point as $t\rightarrow \infty$, as illustrated by the damped harmonic oscillator, and (3) Tend to a limit cycle as $t\rightarrow \infty$ as illustrated by the van der Pol oscillator.
 :::
@@ -280,7 +280,7 @@ $$
 :::{figure} ../images/lt-21129-4.4.2.png
 :label: fig-4-4-2
 :enumerator: 4.4.2
-:alt: Solutions of the van der Pol system for \mu = 0.2 top row and \mu = 5 bottom row, assuming that \omega^2_0 = 1. The left column shows the time dependence x(t). The right column shows the corresponding (x,\dot{x}) state space plots. **Upper: Weak nonlinearity,** \mu = \mathbf{0.2}; At large times …
+:alt: Weak damping gives nearly sinusoidal motion and an oval limit cycle. Stronger nonlinearity produces sharp jumps and a distorted cycle.
 
 Solutions of the van der Pol system for $\mu = 0.2$ top row and $\mu = 5$ bottom row, assuming that $\omega^2_0 = 1$. The left column shows the time dependence $x(t)$. The right column shows the corresponding $(x,\dot{x})$ state space plots. **Upper: Weak nonlinearity,** $\mu = \mathbf{0.2}$; At large times the solution tends to one limit cycle for initial values inside or outside the limit cycle attractor. The amplitude $x(t)$ for two initial conditions approaches an approximately harmonic oscillation. **Lower: Strong nonlinearity,** $\mathbf{\mu} = \mathbf{5}$; Solutions approach a common limit cycle attractor for initial values inside or outside the limit cycle attractor while the amplitude $x(t)$ approaches a common approximate square-wave oscillation.
 :::
@@ -407,7 +407,7 @@ This solution is identical to that for the harmonically-driven, linearly-damped,
 :::{figure} ../images/lt-21133-4.5.1.png
 :label: fig-4-5-1
 :enumerator: 4.5.1
-:alt: Motion of the driven damped pendulum for drive strengths of \gamma = 0.2, \gamma = 0.9, \gamma = 1.05, and \gamma = 1.078. The left side shows the time dependence of the deflection angle \theta with the time axis expressed in dimensionless units \tilde t. The right side shows the corresponding st…
+:alt: Four drive strengths produce progressively more complex oscillations. The phase portraits show loops changing shape and splitting.
 
 Motion of the driven damped pendulum for drive strengths of $\gamma = 0.2$, $\gamma = 0.9$, $\gamma = 1.05$, and $\gamma = 1.078$. The left side shows the time dependence of the deflection angle $\theta$ with the time axis expressed in dimensionless units $\tilde t$. The right side shows the corresponding state-space plots. These plots assume $\tilde \omega = \frac{\omega}{\omega_0} = \frac{2}{3}$, $Q = 2$, and the motion starts with $\theta = \omega = 0$.
 :::
@@ -415,7 +415,7 @@ Motion of the driven damped pendulum for drive strengths of $\gamma = 0.2$, $\ga
 :::{figure} ../images/lt-21130-4.5.2.png
 :label: fig-4-5-2
 :enumerator: 4.5.2
-:alt: The driven damped pendulum assuming that \tilde \omega = \frac{2}{3}, Q = 2, with initial conditions \theta (0) = −\frac{\pi}{2}, \omega (0) = 0. The system exhibits period-two motion for drive strengths of \gamma = 1.078 as shown by the state space diagram for cycles 10 − 20. For \gamma = 1.081 …
+:alt: Two time traces of the driven pendulum are paired with phase portraits showing nearly overlapping passes around each loop.
 
 The driven damped pendulum assuming that $\tilde \omega = \frac{2}{3}$, $Q = 2$, with initial conditions $\theta (0) = −\frac{\pi}{2}$, $\omega (0) = 0$. The system exhibits period-two motion for drive strengths of $\gamma = 1.078$ as shown by the state space diagram for cycles $10 − 20$. For $\gamma = 1.081$ the system exhibits period-four motion shown for cycles $10 − 30$.
 :::
@@ -486,7 +486,7 @@ It was shown that for $\gamma >1.05$ the transient solution causes the pendulum 
 :::{figure} ../images/lt-21131-4.5.3.png
 :label: fig-4-5-3
 :enumerator: 4.5.3
-:alt: Rolling motion for the driven damped plane pendulum for \gamma = 1.4. (a) The time dependence of angle \theta (t) increases by 2\pi per drive period whereas (b) the angular velocity \omega (t) exhibits periodicity. (c) The state space plot for rolling motion is shown with the origin shifted by 2\…
+:alt: The angle decreases through repeated full turns with a periodic ripple. The angular velocity oscillates as the pendulum rolls.
 
 Rolling motion for the driven damped plane pendulum for $\gamma = 1.4$. (a) The time dependence of angle $\theta (t)$ increases by $2\pi$ per drive period whereas (b) the angular velocity $\omega (t)$ exhibits periodicity. (c) The state space plot for rolling motion is shown with the origin shifted by $2\pi$ per revolution to keep the plot within the bounds $−\pi < \theta < +\pi$
 :::
@@ -535,7 +535,7 @@ Systems for which the Lyapunov exponent $\lambda <0$ (negative), converge expone
 :::{figure} ../images/lt-16381-lyapunovcoeff.jpg
 :label: fig-4-6-1
 :enumerator: 4.6.1
-:alt: Lyapunov plots of \Delta \theta versus time for two initial starting points differing by \Delta \theta_0 = 0.001 rads. The parameters are Q = 2, and F(t) = F_D \sin( \frac{2}{3}t), and \Delta t = 0.04 s. The Lyapunov exponent for F_D = 0.5 which is drawn as a dashed line, is convergent with \lamb…
+:alt: The separation of nearby trajectories decays in one logarithmic plot and initially grows before leveling off in the other.
 
 Lyapunov plots of $\Delta \theta$ versus time for two initial starting points differing by $\Delta \theta_0 = 0.001$ $rads$. The parameters are $Q = 2$, and $F(t) = F_D \sin( \frac{2}{3}t)$, and $\Delta t = 0.04$ $s$. The Lyapunov exponent for $F_D = 0.5$ which is drawn as a dashed line, is convergent with $\lambda = −0.251$. For $F_D = 1.2$ the exponent is divergent as indicated by the dashed line which as a slope of $\lambda = 0.1538$. These calculations were performed using the Runge-Kutta method by E. Shah, (Private communication)
 :::
@@ -567,7 +567,7 @@ State-space plots are very useful for characterizing periodic motion, but they b
 :::{figure} ../images/lt-16383-poincareplots.jpg
 :label: fig-4-6-3
 :enumerator: 4.6.3
-:alt: Three Poincaré section plots for the harmonically-driven, linearly-damped, pendulum for various initial conditions with F_D = 1.2, \tilde\omega = \frac{2}{3}, and \Delta t = \frac{\pi}{100}. These calculations used the Runge-Kutta method and were performed for 6000 cycles by E. Shah (Private comm…
+:alt: Three Poincaré sections show sampled points tracing folded bands with different concentrations along the curves.
 
 Three Poincaré section plots for the harmonically-driven, linearly-damped, pendulum for various initial conditions with $F_D = 1.2$, $\tilde\omega = \frac{2}{3}$, and $\Delta t = \frac{\pi}{100}$. These calculations used the Runge-Kutta method and were performed for 6000 cycles by E. Shah (Private communication).
 :::
@@ -727,7 +727,7 @@ $$
    :::{figure} ../images/lt-21313-4.w.1.png
    :label: fig-4-E-1
    :enumerator: 4.E.1
-   :alt: Figure
+   :alt: Moving a mass sideways from between two vertical springs stretches both springs into a symmetric V.
    :::
 
    If each spring is stretched a distance $d$ to attach the mass at the equilibrium position the mass is subject to two equal and oppositely directed forces of magnitude $\kappa d$. Ignore gravity. Show that the potential in which the mass moves is approximately

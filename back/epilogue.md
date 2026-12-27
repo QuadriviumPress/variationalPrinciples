@@ -10,7 +10,7 @@ This book has introduced powerful analytical methods in physics that are based o
 
 :::{figure} ../images/lt-22960-0.2n.png
 :enumerated: false
-:alt: 1: Philosophical road map of the hierarchy of stages involved in analytical mechanics. Hamilton’s Action Principle is the foundation of analytical mechanics. Stage 1 uses Hamilton’s Principle to derive the Lagrangian and Hamiltonian. Stage 2 uses either the Lagrangian or Hamiltonian to derive the…
+:alt: Hamilton’s principle leads to Hamiltonian and Lagrangian formulations. Both give equations of motion, which require initial conditions to determine a trajectory.
 
 1: Philosophical road map of the hierarchy of stages involved in analytical mechanics. Hamilton’s Action Principle is the foundation of analytical mechanics. Stage 1 uses Hamilton’s Principle to derive the Lagrangian and Hamiltonian. Stage 2 uses either the Lagrangian or Hamiltonian to derive the equations of motion for the system. Stage 3 uses these equations of motion to solve for the actual motion using the assumed initial conditions. The Lagrangian approach can be derived directly based on d’Alembert’s Principle. Newtonian mechanics can be derived directly based on Newton’s Laws of Motion.
 :::

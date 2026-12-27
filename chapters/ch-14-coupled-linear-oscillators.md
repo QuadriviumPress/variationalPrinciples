@@ -1054,7 +1054,7 @@ Note that $\mathbf{T}$ is nondiagonal, whereas $\mathbf{V}$ is diagonal which is
 
 :::{figure} ../images/lt-21232-12.7.4.png
 :enumerated: false
-:alt: Figure
+:alt: Two equal-length pendulum links swing to the same side in one normal mode and to opposite sides in the other.
 :::
 
 The solution of this case is simpler if it is assumed that $L_1 = L_2 = L$ and $m_1 = m_2 = m$. Then
@@ -1534,7 +1534,7 @@ The solutions are:
 The normal modes for the bent triatomic molecule are similar except that the oscillator coupling strength is reduced by the factor $\cos \theta$ where $\theta$ is the bend angle.
 ::::
 
-::::{admonition} Example 14.9.2: Benzene ring
+:::::{admonition} Example 14.9.2: Benzene ring
 :class: example
 
 The benzene ring comprises six carbon atoms bound in a plane hexagonal ring. A classical analog of the benzene ring comprises 6 identical masses $m$ on a frictionless ring bound by 6 identical springs with linear spring constant $K$, as illustrated in the adjacent figure. Consider only the in-plane motion, then the kinetic energy is given by
@@ -1570,7 +1570,7 @@ $$
 :::{figure} ../images/lt-21242-12.9.2.png
 :label: fig-14-9-2
 :enumerator: 14.9.2
-:alt: Figure
+:alt: Six equally spaced masses form a ring. Identical springs connect each mass to its two neighbors.
 :::
 
 The eigenvalues and eigenfunctions are given in the table
@@ -1617,7 +1617,7 @@ $n = 4, 5$: From the figure it can be seen that both of these solutions correspo
 $n = 6$: This vibrational mode has zero energy corresponding to zero restoring force and all six masses moving uniformly in the same direction. This mode corresponds to the rotation of the benzene molecule about the symmetry axis of the ring which usually is taken into account assuming a separate rotational component.
 
 This classical analog of the benzene molecule is interesting because it simultaneously exhibits degenerate normal modes, spurious center of mass oscillation, and a rotational mode.
-::::
+:::::
 
 ## 14.10: Discrete Lattice Chain
 
@@ -1818,7 +1818,7 @@ This implies that the normal modes are quantized with half-wavelengths $\frac{\l
 :::{figure} ../images/lt-21246-12.10.3.png
 :label: fig-14-10-3
 :enumerator: 14.10.3
-:alt: Plots of the maximal vibrational amplitudes a_r for the r^{th} frequency sinusoidal mode, versus distance along the chain, for transverse normal modes of a vibrating discrete lattice with n = 5. Only r = 1, 2, 3, 4, 5, are distinct modes because r = 6 is a null mode. Note that the modes with r = …
+:alt: Six standing-wave modes show increasing numbers of interior nodes as the mode number increases.
 
 Plots of the maximal vibrational amplitudes $a_r$ for the $r^{th}$ frequency sinusoidal mode, versus distance along the chain, for transverse normal modes of a vibrating discrete lattice with $n = 5$. Only $r = 1, 2, 3, 4, 5,$ are distinct modes because $r = 6$ is a null mode. Note that the modes with $r = 7, 8, 9, 10, 11, 12,$ shown dashed, duplicate the locations of the mass displacement given by the lower-order modes.
 :::
@@ -2187,7 +2187,7 @@ $$
 :::{figure} ../images/lt-22555-12.e.1.png
 :label: fig-14-E-1
 :enumerator: 14.E.1
-:alt: Figure
+:alt: Four masses lie on a circle and are connected by springs along the sides of an inscribed square.
 :::
 
 7. Consider the two identical coupled oscillators given on the right in the figure assuming $\kappa_1 = \kappa_2 = \kappa$. Let both oscillators be linearly damped with a damping constant $\beta$. A force $F = F_0 \cos(\omega t)$ is applied to mass $m_1$. Write down the pair of coupled differential equations that describe the motion. Obtain a solution by expressing the differential equations in terms of the normal coordinates. Show that the normal coordinates $\eta_1$ and $\eta_2$ exhibit resonance peaks at the characteristic frequencies $\omega_1$ and $\omega_2$ respectively.
@@ -2195,7 +2195,7 @@ $$
 :::{figure} ../images/lt-22556-12.e.2.png
 :label: fig-14-E-2
 :enumerator: 14.E.2
-:alt: Figure
+:alt: Two identical masses are joined by a coupling spring and attached to opposite walls by identical outer springs.
 :::
 
 8. As shown on the left below the mass $M$ moves horizontally along a frictionless rail. A pendulum is hung from $M$ with a weightless rod of length $b$ with a mass $m$ at its end.
@@ -2210,7 +2210,7 @@ $$
 :::{figure} ../images/lt-22557-12.e.3.png
 :label: fig-14-E-3
 :enumerator: 14.E.3
-:alt: Figure
+:alt: A cart slides horizontally and carries a pendulum. The diagram separates the cart displacement from the bob’s displacement relative to the cart.
 :::
 
 ## 14.S: Coupled linear oscillators (Summary)

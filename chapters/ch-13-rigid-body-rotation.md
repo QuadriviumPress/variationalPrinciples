@@ -850,7 +850,7 @@ where the space-fixed system is identified by unit vectors $(\mathbf{\hat{x}}, \
 :::{figure} ../images/lt-21223-11.13.1.png
 :label: fig-13-13-1
 :enumerator: 13.13.1
-:alt: The z − x − z sequence of rotations \lambda_{\phi} , \lambda_{\theta} , \lambda_{\psi} corresponding to the Eulerian angles (\phi , \theta , \psi ). The first rotation \phi about the space-fixed \mathbf{z} axis (blue) is from the x-axis (blue) to the line of nodes \mathbf{n} (green). The second r…
+:alt: Fixed and rotating axes share an origin. The line of nodes and three arcs mark the successive Euler rotations.
 
 The $z − x − z$ sequence of rotations $\lambda_{\phi} , \lambda_{\theta} , \lambda_{\psi}$ corresponding to the Eulerian angles $(\phi , \theta , \psi )$. The first rotation $\phi$ about the space-fixed $\mathbf{z}$ axis (blue) is from the $x$-axis (blue) to the line of nodes $\mathbf{n}$ (green). The second rotation $\theta$ about the line of nodes (green) is from the space-fixed $z$ axis (blue) to the body-fixed 3-axis (red). The third rotation $\psi$ about the body-fixed 3-axis (red) is from the line of nodes (green) to the body-fixed 1 axis (red).
 :::
@@ -1362,7 +1362,7 @@ $$
 :::{figure} ../images/lt-21276-11.20.2.png
 :label: fig-13-20-2
 :enumerator: 13.20.2
-:alt: Torque-free rotation of symmetric tops; (a) circular flat disk, (b) circular rod. The space-fixed and body-fixed cones are shown by fine lines. The space-fixed axis system is designated by the unit vectors (\hat{\mathbf{x}}, \hat{\mathbf{y}},\hat{\mathbf{z}}) and the body-fixed principal axis sys…
+:alt: The body cone rolls around a space cone aligned with angular momentum. Disk and rod geometries place the axes differently.
 
 Torque-free rotation of symmetric tops; (a) circular flat disk, (b) circular rod. The space-fixed and body-fixed cones are shown by fine lines. The space-fixed axis system is designated by the unit vectors $(\hat{\mathbf{x}}, \hat{\mathbf{y}},\hat{\mathbf{z}})$ and the body-fixed principal axis system by unit vectors $(\hat{\mathbf{1}}, \hat{\mathbf{2}}, \hat{\mathbf{3}})$.
 :::
@@ -2054,7 +2054,7 @@ where $F_1, F_2, F_3$ are the reactive forces acting shown in [Figure 13.24.1](#
 :::{figure} ../images/lt-21284-11.24.1.png
 :label: fig-13-24-1
 :enumerator: 13.24.1
-:alt: Uniform disk rolling on a horizontal plane as viewed in the (a) fixed frame, and (b) rolling disk frame. The space-fixed axis system is (\mathbf{x}, \mathbf{y}, \mathbf{z}), while the moving reference frame (\mathbf{1},\mathbf{2},\mathbf{3}) is centered at the center of mass of the disk with the …
+:alt: Two frames show a tilted disk touching a horizontal plane. Arrows locate the contact forces, weight and rotation axes.
 
 Uniform disk rolling on a horizontal plane as viewed in the (a) fixed frame, and (b) rolling disk frame. The space-fixed axis system is $(\mathbf{x}, \mathbf{y}, \mathbf{z})$, while the moving reference frame $(\mathbf{1},\mathbf{2},\mathbf{3})$ is centered at the center of mass of the disk with the $\mathbf{1}, \mathbf{2}$ axes in the plane of the disk. The disk is rotating with a uniform angular velocity $\dot{\psi}$ about the $\mathbf{3}$ axis and rolling in the direction that is at an angle $\phi$ relative to the $x$ axis.
 :::
@@ -2218,7 +2218,7 @@ Estimate the size of these forces for the front wheel of your car traveling at $
 :::{figure} ../images/lt-21286-11.25.2.png
 :label: fig-13-25-2
 :enumerator: 13.25.2
-:alt: Forward two-and-a-half somersaults with two twists demonstrates unequivocally that a diver can initiate continuous twisting in midair. In the illustrated maneuver the diver does more than one full somersault before he starts to twist. To maintain the twisting the diver does not have to move his l…
+:alt: Successive positions of a diver show changes in arm placement and body orientation during a twisting somersault.
 
 Forward two-and-a-half somersaults with two twists demonstrates unequivocally that a diver can initiate continuous twisting in midair. In the illustrated maneuver the diver does more than one full somersault before he starts to twist. To maintain the twisting the diver does not have to move his legs.[Fro80]
 :::
@@ -2250,7 +2250,7 @@ The discussion in this chapter has assumed that the rotating body is a rigid bod
 :::{figure} ../images/lt-21830-11.w.2.png
 :label: fig-13-E-1
 :enumerator: 13.E.1
-:alt: Figure
+:alt: Three identical cubes hang from torsion wires attached at a corner, the center of a face and the midpoint of an edge.
 :::
 
 4. A dumbbell comprises two equal point masses $M$ connected by a massless rigid rod of length $2A$ which is constrained to rotate about an axle fixed to the center of the rod at an angle $\theta$ as shown in the figure. The center of the rod is at the origin of the coordinates, the axle along the $z$-axis, and the dumbbell lies in the $x-y$ plane at $t = 0$. The angular velocity $\omega$ is a constant in time and is directed along the $z$ axis.
@@ -2268,7 +2268,7 @@ The discussion in this chapter has assumed that the rotating body is a rigid bod
 :::{figure} ../images/lt-21833-11.w.3.png
 :label: fig-13-E-2
 :enumerator: 13.E.2
-:alt: Figure
+:alt: Two masses sit at opposite ends of a rod through the origin, tilted at angle θ to the rotation axis.
 :::
 
 5. A heavy symmetric top has a mass $m$ with the center of mass a distance $h$ from the fixed point about which it spins and $I_1 = I_2 \neq I_3$. The top is precessing at a steady angular velocity $\Omega$ about the vertical space-fixed $z$ axis. What is the minimum spin $\omega^{\prime}$ about the body-fixed symmetry axis, that is, the 3 axis assuming that the 3 axis is inclined at an angle $\theta = \theta$ with respect to the vertical $z$ axis. Solve the problem at the instant when the $z, x, 3, 1$ axes all are in the same plane as shown in the figure.
@@ -2276,7 +2276,7 @@ The discussion in this chapter has assumed that the rotating body is a rigid bod
 :::{figure} ../images/lt-21832-11.w.4.png
 :label: fig-13-E-3
 :enumerator: 13.E.3
-:alt: Figure
+:alt: The symmetry axis of a spinning top tilts from the vertical while precessing about the vertical axis.
 :::
 
 6. Consider an object with the center of mass is at the origin and inertia tensor, 
@@ -2301,7 +2301,7 @@ $$
 :::{figure} ../images/lt-21831-11.w.5.png
 :label: fig-13-E-4
 :enumerator: 13.E.4
-:alt: Figure
+:alt: A shaded disk at the origin is shown with coordinate axes and a unit vector normal to its face.
 :::
 
 1. Choose a set of principal axes by observation.

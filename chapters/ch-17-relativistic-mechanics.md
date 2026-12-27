@@ -110,7 +110,7 @@ Note that for $v << c$ then $\gamma = 1$ and the Lorentz transformation is ident
 :::{figure} ../images/lt-21268-16.3.2.png
 :label: fig-17-3-2
 :enumerator: 17.3.2
-:alt: The observer and mirror are at rest in the left-hand frame (a). The light beam takes a time \Delta t = \frac{d}{c} to travel to the mirror. In the right-hand frame (b) the source and mirror are traveling at a velocity v relative to the observer. The light travels further in the right-hand frame …
+:alt: Light travels vertically in the clock’s rest frame. In the moving view each leg is a diagonal of a right triangle.
 
 The observer and mirror are at rest in the left-hand frame (a). The light beam takes a time $\Delta t = \frac{d}{c}$ to travel to the mirror. In the right-hand frame (b) the source and mirror are traveling at a velocity $v$ relative to the observer. The light travels further in the right-hand frame of reference (b) than is the stationary frame (a). Since Einstein states that the velocity of light is the same in both frames of reference then the time interval must by larger in frame (b) since the light travels further than in (a).
 :::
@@ -530,7 +530,7 @@ This is invariant to a Lorentz transformation as can be shown by applying the Lo
 :::{figure} ../images/lt-21262-16.5.1.png
 :label: fig-17-5-1
 :enumerator: 17.5.1
-:alt: The light cone in the ct, x_1, x_2 space is defined by the condition \mathbb{X} \cdot \mathbb{X} = c^2t^2 − r^2 = 0 and divides space-time into the forward and backward light cones, with t > 0 and t < 0 respectively; the interiors of the forward and backward light cones are called absolute future…
+:alt: Past and future light cones meet at the observer’s present event. A horizontal plane through it represents simultaneous events.
 
 The light cone in the $ct$, $x_1$, $x_2$ space is defined by the condition $\mathbb{X} \cdot \mathbb{X} = c^2t^2 − r^2 = 0$ and divides space-time into the forward and backward light cones, with $t > 0$ and $t < 0$ respectively; the interiors of the forward and backward light cones are called absolute future and absolute past.
 :::

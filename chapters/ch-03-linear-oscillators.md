@@ -336,7 +336,7 @@ This is the damped sinusoidal oscillation illustrated in [Figure 3.5.1](#fig-3-5
 :::{figure} ../images/lt-21115-3.5.1.png
 :label: fig-3-5-1
 :enumerator: 3.5.1
-:alt: The amplitude-time dependence and state-space diagrams for the free linearly-damped harmonic oscillator. The upper row shows the underdamped system for the case with damping \Gamma = \frac{\omega_0}{5\pi}. The lower row shows the overdamped ( \frac{\Gamma}{ 2} > \omega_0) [solid line] and critica…
+:alt: An underdamped oscillator spirals inward as its oscillations decay. The lower plots show a return to equilibrium without repeated crossings.
 
 The amplitude-time dependence and state-space diagrams for the free linearly-damped harmonic oscillator. The upper row shows the underdamped system for the case with damping $\Gamma = \frac{\omega_0}{5\pi}$. The lower row shows the overdamped $( \frac{\Gamma}{ 2} > \omega_0)$ [solid line] and critically damped $( \frac{\Gamma}{2} = \omega_0)$ [dashed line] in both cases assuming that initially the system is at rest.
 :::
@@ -344,7 +344,7 @@ The amplitude-time dependence and state-space diagrams for the free linearly-dam
 :::{figure} ../images/lt-21114-3.5.2.png
 :label: fig-3-5-2
 :enumerator: 3.5.2
-:alt: Real and imaginary solutions \omega_{\pm} of the damped harmonic oscillator. A phase transition occurs at \Gamma = 2\omega_0. For \Gamma < 2\omega_0 (dashed) the two solutions are complex conjugates and imaginary. For \Gamma > 2\omega_0, (solid), there are two real solutions \omega_+ and \omega_−…
+:alt: The real frequency falls to zero at critical damping. Beyond it two distinct decay rates separate.
 
 Real and imaginary solutions $\omega_{\pm}$ of the damped harmonic oscillator. A phase transition occurs at $\Gamma = 2\omega_0$. For $\Gamma < 2\omega_0$ (dashed) the two solutions are complex conjugates and imaginary. For $\Gamma > 2\omega_0$, (solid), there are two real solutions $\omega_+$ and $\omega_−$ with widely different decay constants where $\omega_+$ dominates the decay at long times.
 :::
@@ -589,7 +589,7 @@ $$
 :::{figure} ../images/lt-21119-3.6.2.png
 :label: fig-3-6-2
 :enumerator: 3.6.2
-:alt: Amplitude versus time, and state space plots of the transient solution (dashed) and total solution (solid) for two cases. The upper row shows the case where the driving frequency \omega = \frac{\omega_1}{5} while the lower row shows the same for the case where the driving frequency \omega = 5\ome…
+:alt: In both rows the transient dies away while the driven motion settles onto a closed loop in phase space.
 
 Amplitude versus time, and state space plots of the transient solution (dashed) and total solution (solid) for two cases. The upper row shows the case where the driving frequency $\omega = \frac{\omega_1}{5}$ while the lower row shows the same for the case where the driving frequency $\omega = 5\omega_1$.
 :::
@@ -810,7 +810,7 @@ Because of the phases involved in this RLC circuit, at resonance the maximum vol
 :::{figure} ../images/lt-21120-3.6.5.png
 :label: fig-3-6-5
 :enumerator: 3.6.5
-:alt: Figure
+:alt: An alternating voltage source drives a single loop containing an inductor, a resistor and a capacitor in series.
 :::
 ::::
 
@@ -1025,7 +1025,7 @@ Analog signal processing and Fourier analysis were the primary tools to analyze 
 :::{figure} ../images/lt-21124-3.10.1.png
 :label: fig-3-10-1
 :enumerator: 3.10.1
-:alt: Response of an *RC* electrical circuit to an input square wave. The upper row shows the time and the exponential-form frequency representations of the square-wave input signal. The middle row gives the impulse response, and corresponding transfer function for the *RC* circuit. The bottom row show…
+:alt: Each edge of the square wave produces a decaying pulse. The frequency plots show how the circuit weights the harmonics.
 
 Response of an *RC* electrical circuit to an input square wave. The upper row shows the time and the exponential-form frequency representations of the square-wave input signal. The middle row gives the impulse response, and corresponding transfer function for the *RC* circuit. The bottom row shows the corresponding output properties in both the time and frequency domains
 :::
@@ -1559,7 +1559,7 @@ $$
 :::{figure} ../images/lt-21312-3.w.1.png
 :label: fig-3-E-1
 :enumerator: 3.E.1
-:alt: Figure
+:alt: Unequal masses M and m occupy the lower corners of an equilateral triangle suspended from its upper vertex.
 :::
 
 1. Determine the angular frequency of small oscillations.

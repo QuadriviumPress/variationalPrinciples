@@ -83,7 +83,7 @@ $$
 :::{figure} ../images/lt-21142-5.2.1.png
 :label: fig-5-2-1
 :enumerator: 5.2.1
-:alt: The left shows the extremum y(x) and neighboring paths y(\epsilon, x) = y(x) + \epsilon \eta (x) between (x_1, y_1) and (x_2, y_2) that minimizes the function F = \int^{x_2}_{x_1} f[y(x), y^{\prime}(x); x] dx. The right shows the dependence of F as a function of the admixture coefficient \epsilon…
+:alt: Neighboring paths share two endpoints. The action as a function of the variation parameter has a stationary value at zero.
 
 The left shows the extremum $y(x)$ and neighboring paths $y(\epsilon, x) = y(x) + \epsilon \eta (x)$ between $(x_1, y_1)$ and $(x_2, y_2)$ that minimizes the function $F = \int^{x_2}_{x_1} f[y(x), y^{\prime}(x); x] dx$. The right shows the dependence of $F$ as a function of the admixture coefficient $\epsilon$ for a maximum (upper) or a minimum (lower) at $\epsilon = 0$.
 :::
@@ -1133,7 +1133,7 @@ $$
 :::{figure} ../images/lt-21135-5.e.1.png
 :label: fig-5-E-1
 :enumerator: 5.E.1
-:alt: Figure
+:alt: A cart can slide along a curved track below the horizontal axis from the origin through two marked points. Positive y points down.
 :::
 
 1. Show that the time $T$ for the cart to slide from $P_0$ to $P$ is given by the integral 

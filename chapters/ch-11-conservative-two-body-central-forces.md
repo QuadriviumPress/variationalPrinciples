@@ -768,7 +768,7 @@ Thus the eccentricity vector $\mathbf{A}$ and angular momentum $\mathbf{L}$ are 
 :::{figure} ../images/lt-21191-9.8.3.png
 :label: fig-11-8-3
 :enumerator: 11.8.3
-:alt: The elliptical trajectory and eccentricity vector \mathbf{A} for two bodies interacting via the inverse-square, central force for eccentricity \epsilon = 0.75. The left plot shows the elliptical spatial trajectory where the semi-major axis is assumed to be on the x-axis and the angular momentum \m…
+:alt: An inverse-square orbit has the force center at a focus. The eccentricity vector lies along the major axis toward closest approach.
 
 The elliptical trajectory and eccentricity vector $\mathbf{A}$ for two bodies interacting via the inverse-square, central force for eccentricity $\epsilon = 0.75$. The left plot shows the elliptical spatial trajectory where the semi-major axis is assumed to be on the $x$-axis and the angular momentum $\mathbf{L} =l \hat{\mathbf{z}}$, is out of the page. The force center is at one focus of the ellipse. The vector coupling relation $\mathbf{A} \equiv (\mathbf{p} \times \mathbf{L}) + (\mu k \hat{\mathbf{r}})$ is illustrated at four points on the spatial trajectory. The right plot is a hodograph of the linear momentum $\mathbf{p}$ for this trajectory. The periapsis is denoted by the number $\mathbf{1}$ and the apoapsis is marked as $\mathbf{3}$ on both plots. Note that the eccentricity vector $\mathbf{A}$ is a constant that points parallel to the major axis towards the perapsis.
 :::
@@ -916,7 +916,7 @@ Note that for a repulsive force $k>0$, then $\epsilon \geq 1$ leading to unbound
 :::{figure} ../images/lt-21193-9.9.1.png
 :label: fig-11-9-1
 :enumerator: 11.9.1
-:alt: The elliptical equivalent trajectory for two bodies interacting via the linear, central force for eccentricity \epsilon = 0.75. The left plot shows the elliptical spatial trajectory where the semi-major axis is assumed to be on the x-axis and the angular momentum \mathbf{L} =l\hat{\mathbf{z}}, is…
+:alt: Two ellipses with perpendicular major axes show the position vector measured from the center of each orbit.
 
 The elliptical equivalent trajectory for two bodies interacting via the linear, central force for eccentricity $\epsilon = 0.75$. The left plot shows the elliptical spatial trajectory where the semi-major axis is assumed to be on the $x$-axis and the angular momentum $\mathbf{L} =l\hat{\mathbf{z}}$, is out of the page. The force center is at the center of the ellipse. The right plot is a hodograph of the linear momentum $\mathbf{p}$ for this trajectory.
 :::
@@ -1538,7 +1538,7 @@ Thus, for an inverse-square law force, the two-body scattering has a one-to-one 
 :::{figure} ../images/lt-21201-9.12.4.png
 :label: fig-11-12-4
 :enumerator: 11.12.4
-:alt: Classical trajectories for scattering to a given angle by the repulsive Coulomb field plus the attractive nuclear field for three different impact parameters. Path 1 is pure Coulomb. Paths 2 and 3 include Coulomb plus nuclear interactions. The dashed parts of trajectories 2 and 3 correspond to on…
+:alt: Three incident trajectories pass at different distances from the nuclear boundary and emerge in the same scattering direction.
 
 Classical trajectories for scattering to a given angle by the repulsive Coulomb field plus the attractive nuclear field for three different impact parameters. Path 1 is pure Coulomb. Paths 2 and 3 include Coulomb plus nuclear interactions. The dashed parts of trajectories 2 and 3 correspond to only the Coulomb force acting, i.e. zero nuclear force
 :::
@@ -1683,7 +1683,7 @@ Assume that the center-of-momentum direction of the scattered projectile is at a
 :::{figure} ../images/lt-21202-9.13.1.png
 :label: fig-11-13-1
 :enumerator: 11.13.1
-:alt: Vector hodograph of the scattered projectile and target velocities for a projectile, with incident velocity v_i, that is elastically scattered by a stationary target body. The circles show the magnitude of the projectile and target body final velocities in the center of mass. The center-of-mass v…
+:alt: Velocity circles for lighter and heavier projectiles show how mass ratio changes the possible directions of the outgoing velocities.
 
 Vector hodograph of the scattered projectile and target velocities for a projectile, with incident velocity $v_i$, that is elastically scattered by a stationary target body. The circles show the magnitude of the projectile and target body final velocities in the center of mass. The center-of-mass velocity vectors are shown as dashed lines while the laboratory vectors are shown as solid lines. The left hodograph shows normal kinematics where the projectile mass is less than the target mass. The right hodograph shows inverse kinematics where the projectile mass is greater than the target mass. For elastic scattering $u_T = u^{\prime}_T$.
 :::
@@ -1799,7 +1799,7 @@ $$
 :::{figure} ../images/lt-21204-9.13.2.png
 :label: fig-11-13-2
 :enumerator: 11.13.2
-:alt: The kinematic correlation of the laboratory and center-of-mass scattering angles of the recoiling projectile and target nuclei for scattering for 4.3 MeV/nucleon ^{104}Pd on ^{208}Pb (left) and for the inverse 4.3 MeV/nucleon ^{208}Pb on ^{104}Pd (right). The projectile scattering angles are show…
+:alt: Two plots compare projectile and recoil angles in the laboratory as the center-of-mass angle varies for different mass ratios.
 
 The kinematic correlation of the laboratory and center-of-mass scattering angles of the recoiling projectile and target nuclei for scattering for $4.3$ $MeV$/nucleon $^{104}$Pd on $^{208}$Pb (left) and for the inverse $4.3$ $MeV$/nucleon $^{208}$Pb on $^{104}$Pd (right). The projectile scattering angles are shown by solid lines while the recoiling target angles are shown by dashed lines. The blue curves correspond to elastic scattering, that is $Q=0$ while the red curves correspond to inelastic scattering with $Q = −5$ $MeV$.
 :::

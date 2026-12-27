@@ -213,7 +213,7 @@ Galley[Gal13] identified a subtle inconsistency in the applications of Hamiltonâ
 :::{figure} ../images/lt-21614-9.2.2.png
 :label: fig-9-2-2
 :enumerator: 9.2.2
-:alt: The left schematic shows paths between the initial \mathbf{q}(t_i) and final \mathbf{q}(t_f) times for conservative mechanics. The solid line designates the path for which the action is stationary, while the dashed lines represent the varied paths. The right schematic shows the paths applied to tâ€¦
+:alt: A single coordinate can take several paths between fixed endpoints. The second diagram shows simultaneous variations of two coordinates.
 
 The left schematic shows paths between the initial $\mathbf{q}(t_i)$ and final $\mathbf{q}(t_f)$ times for conservative mechanics. The solid line designates the path for which the action is stationary, while the dashed lines represent the varied paths. The right schematic shows the paths applied to the doubled degrees of freedom with two initial boundary conditions, that is, $\mathbf{q}_1 (t_i)$ and $\mathbf{q}_2 (t_f)$ plus assuming that both paths are identical at their intersection and that they intersect at the same final time, that is, $\mathbf{q}_1 (t_f) = \mathbf{q}_2 (t_f)$.
 :::

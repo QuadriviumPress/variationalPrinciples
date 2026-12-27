@@ -63,7 +63,7 @@ Feynman posed the following paradox [Fey84]. A circular insulating disk$,$ mount
 :::{figure} ../images/lt-21165-imageedit_1_5939913120.png
 :label: fig-7-2-1
 :enumerator: 7.2.1
-:alt: Figure
+:alt: A superconducting coil surrounds the central shaft of a uniformly charged disk that can rotate about the shaft.
 :::
 
 Initially the system is stationary with zero mechanical angular momentum. Faraday’s Law states that, when the magnetic field dissipates from $B_{0}$ to zero, there will be a torque $\mathbf{N}$ acting on the circumferential charge $q$ at radius $R$ due to the change in magnetic flux $\Phi$.
@@ -771,7 +771,7 @@ It is important to correctly account for constraint forces when using Noether’
 :::{figure} ../images/lt-21171-7.10.4.png
 :label: fig-7-10-4
 :enumerator: 7.10.4
-:alt: Figure
+:alt: A small disk rolls inside a larger circular track. Angles locate its center and track its rotation about that center.
 :::
 
 The generalized coordinates are taken to be the angles $\theta$ and $\phi$ which are measured with respect to a fixed vertical axis. Then the kinetic energy and potential energy are
@@ -974,15 +974,14 @@ $$
 
    3. Show that as long as the cylinders remain in contact then
 
-      
-$$
-\dot{\theta}^{2}=\frac{12g\left( 1-\cos \theta \right) }{R\left( 17+4\cos \theta -4\cos ^{2}\theta \right) }
-$$
+      $$
+      \dot{\theta}^{2}=\frac{12g\left( 1-\cos \theta \right) }{R\left( 17+4\cos \theta -4\cos ^{2}\theta \right) }
+      $$
 
       :::{figure} ../images/lt-21164-7.w.1.png
       :label: fig-7-E-1
       :enumerator: 7.E.1
-      :alt: Figure
+      :alt: Initially one cylinder rests directly above the other. Later their centers are offset and the two rotation angles are marked.
       :::
 
 4. Consider a diatomic molecule which has a symmetry axis along the line through the center of the two atoms comprising the molecule. Consider that this molecule is rotating about an axis perpendicular to the symmetry axis and that there are no external forces acting on the molecule. Use Noether’s Theorem to answer the following questions:
@@ -1032,7 +1031,7 @@ $$
       :::{figure} ../images/lt-21394-7.e.1.png
       :label: fig-7-E-2
       :enumerator: 7.E.2
-      :alt: Figure
+      :alt: A mass of 4m balances a movable pulley carrying masses of 5m and 3m. Arrows mark the upward coordinates of the lower masses.
       :::
 
 8. A cube of side
@@ -1080,7 +1079,7 @@ $$
    :::{figure} ../images/lt-21397-7.e.2.png
    :label: fig-7-E-3
    :enumerator: 7.E.3
-   :alt: Figure
+   :alt: A tilted cube in cross section touches a circular support. The diagram marks the contact radius, tilt and height of the square’s center.
    :::
 
 9. Two equal masses of mass
@@ -1100,7 +1099,7 @@ $$
    :::{figure} ../images/lt-21396-7.e.3.png
    :label: fig-7-E-4
    :enumerator: 7.E.4
-   :alt: Figure
+   :alt: Two equal masses on a hoop lie symmetrically on either side of the downward radius, each at angle θ from it.
    :::
 
 10. Three massless sticks each of length
@@ -1128,7 +1127,7 @@ $$
     :::{figure} ../images/lt-21395-7.e.4.png
     :label: fig-7-E-5
     :enumerator: 7.E.5
-    :alt: Figure
+    :alt: Three sticks stand end to end above a fixed base. The lower two are vertical and the upper one tilts slightly to the left.
     :::
 
 ## 7.S: Symmetries, Invariance and the Hamiltonian (Summary)

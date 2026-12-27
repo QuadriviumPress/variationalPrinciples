@@ -10,7 +10,7 @@ Two dramatically different philosophical approaches to science were developed in
 
 :::{figure} ../images/lt-21088-0.1.png
 :enumerated: false
-:alt: Figure
+:alt: Two constructions for refraction at an interface compare the ray angles with neighboring paths between the same endpoints.
 :::
 
 ### Snell's Law
@@ -67,7 +67,7 @@ In the simplest form, the Lagrangian $L({\bf q}, {\bf \dot{q}}, t )$ equals the 
 
 :::{figure} ../images/lt-21300-0.2n.png
 :enumerated: false
-:alt: 2: Philosophical road map of the hierarchy of stages involved in analytical mechanics. Hamilton’s Action Principle is the foundation of analytical mechanics. Stage 1 uses Hamilton’s Principle to derive the Lagrangian and Hamiltonian. Stage 2 uses either the Lagrangian or Hamiltonian to derive the…
+:alt: Hamilton’s principle leads to Hamiltonian and Lagrangian formulations. Both give equations of motion, which require initial conditions to determine a trajectory.
 
 2: Philosophical road map of the hierarchy of stages involved in analytical mechanics. Hamilton’s Action Principle is the foundation of analytical mechanics. Stage 1 uses Hamilton’s Principle to derive the Lagrangian and Hamiltonian. Stage 2 uses either the Lagrangian or Hamiltonian to derive the equations of motion for the system. Stage 3 uses these equations of motion to solve for the actual motion using the assumed initial conditions. The Lagrangian approach can be derived directly based on d’Alembert’s Principle. Newtonian mechanics can be derived directly based on Newton’s Laws of Motion. The advantages and power of Hamilton’s Action Principle are unavailable if the Laws of Motion are derived using either d’Alembert’s Principle or Newton’s Laws of Motion.
 :::
