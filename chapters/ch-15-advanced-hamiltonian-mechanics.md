@@ -9,6 +9,8 @@ label: ch-15-advanced-hamiltonian-mechanics
 
 # 15. Advanced Hamiltonian Mechanics
 
+[Exercises](#review-15-exercises) · [Summary](#review-15-summary)
+
 ## 15.1: Introduction to Advanced Hamiltonian Mechanics
 
 This study of classical mechanics has involved climbing a vast mountain of knowledge, while the pathway to the top has led us to elegant and beautiful theories that underlie much of modern physics. Being so close to the summit provides the opportunity to take a few extra steps in order to provide a glimpse of applications to physics at the summit. These are described in chapters $15 − 18$.
@@ -2434,6 +2436,7 @@ For a system with $n$ independent generalized coordinates, and $m$ constraint fo
 
 The Hamiltonian formalism features prominently in quantum mechanics since there are well established rules for transforming the classical coordinates and momenta into linear operators used in quantum mechanics. The variables $\mathbf{q}, \mathbf{\dot{q}}$ used in Lagrangian mechanics do not have simple analogs in quantum physics. As a consequence, the Poisson bracket formulation, and action-angle variables of Hamiltonian mechanics played a key role in development of matrix mechanics by Heisenberg, Born, and Dirac, while the Hamilton-Jacobi formulation played a key role in development of Schrödinger’s wave mechanics. Similarly, Hamiltonian mechanics is the preeminent variational approach used in statistical mechanics.
 
+(review-15-exercises)=
 ## 15.E: Advanced Hamiltonian Mechanics (Exercises)
 
 1. Poisson brackets are a powerful means of elucidating when observables are constant of motion and whether two observables can be simultaneously measured with unlimited precision. Consider a spherically symmetric Hamiltonian 
@@ -2542,6 +2545,7 @@ where $k$ is negative. Use Poisson brackets to prove that the eccentricity vecto
 
 2. If there is a perturbing Hamiltonian $\Delta H =\frac{1}{2}q^2$, then $P$ will not be constant. Express the transformed Hamiltonian $H$ (using the transformation given above in terms of $P$, $Q$, and $t$). Solve for $Q(t)$ and $P(t)$ and show that the perturbed solution $q[Q(t), P(t)]$, $p[Q(t), P(t)]$ is simple harmonic.
 
+(review-15-summary)=
 ## 15.S: Advanced Hamiltonian mechanics (Summary)
 
 This chapter has gone beyond what is normally covered in an undergraduate course in classical mechanics, in order to illustrate the power of the remarkable arsenal of methods available for solution of the equations of motion using Hamiltonian mechanics. This has included the Poisson bracket representation of Hamiltonian formulation of mechanics, canonical transformations, Hamilton-Jacobi theory, action-angle variables, and canonical perturbation theory. The purpose was to illustrate the power of variational principles in Hamiltonian mechanics and how they relate to fields such as quantum mechanics and astronomy. The following are the key points made in this chapter.

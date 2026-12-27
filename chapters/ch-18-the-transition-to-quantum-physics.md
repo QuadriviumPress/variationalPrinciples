@@ -9,6 +9,8 @@ label: ch-18-the-transition-to-quantum-physics
 
 # 18. The Transition to Quantum Physics
 
+[Summary](#review-18-summary)
+
 ## 18.1: Introduction to Quantum Physics
 
 Classical mechanics, including extensions to relativistic velocities, embrace an unusually broad range of topics ranging from astrophysics to nuclear and particle physics, from one-body to many-body statistical mechanics. It is interesting to discuss the role of classical mechanics in the development of quantum mechanics which plays a crucial role in physics. A valid question is “why discuss quantum mechanics in a classical mechanics course?”. The answer is that quantum mechanics supersedes classical mechanics as the fundamental theory of mechanics. Classical mechanics is an approximation applicable for situations where quantization is unimportant. Thus there must be a correspondence principle that relates quantum mechanics to classical mechanics, analogous to the relation between relativistic and non-relativistic mechanics. It is illuminating to study the role played by the Hamiltonian formulation of classical mechanics in the development of quantal theory and statistical mechanics. The Hamiltonian formulation is expressed in terms of the phase-space variables $\mathbf{q}, \mathbf{p}$ for which there are well-established rules for transforming to quantal linear operators.
@@ -340,6 +342,7 @@ The Correspondence Principle implies that any new theory in physics must reduce 
 
 Quantum theory now is a well-established field of physics that is equally as fundamental as is classical mechanics. The Correspondence Principle now is used to project out the analogous classical-mechanics phenomena that underlie the observed properties of quantal systems. For example, this book has studied the classical-mechanics analogs of the observed behavior for typical quantal systems, such as the vibrational and rotational modes of the molecule, and the vibrational modes of the crystalline lattice. The nucleus is the epitome of a many-body, strongly-interacting, quantal system. Example $14.12.1$ showed that there is a close correspondence between classical-mechanics predictions, and quantal predictions, for both the rotational and vibrational collective modes of the nucleus, as well as for the single-particle motion of the nucleons in the nuclear mean field, such as the onset of Coriolis-induced alignment. This use of the Correspondence Principle can provide considerable insight into the underlying classical physics embedded in quantal systems.
 
+(review-18-summary)=
 ## 18.S: The Transition to Quantum Physics (Summary)
 
 The important point of this discussion is that variational formulations of classical mechanics provide a rational, and direct basis, for the development of quantum mechanics. It has been shown that the final form of quantum mechanics is closely related to the Hamiltonian formulation of classical mechanics. Quantum mechanics supersedes classical mechanics as the fundamental theory of mechanics in that classical mechanics only applies for situations where quantization is unimportant, and is the limiting case of quantum mechanics when $\hbar \rightarrow 0$ which is in agreement with the Bohr’s Correspondence Principle. The Dirac relativistic theory of quantum mechanics is the ultimate quantal theory for the relativistic regime.

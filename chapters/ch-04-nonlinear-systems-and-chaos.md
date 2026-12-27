@@ -9,6 +9,8 @@ label: ch-04-nonlinear-systems-and-chaos
 
 # 4. Nonlinear Systems and Chaos
 
+[Exercises](#review-04-exercises) · [Summary](#review-04-summary)
+
 ## 4.1: Introduction to Nonlinear Systems and Chaos
 
 In nature only a subset of systems have equations of motion that are linear. Contrary to the impression given by the analytic solutions presented in undergraduate physics courses, most dynamical systems in nature exhibit non-linear behavior that leads to complicated motion. The solutions of non-linear equations usually do not have analytic solutions, superposition does not apply, and they predict phenomena such as attractors, discontinuous period bifurcation, extreme sensitivity to initial conditions, rolling motion, and chaos. During the past four decades, exciting discoveries have been made in classical mechanics that are associated with the recognition that nonlinear systems can exhibit chaos. Chaotic phenomena have been observed in most fields of science and engineering such as, weather patterns, fluid flow, motion of planets in the solar system, epidemics, changing populations of animals, birds and insects, and the motion of electrons in atoms. The complicated dynamical behavior predicted by non-linear differential equations is not limited to classical mechanics, rather it is a manifestation of the mathematical properties of the solutions of the differential equations involved, and thus is generally applicable to solutions of first or second-order non-linear differential equations. It is important to understand that the systems discussed in this chapter follow a fully deterministic evolution predicted by the laws of classical mechanics, the evolution for which is based on the prior history. This behavior is completely different from a random walk where each step is based on a random process. The complicated motion of deterministic non-linear systems stems in part from sensitivity to the initial conditions. There are many examples of turbulent and laminar flow.
@@ -701,6 +703,7 @@ Many of the fundamental equations in physics (Maxwell’s, Schrödinger’s) are
 
 Efforts to understand the nonlinearity of solitons has led to much research in many areas of physics. In the context of solitons, their particle-like behavior (in that they are localized and preserved under collisions) leads to a number of experimental and theoretical applications. The technique known as bosonization allows viewing particles, such as electrons and positrons, as solitons in appropriate field equations. There are numerous macroscopic phenomena, such as internal waves on the ocean, spontaneous transparency, and the behavior of light in fiber optic cable, that are now understood in terms of solitons. These phenomena are being applied to modern technology.
 
+(review-04-exercises)=
 ## 4.E: Nonlinear Systems and Chaos (Exercises)
 
 1. Consider the chaotic motion of the driven damped pendulum whose equation of motion is given by
@@ -754,6 +757,7 @@ $$
 F(x)= ( \begin{array}{c} -kx\hspace{1.2in}\left\vert x\right\vert <a \\ -(k+\delta )x+\delta a\hspace{0.55in}\left\vert x\right\vert >a \end{array} \nonumber
 $$
 
+(review-04-summary)=
 ## 4.S: Nonlinear Systems and Chaos (Summary)
 
 The study of the dynamics of non-linear systems remains a vibrant and rapidly evolving field in classical mechanics as well as many other branches of science. This chapter has discussed examples of non-linear systems in classical mechanics. It was shown that the superposition principle is broken even for weak nonlinearity. It was shown that increased nonlinearity leads to bifurcation, point attractors, limit-cycle attractors, and sensitivity to initial conditions.

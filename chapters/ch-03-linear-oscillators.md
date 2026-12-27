@@ -9,6 +9,8 @@ label: ch-03-linear-oscillators
 
 # 3. Linear Oscillators
 
+[Exercises](#review-03-exercises) · [Summary](#review-03-summary)
+
 ## 3.1: Introduction to Linear Oscillators
 
 Oscillations are a ubiquitous feature in nature. Examples are periodic motion of planets, the rise and fall of the tides, water waves, pendulum in a clock, musical instruments, sound waves, electromagnetic waves, and wave-particle duality in quantal physics. Oscillatory systems all have the same basic mathematical form although the names of the variables and parameters are different. The classical linear theory of oscillations will be assumed in this chapter since:
@@ -1498,6 +1500,7 @@ $$
 This is 32 orders of magnitude larger than $\hbar$ so quantal effects are negligible. However, if $\hbar$ exceeded the above value, then the pitcher would have difficulty throwing a reliable strike.
 ::::
 
+(review-03-exercises)=
 ## 3.E: Linear Oscillators (Exercises)
 
 1. Consider a simple harmonic oscillator consisting of a mass $m$ attached to a spring of spring constant $k$. For this oscillator $x(t) = A \sin(\omega_0 t − \delta )$.
@@ -1606,6 +1609,7 @@ $$
 
 3. Show that as $t \rightarrow \infty$ the particle approaches one of the stable equilibrium points for most choices of initial conditions. What are the exceptions? (Hint: You can prove this without finding the solutions explicitly.)
 
+(review-03-summary)=
 ## 3.S: Linear Oscillators (Summary)
 
 Linear systems have the feature that the solutions obey the *Principle of Superposition*, that is, the amplitudes add linearly for the superposition of different oscillatory modes. Applicability of the Principle of Superposition to a system provides a tremendous advantage for handling and solving the equations of motion of oscillatory systems.

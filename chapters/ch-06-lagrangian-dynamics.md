@@ -9,6 +9,8 @@ label: ch-06-lagrangian-dynamics
 
 # 6. Lagrangian Dynamics
 
+[Exercises](#review-06-exercises) · [Summary](#review-06-summary)
+
 ## 6.1: Introduction to Lagrangian Dynamics
 
 Newtonian mechanics is based on vector observables such as momentum and force, and Newton’s equations of motion can be derived if the forces are known. However, Newtonian mechanics becomes difficult for many-body systems when constraint forces apply. The alternative algebraic Lagrangian mechanics approach is based on the concept of scalar energies which circumvent many of the difficulties in handling constraint forces and many-body systems.
@@ -1447,6 +1449,7 @@ The major advantage of the variational approaches to mechanics is that solution 
 
 The use of generalized coordinates in Lagrange’s equations of motion can be applied to a wide range of physical phenomena including field theory, such as for electromagnetic fields, which are beyond the applicability of Newton’s equations of motion. The superiority of the Lagrangian approach compared to the Newtonian approach for solving problems in mechanics is apparent when dealing with holonomic constraint forces. Constraint forces must be known and included explicitly in the Newtonian equations of motion. Unfortunately, knowledge of the equations of motion is required to derive these constraint forces. For holonomic constrained systems, the equations of motion can be solved directly without calculating the constraint forces using the minimal set of generalized coordinate approach to Lagrangian mechanics. Moreover, the Lagrange approach has significant philosophical advantages compared to the Newtonian approach.
 
+(review-06-exercises)=
 ## 6.E: Lagrangian Dynamics (Exercises)
 
 1. A disk of mass
@@ -1671,6 +1674,7 @@ $$
        :alt: A rod hangs from a string. The diagram shows both angles from vertical, the weight at the rod’s center and a horizontal force at its tip.
        :::
 
+(review-06-summary)=
 ## 6.S: Lagrangian Dynamics (Summary)
 
 ### Newtonian plausibility argument for Lagrangian mechanics

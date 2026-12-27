@@ -9,6 +9,8 @@ label: ch-13-rigid-body-rotation
 
 # 13. Rigid-body Rotation
 
+[Exercises](#review-13-exercises) · [Summary](#review-13-summary)
+
 ## 13.1: Introduction to Rigid-body Rotation
 
 Rigid-body rotation features prominently in science, engineering, and sports. Prior chapters have focused primarily on motion of point particles. This chapter extends the discussion to motion of finite-sized rigid bodies. A rigid body is a collection of particles where the relative separations remain rigidly fixed. In real life, there is always some motion between individual atoms, but usually this microscopic motion can be neglected when describing macroscopic properties. Note that the concept of perfect rigidity has limitations in the theory of relativity since information cannot travel faster than the velocity of light, and thus signals cannot be transmitted instantaneously between the ends of a rigid body which is implied if the body had perfect rigidity.
@@ -2227,6 +2229,7 @@ Forward two-and-a-half somersaults with two twists demonstrates unequivocally th
 
 The discussion in this chapter has assumed that the rotating body is a rigid body. However, there is a broad and important class of problems in classical mechanics where the rotating body is deformable that leads to intriguing new phenomena. The classic example is the cat, which, if dropped upside down with zero angular momentum, is able to distort its body plus tail in order to rotate such that it lands on its feet in spite of the fact that there are no external torques acting and thus the angular momentum is conserved. Another example is the high diver doing a forward two—and-a-half somersault with two twists.[Fro80] Once the diver leaves the board then the total angular momentum must be conserved since there are no external torques acting on the system. The diver begins a somersault by rotating about a horizontal axis which is a principal axis that is perpendicular to the axis of his body passing through his hips. Initially the angular momentum, and angular velocity, are parallel and point perpendicular to the symmetry axis. Initially the diver goes into a tuck which greatly reduces his moment of inertia along the axis of his somersault which concomitantly increases his angular velocity about this axis and he performs one full somersault prior to initiating twisting. Then the diver twists its body and moves its arms to destroy the axial symmetry of his body which changes the direction of the principal axes of the inertia tensor. This causes the angular velocity to change in both direction and magnitude such that the angular momentum remains conserved. The angular velocity now is no longer parallel to the angular momentum resulting in a component along the length of the body causing it to twist while somersaulting. This twisting motion will continue until the symmetry of the diver’s body is restored which is done just before entering the water. By skilled timing, and body movement, the diver restores the symmetry of his body to the optimum orientation for entering the water. Such phenomena involving deformable bodies are important to motion of ballet dancers, jugglers, astronauts in space, and satellite motion. The above rotational phenomena would be impossible if the cat or diver were rigid bodies having a fixed inertia tensor. Calculation of the dynamics of the motion of deformable bodies is complicated and beyond the scope of this book, but the concept of a time dependent transformation of the inertia tensor underlies the subsequent motion. The theory is complicated since it is difficult even to quantify what corresponds to rotation as the body morphs from one shape to another. Further information on this topic can be found in the literature. [Fro80]
 
+(review-13-exercises)=
 ## 13.E: Rigid-body Rotation (Exercises)
 
 1. A hollow spherical shell has a mass $m$ and radius $R$.
@@ -2353,6 +2356,7 @@ $$
 
 15. Consider a thin rectangular plate with dimensions $a$ by $b$ and mass $M$. Determine the torque necessary to rotate the thin plate with angular velocity $\omega$ about a diagonal. Explain the physical behavior for the case when $a = b$.
 
+(review-13-summary)=
 ## 13.S: Rigid-body Rotation (Summary)
 
 This chapter has introduced the important, topic of rigid-body rotation which has many applications in physics, engineering, sports, etc.

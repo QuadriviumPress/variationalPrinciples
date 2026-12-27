@@ -9,6 +9,8 @@ label: ch-12-non-inertial-reference-frames
 
 # 12. Non-inertial Reference Frames
 
+[Exercises](#review-12-exercises) · [Summary](#review-12-summary)
+
 ## 12.1: Introduction to Non-inertial Reference Frames
 
 Newton’s Laws of motion apply only to inertial frames of reference. Inertial frames of reference make it possible to use either Newton’s laws of motion, or Lagrangian, or Hamiltonian mechanics, to develop the necessary equations of motion. There are certain situations where it is more convenient to treat the motion in a non-inertial frame of reference. Examples are motion in frames of reference undergoing translational acceleration, rotating frames of reference, or frames undergoing both translational and rotational motion. This chapter will analyze the behavior of dynamical systems in accelerated frames of reference, especially rotating frames such as on the surface of the Earth. Newtonian mechanics, as well as the Lagrangian and Hamiltonian approaches, will be used to handle motion in non-inertial reference frames by introducing extra inertial forces that correct for the fact that the motion is being treated with respect to a non-inertial reference frame. These inertial forces are often called fictitious even though they appear real in the non-inertial frame. The underlying reasons for each of the inertial forces will be discussed followed by a presentation of important applications.
@@ -1193,6 +1195,7 @@ $$
 
 At the north pole the earth rotates under the pendulum with angular velocity $\Omega$ and the axis of the pendulum is fixed in an inertial frame of reference. At lower latitudes, the pendulum precesses at the lower angular frequency $\Omega_z = \Omega \sin \lambda$ that goes to zero at the equator. For example, in Rochester, NY, $\lambda = 43^{\circ} N$, and therefore a Foucault pendulum precesses at $\Omega_Z = 0.682\Omega$. That is, the pendulum precesses $245.5^{\circ}$/day.
 
+(review-12-exercises)=
 ## 12.E: Non-inertial reference frames (Exercises)
 
 1. Consider a fixed reference frame $S$ and a rotating frame $S^{\prime}$. The origins of the two coordinate systems always coincide. By carefully drawing a diagram, derive an expression relating the coordinates of a point $P$ in the two systems. (This was covered in Chapter $2$, but it is worth reviewing now.
@@ -1247,6 +1250,7 @@ $$
 
 11. Shot towers were popular in the eighteenth and nineteenth centuries for dropping melted lead down tall towers to form spheres for bullets. The lead solidified while falling and often landed in water to cool the lead bullets. Many such shot towers were built in New York State. Assume a shot tower was constructed at latitude $42^{\circ}$ $N$, and that the lead fell a distance of $27$ $m$. In what direction and by how far did the lead bullets land from the direct vertical?
 
+(review-12-summary)=
 ## 12.S: Non-inertial reference frames (Summary)
 
 This chapter has focused on describing motion in non-inertial frames of reference. It has been shown that the force and acceleration in non-inertial frames can be related using either Newtonian or Lagrangian mechanics by introducing additional inertial forces in the non-inertial reference frame.

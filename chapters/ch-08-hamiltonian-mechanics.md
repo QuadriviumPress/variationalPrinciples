@@ -9,6 +9,8 @@ label: ch-08-hamiltonian-mechanics
 
 # 8. Hamiltonian Mechanics
 
+[Exercises](#review-08-exercises) · [Summary](#review-08-summary)
+
 ## 8.1: Introduction
 
 The three major formulations of classical mechanics are
@@ -1003,6 +1005,7 @@ The above discussion shows that Lagrangian and Hamiltonian can be applied to var
 
 [^8-7-1]: Discussions with Professor Frank Wolfs stimulated inclusion of these two examples of moving chains.
 
+(review-08-exercises)=
 ## 8.E: Hamiltonian Mechanics (Exercises)
 
 1. A block of mass $m$ rests on an inclined plane making an angle $\theta$ with the horizontal. The inclined plane (a triangular block of mass $M$) is free to slide horizontally without friction. The block of mass $m$ is also free to slide on the larger block of mass $M$ without friction.
@@ -1201,6 +1204,7 @@ d) The Hamiltonian is not conserved and does not equal the mechanical total ener
 
 <sup>2</sup>**Recommended****reading:** *"Classical Mechanics"* H. Goldstein, Addison-Wesley, Reading (1950). The present chapter closely follows the notation used by Goldstein to facilitate cross-referencing and reading the many other textbooks that have adopted this notation.
 
+(review-08-summary)=
 ## 8.S: Hamiltonian Mechanics (Summary)
 
 ### Hamilton’s equations of motion

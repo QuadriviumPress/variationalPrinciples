@@ -9,6 +9,8 @@ label: ch-14-coupled-linear-oscillators
 
 # 14. Coupled Linear Oscillators
 
+[Exercises](#review-14-exercises) · [Summary](#review-14-summary)
+
 ## 14.1: Introduction to Coupled Linear Oscillators
 
 Chapter $3$ discussed the behavior of a single linearly-damped linear oscillator subject to a harmonic force. No account was taken for the influence of the single oscillator on the driver for the case of forced oscillations. Many systems in nature comprise complicated free or forced oscillations of coupled-oscillator systems. Examples of coupled oscillators are; automobile suspension systems, electronic circuits, electromagnetic fields, musical instruments, atoms bound in a crystal, neural circuits in the brain, networks of pacemaker cells in the heart, etc. Energy can be transferred back and forth between coupled oscillators as the motion evolves. However, it is possible to describe the motion of coupled linear oscillators in terms of a sum over independent normal coordinates, i.e. normal modes, even though the motion may be very complicated. These normal modes are constructed from the original coordinates in such a way that the normal modes are uncoupled. The topic of finding the normal modes of coupled oscillator systems is a ubiquitous problem encountered in all branches of science and engineering. As discussed in chapter $3$, oscillatory motion of non-linear systems can be complicated. Fortunately most oscillatory systems are approximately linear when the amplitude of oscillation is small. This discussion assumes that the oscillation amplitudes are sufficiently small to ensure linearity.
@@ -2133,6 +2135,7 @@ The essential general feature of weakly-coupled identical oscillators is illustr
 The weak residual electric quadrupole and octupole nucleon-nucleon correlations in the nucleon-nucleon interactions generate collective quadrupole and octupole motion in nuclei. The collective synchronization of such coherent quadrupole and octupole excitation leads to collective bands of states, that correspond to synchronized in-phase motion of the protons and neutrons in the valence oscillator shell. These modes correspond to rotations and vibrations about the center of mass. The attractive residual nucleon-nucleon interaction couples the many individual particle excitations in a given shell producing one coherent state that is pushed downwards in energy far from the remaining $n − 1$ degenerate states. This coherent state involves correlated motion of the nucleons that corresponds to a macroscopic oscillation of a charged fluid. For nonclosed shell nuclei like $^{238}U$, the dominant quadrupole multipole in the residual nucleon-nucleon interaction leads to the ground state being a coherent state corresponding to $\approx 16$ protons plus $\approx 20$ neutrons oscillating in phase. The collective motion of the charged protons leads to electromagnetic $E2$ radiation with a transition decay amplitude being about 16 times larger than for a single proton. This corresponds to radiative decay probability being enhanced by a factor of $\approx 256$ relative to radiation by a single proton. This collective state corresponds to a macroscopic quadrupole deformation at low excitation energies that exhibits both collective rotational and vibrational degrees of freedom. This coherent state is analogous to the correlated flow of individual water molecules in a tidal wave. The weaker octupole term in the residual interaction leads to an octupole [pear-shaped] coupled oscillator coherent state lying slightly above the quadrupole coherent state. In contrast to the rotational motion of strongly-deformed quadrupole-deformed nuclei, the octupole deformation exhibits more vibrational-like properties than rotational motion of a charged tidal wave. Hamiltonian mechanics, based on the Routhian $R_{noncyclic}$, is used to make theoretical model calculations of the nuclear structure of $^{238}U$ in the rotating body-fixed frame for comparison with the experimental data.
 ::::
 
+(review-14-exercises)=
 ## 14.E: Coupled linear oscillators (Exercises)
 
 1. Two particles, each with mass $m$, move in one dimension in a region near a local minimum of the potential energy where the potential energy is approximately given by 
@@ -2213,6 +2216,7 @@ $$
 :alt: A cart slides horizontally and carries a pendulum. The diagram separates the cart displacement from the bob’s displacement relative to the cart.
 :::
 
+(review-14-summary)=
 ## 14.S: Coupled linear oscillators (Summary)
 
 This chapter has focused on many—body coupled linear oscillator systems which are a ubiquitous feature in nature. A summary of the main conclusions are the following.

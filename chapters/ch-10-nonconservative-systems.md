@@ -9,6 +9,8 @@ label: ch-10-nonconservative-systems
 
 # 10. Nonconservative Systems
 
+[Summary](#review-10-summary)
+
 ## 10.1: Introduction to Nonconservative Systems
 
 Hamilton’s action principle, Lagrangian mechanics, and Hamiltonian mechanics, all exploit the concept of action which is a single, invariant, quantity. These algebraic formulations of mechanics all are based on energy, which is a scalar quantity, and thus these formulations are easier to handle than the vector concept of force employed in Newtonian mechanics. Algebraic formulations provide a powerful and elegant approach to understand and develop the equations of motion of systems in nature. Chapters $6 − 9$ applied variational principles to Hamilton’s action principle which led to the Lagrangian, and Hamiltonian formulations that simplify determination of the equations of motion for systems in classical mechanics.
@@ -466,6 +468,7 @@ These Hamiltonians give Hamilton equations of motion that lead to the correct eq
 
 The above examples have shown that three very different, non-standard, Lagrangians, plus their corresponding Hamiltonians, all lead to the correct equation of motion for the linearly-damped harmonic oscillator. This illustrates the power of using non-standard Lagrangians to describe dissipative motion in classical mechanics. However, postulating non-standard Lagrangians to produce the required equations of motion appears to be of questionable usefulness. A fundamental approach is needed to build a firm foundation upon which non-standard Lagrangian mechanics can be based. Non-standard Lagrangian mechanics remains an active, albeit narrow, frontier of classical mechanics
 
+(review-10-summary)=
 ## 10.S: Nonconservative systems (Summary)
 
 Dissipative drag forces are non-conservative and usually are velocity dependent. Chapter $4$ showed that the motion of non-linear dissipative dynamical systems can be highly sensitive to the initial conditions and can lead to chaotic motion.

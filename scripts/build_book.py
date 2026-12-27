@@ -111,6 +111,33 @@ def convert_section(
     return f"{heading}\n\n{body}".rstrip() + "\n", conv.pending_downloads
 
 
+def add_review_links(text, path):
+    """Keep Cline's E and S sections and the appendix's local problem sets."""
+    chapter = path.name.split("-")[1]
+    links = []
+    section = None
+    lines = text.splitlines()
+    for i, line in enumerate(lines):
+        match = re.match(r"^## (\d+\.\d+):", line)
+        if match:
+            section = match[1]
+        if re.match(r"^## \d+\.S:", line) or line == "## 16.9: Summary and Implications":
+            title, key = "Summary", "summary"
+        elif re.match(r"^## \d+\.E:", line):
+            title, key = "Exercises", "exercises"
+        elif line in ("### Problems", "### Exercises") and section:
+            title, key = f"{line[4:]} {section}", section.replace(".", "-")
+        else:
+            continue
+        target = f"review-{chapter}-{key}"
+        lines[i] = f"({target})=\n{line}"
+        links.append(f"[{title}](#{target})")
+    if not links:
+        return text
+    return re.sub(r"^# .+$", lambda m: m[0] + "\n\n" + " · ".join(links),
+                  "\n".join(lines) + "\n", count=1, flags=re.M)
+
+
 def write_chapter(ch: dict, image_map: dict) -> list:
     num = ch["number"]
     title = f"{num}. {ch['title']}"
@@ -130,7 +157,7 @@ def write_chapter(ch: dict, image_map: dict) -> list:
         parts.append(text)
         pending.extend(pend)
     out = Path(ROOT) / "chapters" / f"{label}.md"
-    out.write_text("\n".join(parts).rstrip() + "\n", encoding="utf-8")
+    out.write_text(add_review_links("\n".join(parts).rstrip() + "\n", out), encoding="utf-8")
     print(f"wrote {out.relative_to(ROOT)} ({len(ch['sections'])} sections)")
     return pending
 
@@ -200,6 +227,13 @@ University of Rochester River Campus Libraries, using the structured
 [LibreTexts]({book['libretexts_url']}) edition for text and mathematics and the
 author PDF for reference.
 
+## Start reading
+
+Read the [Preface](front/preface.md) and [Prologue](front/prologue.md), or begin with
+[A Brief History of Classical Mechanics](chapters/ch-01-a-brief-history-of-classical-mechanics.md).
+Use the chapter summaries to review the main results. Where an exercise
+section is available, try deriving each result before consulting the text.
+
 ## Source and license
 
 © Douglas Cline (2017–2021), ISBN {book['isbn']}.
@@ -207,13 +241,6 @@ Licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 Suggested citation: Cline, D. (2021). *Variational Principles in Classical
 Mechanics* (3rd ed.). University of Rochester River Campus Libraries.
-
-## Preview locally
-
-```bash
-npm install
-npm run start
-```
 
 ## Table of contents
 

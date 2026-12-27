@@ -9,6 +9,8 @@ label: ch-02-review-of-newtonian-mechanics
 
 # 2. Review of Newtonian Mechanics
 
+[Exercises](#review-02-exercises) · [Summary](#review-02-summary)
+
 ## 2.1: Introduction to Newtonian Mechanics
 
 It is assumed that the reader has been introduced to Newtonian mechanics applied to one or two point objects. This chapter reviews Newtonian mechanics for motion of many-body systems as well as for macroscopic sized bodies. Newton’s Law of Gravitation also is reviewed. The purpose of this review is to ensure that the reader has a solid foundation of elementary Newtonian mechanics upon which to build the powerful analytic Lagrangian and Hamiltonian approaches to classical dynamics.
@@ -2262,6 +2264,7 @@ The field inside the Earth is radial and is proportional to the distance from th
 Clearly method (c) is much simpler to solve for this case. In general, look for a symmetry that allows identification of a surface upon which the magnitude and direction of the field is constant. For such cases use Gauss’s law. Otherwise use methods (a) or (b) whichever one is easiest to apply. Further examples will not be given here since they are essentially identical to those discussed extensively in electrostatics.
 ::::
 
+(review-02-exercises)=
 ## 2.E: Review of Newtonian Mechanics (Exercises)
 
 1. Two particles are projected from the same point with velocities $v_1$ and $v_2$, at elevations $\alpha_1$ and $\alpha_2$, respectively $(\alpha_1 > \alpha_2)$. Show that if they are to collide in mid-air the interval between the firings must be 
@@ -2376,6 +2379,7 @@ $$
 
 14. If the gravitational field vector is independent of the radial distance within a sphere, find the function describing the mass density $\rho (r)$ of the sphere.
 
+(review-02-summary)=
 ## 2.S: Newtonian Mechanics (Summary)
 
 ### Newton's Laws of Motion

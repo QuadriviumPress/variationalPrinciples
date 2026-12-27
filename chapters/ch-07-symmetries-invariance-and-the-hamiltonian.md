@@ -9,6 +9,8 @@ label: ch-07-symmetries-invariance-and-the-hamiltonian
 
 # 7. Symmetries, Invariance and the Hamiltonian
 
+[Exercises](#review-07-exercises) · [Summary](#review-07-summary)
+
 ## 7.1: Introduction to Symmetries, Invariance, and the Hamiltonian
 
 The chapter $7$ discussion of Lagrangian dynamics illustrates the power of Lagrangian mechanics for deriving the equations of motion. In contrast to Newtonian mechanics, which is expressed in terms of force vectors acting on a system, the Lagrangian method, based on d’Alembert’s Principle or Hamilton’s Principle, is expressed in terms of the scalar kinetic and potential energies of the system. The Lagrangian approach is a sophisticated alternative to Newton’s laws of motion, that provides a simpler derivation of the equations of motion that allows constraint forces to be ignored. In addition, the use of Lagrange multipliers or generalized forces allows the Lagrangian approach to determine the constraint forces when these forces are of interest. The equations of motion, derived either from Newton’s Laws or Lagrangian dynamics, can be non-trivial to solve mathematically. It is necessary to integrate second-order differential equations, which for $n$ degrees of freedom, imply $2n$ constants of integration.
@@ -922,6 +924,7 @@ The crucial feature of the Hamiltonian is that it is expressed as $H\left( \math
 
 Hamiltonian mechanics will be derived two other ways. Chapter $8$ uses the Legendre transformation between the conjugate variables $\left( \mathbf{q}, \mathbf{\dot{q}},t\right)$ and $\left( \mathbf{q},\mathbf{p},t\right)$ where the generalized coordinate $\mathbf{q}$ and its conjugate generalized momentum, $\mathbf{p}$ are *independent.* This shows that Hamiltonian mechanics is based on the same variational principles as those used to derive Lagrangian mechanics. Chapter $9$ derives Hamiltonian mechanics directly from Hamilton’s Principle of Least action. Chapter $8$ will introduce the algebraic Hamiltonian mechanics, that is based on the Hamiltonian. The powerful capabilities provided by Hamiltonian mechanics will be described in chapter $15$.
 
+(review-07-exercises)=
 ## 7.E: Symmetries, Invariance and the Hamiltonian (Exercises)
 
 1. Consider a particle of mass
@@ -1130,6 +1133,7 @@ $$
     :alt: Three sticks stand end to end above a fixed base. The lower two are vertical and the upper one tilts slightly to the left.
     :::
 
+(review-07-summary)=
 ## 7.S: Symmetries, Invariance and the Hamiltonian (Summary)
 
 This chapter has explored the importance of symmetries and invariance in Lagrangian mechanics and has introduced the Hamiltonian. The following summarizes the important conclusions derived in this chapter.

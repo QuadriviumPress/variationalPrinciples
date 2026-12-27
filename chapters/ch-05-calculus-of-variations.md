@@ -9,6 +9,8 @@ label: ch-05-calculus-of-variations
 
 # 5. Calculus of Variations
 
+[Exercises](#review-05-exercises) · [Summary](#review-05-summary)
+
 ## 5.1: Introduction to the Calculus of Variations
 
 During the $18^{th}$ century, Bernoulli, who was a student of Leibniz, developed the field of variational calculus which underlies the integral variational approach to mechanics. He solved the brachistochrone problem which involves finding the path for which the transit time between two points is the shortest. The integral variational approach also underlies Fermat’s principle in optics, which can be used to derive that the angle of reflection equals the angle of incidence, as well as derive Snell’s law. Other applications of the calculus of variations include solving the catenary problem, finding the maximum and minimum distances between two points on a surface, polygon shapes having the maximum ratio of enclosed area to perimeter, or maximizing profit in economics. Bernoulli, developed the principle of virtual work used to describe equilibrium in static systems, and d’Alembert extended the principle of virtual work to dynamical systems. Euler, the preeminent Swiss mathematician of the $18^{th}$ century and a student of Bernoulli, developed the calculus of variations with full mathematical rigor. The culmination of the development of the Lagrangian variational approach to classical mechanics was done by Lagrange (1736-1813), who was a student of Euler.
@@ -1084,6 +1086,7 @@ This chapter has introduced the general principles of variational calculus neede
 
 This chapter has illustrated that variational principles provide a means of deriving more detailed information, such as the trajectories for the motion between given initial and final conditions, by requiring that scalar functionals have extrema values. For example, the solution of the brachistochrone problem determined the trajectory having the minimum transit time, based on only the magnitudes of the kinetic and gravitational potential energies. Similarly, the catenary shape of a suspended chain was derived by minimizing the gravitational potential energy. The calculus of variations uses Euler’s equations to determine directly the differential equations of motion of the system that lead to the functional of interest being stationary at an extremum. The Lagrangian and Hamiltonian variational approaches to classical mechanics are discussed in chapters $6-16$. The broad range of applicability, the flexibility, and the power provided by variational approaches to classical mechanics and modern physics will be illustrated.
 
+(review-05-exercises)=
 ## 5.E: Calculus of Variations (Exercises)
 
 1. Find the extremal of the functional
@@ -1155,6 +1158,7 @@ $$
 
 11. Show that the geodesic on the surface of a right circular cylinder is a segment of a helix.
 
+(review-05-summary)=
 ## 5.S: Calculus of Variations (Summary)
 
 ### Euler’s differential equation

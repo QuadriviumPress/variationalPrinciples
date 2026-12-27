@@ -9,6 +9,8 @@ label: ch-16-analytical-formulations-for-continuous-systems
 
 # 16. Analytical Formulations for Continuous Systems
 
+[Summary](#review-16-summary)
+
 ## 16.1: Introduction
 
 Lagrangian and Hamiltonian mechanics have been used to determine the equations of motion for discrete systems having a finite number of discrete variables $q_i$ where $1 \leq i \leq n$. There are important classes of systems where it is more convenient to treat the system as being continuous. For example, the interatomic spacing in solids is a few $10^{−10}m$ which is negligible compared with the size of typical macroscopic, three-dimensional solid objects. As a consequence, for wavelengths much greater than the atomic spacing in solids, it is useful to treat macroscopic crystalline lattice systems as continuous three-dimensional uniform solids, rather than as three-dimensional discrete lattice chains. Fluid and gas dynamics are other examples of continuous mechanical systems. Another important class of continuous systems involves the theory of fields, such as electromagnetic fields. Lagrangian and Hamiltonian mechanics of the continua extend classical mechanics into the advanced topic of field theory. This chapter goes beyond the scope of a typical undergraduate classical mechanics course in order to provide a brief glimpse of how Lagrangian and Hamiltonian mechanics can underlie advanced and important aspects of the mechanics of the continua, including field theory.
@@ -848,6 +850,7 @@ The importance of the inertia of the vortices is illustrated by the persistence 
 
 Considerable time and effort are expended by aerodynamicists and hydrodynamicists designing aircraft wings and ship hulls to maximize the length of laminar region of the boundary layer to minimize drag. When the Reynolds number is large the slightest imperfections in the shape of wing, such as a speck of dust, can trigger the transition from laminar to turbulent flow. The boundaries between adjacent large-scale coherent structures are sensitively identified in computer simulations by large divergence of the streamlines at any separatrix. A large positive, finite-time, Lyapunov exponent identifies divergence of the streamlines which occurs at a separatrix between adjacent large-scale coherent vortex structures, whereas the Lyapunov exponents are negative for converging streamlines within any coherent structure. Computations of turbulent flow often combine the use of finite-time Lyapunov exponents to identify coherent structures, plus Lagrangian mechanics for the equations of motion since the Lagrangian is a scalar function, it is frame independent, and it gives far better results for fluid motion than using Newtonian mechanics. Thus the Lagrangian approach in the continua is used extensively for calculations in aerodynamics, hydrodynamics, and studies of atmospheric phenomena such as convection, hurricanes, tornadoes, etc.
 
+(review-16-summary)=
 ## 16.9: Summary and Implications
 
 The goal of this chapter is to provide a glimpse into the classical mechanics of the continua which introduces the Lagrangian density and Hamiltonian density formulations of classical mechanics.

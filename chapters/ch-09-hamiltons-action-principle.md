@@ -9,6 +9,8 @@ label: ch-09-hamiltons-action-principle
 
 # 9. Hamilton's Action Principle
 
+[Summary](#review-09-summary)
+
 ## 9.1: Introduction to Hamilton's Action Principle
 
 Hamilton’s principle of stationary action was introduced in two papers published by Hamilton in $1834$ and $1835.$ Hamilton’s Action Principle provides the foundation for building Lagrangian mechanics that had been pioneered $46$ years earlier. Hamilton’s Principle now underlies theoretical physics and many other disciplines in mathematics and economics. In $1834$ Hamilton was seeking a theory of optics when he developed both his principle of stationary action, plus the field of Hamiltonian mechanics.
@@ -484,6 +486,7 @@ There are considerable advantages to deriving the equations of motion based on H
 
 In summary, the use of the single fundamental invariant quantity, action, as described above, provides a powerful and elegant framework, that was developed first for classical mechanics, but now is exploited in a wide range of science, engineering, and economics. An important feature of using the algebraic approach to classical mechanics is the tremendous arsenal of powerful mathematical techniques that have been developed for use of variational calculus applied to Lagrangian and Hamiltonian mechanics. Some of these variational techniques were presented in chapters $6$, $7$, $8$, and $9$, while others will be introduced in chapter $15$.
 
+(review-09-summary)=
 ## 9.S: Hamilton's Action Principle (Summary)
 
 The Hamilton’s 1834 publication, introducing both Hamilton’s Principle of Stationary Action and Hamiltonian mechanics, marked the crowning achievements for the development of variational principles in classical mechanics. A fundamental advantage of Hamiltonian mechanics is that it uses the conjugate coordinates $\mathbf{q}$, $\mathbf{p}$, plus time $t$, which is a considerable advantage in most branches of physics and engineering. Compared to Lagrangian mechanics, Hamiltonian mechanics has a significantly broader arsenal of powerful techniques that can be exploited to obtain an analytical solution of the integrals of the motion for complicated systems, as described in chapter $15$. In addition, Hamiltonian dynamics provides a means of determining the unknown variables for which the solution assumes a soluble form, and is ideal for study of the fundamental underlying physics in applications to fields such as quantum or statistical physics. As a consequence, Hamiltonian mechanics has become the preeminent variational approach used in modern physics.

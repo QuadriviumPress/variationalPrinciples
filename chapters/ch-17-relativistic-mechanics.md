@@ -9,6 +9,8 @@ label: ch-17-relativistic-mechanics
 
 # 17. Relativistic Mechanics
 
+[Exercises](#review-17-exercises) · [Summary](#review-17-summary)
+
 ## 17.1: Introduction to Relativistic Mechanics
 
 Newtonian mechanics incorporates the Newtonian concept of the complete separation of space and time. This theory reigned supreme from inception, in 1687, until November 1905 when Einstein pioneered the Special Theory of Relativity. Relativistic mechanics undermines the Newtonian concepts of absoluteness of time that is inherent to Newton’s formulation, as well as when recast in the Lagrangian and Hamiltonian formulations of classical mechanics. Relativistic mechanics has had a profound impact on twentieth-century physics and the philosophy of science. Classical mechanics is an approximation of relativistic mechanics that is valid for velocities much less than the velocity of light in vacuum. The term “relativity” refers to the fact that physical measurements are always made relative to some chosen reference frame. Naively one may think that the transformation between different reference frames is trivial and contains little underlying physics. However, Einstein showed that the results of measurements depend on the choice of coordinate system, which revolutionized our concept of space and time.
@@ -1139,6 +1141,7 @@ Polarized-light image of the M87 black hole
 
 Einstein’s theories of relativity have had an enormous impact on twentieth century physics and the philosophy of science. Relativistic mechanics is crucial to an understanding of the physics of the atom, nucleus and the substructure of the nucleons, but the impacts are minimal in everyday experience. As a consequence the enormous philosophical implications of Einstein’s theories of relativity may not be as readily apparent as other major developments during the 20$^{th}$ century. In spite of this, it is important to be cognizant of the consequences of these theories of nature. The Special Theory of Relativity replaces Newton’s Laws of motion; i.e. Newton’s law is only an approximation applicable for low velocities. The General Theory of Relativity replaces Newton’s Law of Gravitation and provides a natural explanation of the equivalence principle. Einstein’s theories of relativity imply a profound and fundamental change in the view of the separation of space, time, and mass, that contradicts the basic tenets that are the foundation of Newtonian mechanics. The Newtonian concepts of absolute frame of reference, plus the separation of space, time, and mass, are invalid at high velocities. Lagrangian and Hamiltonian variational approaches to classical mechanics provide the formalism necessary for handling relativistic mechanics. The present chapter has shown that logical extensions of Lagrangian and Hamiltonian mechanics lead to the relativistically-invariant extended Lagrangian and Hamiltonian formulations of mechanics which is adequate for handling one-body systems within the Special Theory of Relativity. However, major unsolved problems remain applying these formulations to systems having more than one body.
 
+(review-17-exercises)=
 ## 17.E: Relativistic Mechanics (Exercises)
 
 1. A relativistic snake of proper length $100$ $cm$ is traveling to the right across a butcher’s table at $v = 0.6c$. You hold two meat cleavers, one in each hand which are $100$ $cm$ apart. You strike the table simultaneously with both cleavers at the moment when the left cleaver lands just behind the tail of the snake. You rationalize that since the snake is moving with $\beta = 0.6$, then the length of the snake is Lorentz contracted by the factor $\gamma = \frac{5}{ 4}$ and thus the Lorentz-contracted length of the snake is $80$ $cm$ and thus will not be harmed. However, the snake reasons that relative to it the cleavers are moving at $\beta = 0.6$ and thus are only $80$ $cm$ apart when they strike the $100$ $cm$ long snake and thus it will be severed. Use the Lorentz transformation to resolve this paradox.
@@ -1177,6 +1180,7 @@ Einstein’s theories of relativity have had an enormous impact on twentieth cen
 
 8. A $K$ meson of rest energy $494$ $MeV$ decays into a $\mu$ meson of rest energy $106$ $MeV$ and a neutrino of zero rest energy. Find the kinetic energies of the $\mu$ meson and the neutrino into which the $K$ meson decays while at rest.
 
+(review-17-summary)=
 ## 17.S: Relativistic Mechanics (Summary)
 
 ### Special Theory of Relativity

@@ -9,6 +9,8 @@ label: ch-19-mathematical-methods-for-classical-mechanics
 
 # 19. Mathematical Methods for Classical Mechanics
 
+[Problems 19.3](#review-19-19-3) · [Problems 19.4](#review-19-19-4) · [Exercises 19.5](#review-19-19-5) · [Exercises 19.7](#review-19-19-7)
+
 ## 19.1: Introduction
 
 Development of classical mechanics has involved a close and synergistic interweaving of physics and mathematics, that continues to play a key role in these fields. The concepts of scalar and vector fields play a pivotal role in describing the force fields and particle motion in both the Newtonian formulation of classical mechanics and electromagnetism. Thus it is imperative that you be familiar with the sophisticated mathematical formalism used to treat multivariate scalar and vector fields in classical mechanics. Ordinary and partial differential equations up to second order, as well as integration of algebraic and trigonometric functions play a major role in classical mechanics. It is assumed that you already have a working knowledge of differential and integral calculus in sufficient depth to handle this material. Computer codes, such as Mathematica, MatLab, and Maple, or symbolic calculators, can be used to obtain mathematical solutions for complicated cases.
@@ -656,6 +658,7 @@ $$
 \mathbf{a} \times (\mathbf{b} \times \mathbf{c})=(\mathbf{a} \cdot \mathbf{c}) \mathbf{b} − (\mathbf{a} \cdot \mathbf{ b}) \mathbf{c} \tag{B.24} \label{eq-b-24}
 $$
 
+(review-19-19-3)=
 ### Problems
 
 1. Partition the following exercises among your collaborators. Once you have completed your problem, check with a classmate before writing it on the board. After you have verified that you have found the correct solution, write your answer in the space provided on the board, taking care to include the steps that you used to arrive at your solution. The following information is needed.
@@ -999,6 +1002,7 @@ $$
 
 The Frenet-Serret coordinates are used in the life sciences to describe the motion of a moving organism in a viscous medium. The Frenet-Serret coordinates also have applications to General Relativity.
 
+(review-19-19-4)=
 ### Problems
 
 1. The goal of this problem is to help you understand the origin of the equations that relate two different coordinate systems. Refer to diagrams for cylindrical and spherical coordinates as your teaching assistant explains how to arrive at expressions for $x_1$, $x_2$, and $x_3$ in terms of $\rho$, $\phi$, and $z$ and how to derive expressions for the velocity and acceleration vectors in cylindrical coordinates. Now try to relate spherical and rectangular coordinate systems. Your group should derive expressions relating the coordinates of the two systems, expressions relating the unit vectors and their time derivatives of the two systems, and finally, expressions for the velocity and acceleration in spherical coordinates.
@@ -1441,6 +1445,7 @@ $$
 
 It is necessary to introduce tensor algebra, given in appendix $19.5$, prior to discussion of the transformation properties of observables which is the topic of appendix $19.5.5$.
 
+(review-19-19-5)=
 ### Exercises
 
 1. Suppose the $x_2$-axis of a rectangular coordinate system is rotated by $30^{\circ}$ away from the $x_3$-axis around the $x_1$-axis.
@@ -2030,6 +2035,7 @@ $$
 
 The relationship between the functions $F(\mathbf{u}, \mathbf{w})$ and $G(\mathbf{v}, \mathbf{w})$ is symmetrical and each is said to be the Legendre transform of the other.
 
+(review-19-19-7)=
 ### Exercises
 
 1. Below you will find a set of integrals. Your teaching assistant will divide you into groups and each group will be assigned one integral to work on. Once your group has solved the integral, write the solution on the board in the space provided by the teaching assistant.

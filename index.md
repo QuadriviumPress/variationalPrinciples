@@ -11,6 +11,13 @@ University of Rochester River Campus Libraries, using the structured
 [LibreTexts](https://phys.libretexts.org/Bookshelves/Classical_Mechanics/Variational_Principles_in_Classical_Mechanics_(Cline)) edition for text and mathematics and the
 author PDF for reference.
 
+## Start reading
+
+Read the [Preface](front/preface.md) and [Prologue](front/prologue.md), or begin with
+[A Brief History of Classical Mechanics](chapters/ch-01-a-brief-history-of-classical-mechanics.md).
+Use the chapter summaries to review the main results. Where an exercise
+section is available, try deriving each result before consulting the text.
+
 ## Source and license
 
 © Douglas Cline (2017–2021), ISBN 978-0-9988372-3-9.
@@ -18,13 +25,6 @@ Licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 Suggested citation: Cline, D. (2021). *Variational Principles in Classical
 Mechanics* (3rd ed.). University of Rochester River Campus Libraries.
-
-## Preview locally
-
-```bash
-npm install
-npm run start
-```
 
 ## Table of contents
 
