@@ -1,4 +1,6 @@
 version: 1
+# Shared navigation, theme and link rules. Run npm ci first.
+extends: node_modules/@quadriviumpress/myst-tools/myst.base.yml
 project:
   id: variational-principles
   title: Variational Principles in Classical Mechanics
@@ -25,15 +27,6 @@ project:
     heading_2: false
     heading_3: false
     equation: false
-  # Remote hosts often answer 403, 404, or 5xx to the CI checker even when the
-  # page is fine in a browser. Internal links and missing files still fail.
-  error_rules:
-    - rule: link-resolves
-      severity: ignore
-      keys:
-        - "{http,https}://**"
-    - rule: doi-link-valid
-      severity: ignore
   toc:
     - file: index.md
     - file: front/preface.md
@@ -65,7 +58,6 @@ project:
     - file: SOURCES.md
       searchable: false
 site:
-  template: book-theme
   title: Variational Principles in Classical Mechanics
   options:
     style: css/custom.css
@@ -77,8 +69,3 @@ site:
   actions:
     - title: Original textbook
       url: http://classicalmechanics.lib.rochester.edu/
-  nav:
-    - title: Book catalogue
-      url: https://quadriviumpress.github.io/
-    - title: Sources & Attribution
-      url: /sources
