@@ -255,6 +255,8 @@ def write_myst_yml(outline: dict) -> None:
     book = outline["book"]
     lines = [
         "version: 1",
+        "# Shared navigation, theme and link rules. Run npm ci first.",
+        "extends: node_modules/@quadriviumpress/myst-tools/myst.base.yml",
         "project:",
         "  id: variational-principles",
         f"  title: {book['title']}",
@@ -305,14 +307,12 @@ def write_myst_yml(outline: dict) -> None:
         lines.extend(back_children)
     lines += [
         "site:",
-        "  template: book-theme",
         f"  title: {book['title']}",
         "  options:",
         "    favicon: images/favicon.svg",
         "  actions:",
         "    - title: Original textbook",
         f"      url: {book['source_url']}",
-        "  nav: []",
         "",
     ]
     Path(ROOT, "myst.yml").write_text("\n".join(lines), encoding="utf-8")
