@@ -1077,7 +1077,7 @@ This has a minimum value of $U (x_0) = U_0$ at $x = x_0$.
 :::{figure} ../images/lt-21304-3.12.3.png
 :label: fig-2-12-3
 :enumerator: 2.12.3
-:alt: Potential energy function U(x)/U_0 versus x/\delta for the diatomic molecule.
+:alt: Potential energy function U(x)/U₀ versus x/δ for the diatomic molecule.
 
 Potential energy function $U(x)/U_0$ versus $x/\delta$ for the diatomic molecule.
 :::
@@ -1438,7 +1438,7 @@ $$
 :::{figure} ../images/lt-21305-3.12.4.png
 :label: fig-2-12-6
 :enumerator: 2.12.6
-:alt: A rigid rotating body comprising a single mass m attached by a massless rod at a fixed angle \alpha shown at the instant when m happens to lie in the yz plane. As the body rotates about the z− axis the mass m has a velocity and momentum into the page (the negative x direction). Therefore the angular momentum {\bf L = r \times p} is in the direction shown which is not parallel to the angular velocity \omega.
+:alt: A rigid rotating body comprising a single mass m attached by a massless rod at a fixed angle α shown at the instant when m happens to lie in the yz plane. As the body rotates about the z− axis the mass m has a velocity and momentum into the page (the negative x direction). Therefore the angular momentum L = r × p is in the direction shown which is not parallel to the angular velocity ω.
 
 A rigid rotating body comprising a single mass $m$ attached by a massless rod at a fixed angle $\alpha$ shown at the instant when $m$ happens to lie in the $yz$ plane. As the body rotates about the $z$− axis the mass $m$ has a velocity and momentum into the page (the negative $x$ direction). Therefore the angular momentum ${\bf L = r \times p}$ is in the direction shown which is not parallel to the angular velocity $\omega$.
 :::
@@ -2254,7 +2254,7 @@ $$
 :::{figure} ../images/lt-21106-2.14.5.png
 :label: fig-2-14-5
 :enumerator: 2.14.5
-:alt: Gravitational field \mathbf{g} and gravitational potential \Phi of a uniformly-dense spherical mass distribution of radius R.
+:alt: Gravitational field g and gravitational potential Φ of a uniformly-dense spherical mass distribution of radius R.
 
 Gravitational field $\mathbf{g}$ and gravitational potential $\Phi$ of a uniformly-dense spherical mass distribution of radius $R$.
 :::

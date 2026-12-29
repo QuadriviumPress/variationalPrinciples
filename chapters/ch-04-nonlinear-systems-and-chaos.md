@@ -200,7 +200,7 @@ The state-space plot in [Figure 4.3.1](#fig-4-3-1) shows contours of constant en
 :::{figure} ../images/lt-16376-bifurcationplots.jpg
 :label: fig-4-3-1
 :enumerator: 4.3.1
-:alt: The left side shows the potential energy for a bimodal symmetric potential U(x) = 8 - 4x^2 + 0.5x^4. The right-hand figure shows contours of the sum of kinetic and potential energies on a state-space diagram. For total energies above the saddle point the particle follows peanut-shaped trajectories in statespace centered around (x, \dot{x}) = (0, 0). For total energies below the saddle point the particle will have closed trajectories about either of the two symmetric minima located at (x, \dot{x}) = (\pm 2, 0). Thus the system solution bifurcates when the total energy is below the saddle point.
+:alt: The left side shows the potential energy for a bimodal symmetric potential U(x) = 8 - 4x² + 0.5x⁴. The right-hand figure shows contours of the sum of kinetic and potential energies on a state-space diagram. For total energies above the saddle point the particle follows peanut-shaped trajectories in statespace centered around (x, ẋ) = (0, 0). For total energies below the saddle point the particle will have closed trajectories about either of the two symmetric minima located at (x, ẋ) = (± 2, 0). Thus the system solution bifurcates when the total energy is below the saddle point.
 
 The left side shows the potential energy for a bimodal symmetric potential $U(x) = 8 - 4x^2 + 0.5x^4$. The right-hand figure shows contours of the sum of kinetic and potential energies on a state-space diagram. For total energies above the saddle point the particle follows peanut-shaped trajectories in statespace centered around $(x,\dot{x}) = (0, 0)$. For total energies below the saddle point the particle will have closed trajectories about either of the two symmetric minima located at $(x, \dot{x}) = (\pm 2, 0)$. Thus the system solution bifurcates when the total energy is below the saddle point.
 :::
@@ -500,7 +500,7 @@ When the drive strength is increased to $\gamma =1.105,$ then the system does no
 :::{figure} ../images/lt-16378-statespacechaos3.jpg
 :label: fig-4-5-4
 :enumerator: 4.5.4
-:alt: Left: Space-space orbits for the driven damped pendulum with \gamma = 1.105. Note that the orbits do not repeat for cycles 25 to 200. Right: Time-state-space diagram for \gamma = 1.168. The plot shows 16 trajectories starting with different initial values in the range −0.15 < \theta < 0.15.
+:alt: Left: Space-space orbits for the driven damped pendulum with γ = 1.105. Note that the orbits do not repeat for cycles 25 to 200. Right: Time-state-space diagram for γ = 1.168. The plot shows 16 trajectories starting with different initial values in the range −0.15 < θ < 0.15.
 
 Left: Space-space orbits for the driven damped pendulum with $\gamma = 1.105$. Note that the orbits do not repeat for cycles 25 to 200. Right: Time-state-space diagram for $\gamma = 1.168$. The plot shows 16 trajectories starting with different initial values in the range $−0.15 < \theta < 0.15$.
 :::
@@ -553,7 +553,7 @@ The **bifurcation diagram** simplifies the presentation of the dynamical motion 
 :::{figure} ../images/lt-16382-bifurcationddpp.jpg
 :label: fig-4-6-2
 :enumerator: 4.6.2
-:alt: Bifurcation diagram samples the angular velocity \omega once per period for the driven, linearly-damped, plane pendulum plotted as a function of the drive strength \gamma. Regions of period doubling, and chaos, as well as islands of stability all are manifest as the drive strength \gamma is changed. Note that the limited number of samples causes broadening of the lines adjacent to bifurcations.
+:alt: Bifurcation diagram samples the angular velocity ω once per period for the driven, linearly-damped, plane pendulum plotted as a function of the drive strength γ. Regions of period doubling, and chaos, as well as islands of stability all are manifest as the drive strength γ is changed. Note that the limited number of samples causes broadening of the lines adjacent to bifurcations.
 
 Bifurcation diagram samples the angular velocity $\omega$ once per period for the driven, linearly-damped, plane pendulum plotted as a function of the drive strength $\gamma$. Regions of period doubling, and chaos, as well as islands of stability all are manifest as the drive strength $\gamma$ is changed. Note that the limited number of samples causes broadening of the lines adjacent to bifurcations.
 :::

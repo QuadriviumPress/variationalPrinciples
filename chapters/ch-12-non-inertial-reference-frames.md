@@ -362,7 +362,7 @@ The centrifugal acceleration $+\omega^2\mathbf{r}^{\prime}_{mov}$ is radially ou
 :::{figure} ../images/lt-21208-10.8.1.png
 :label: fig-12-8-1
 :enumerator: 12.8.1
-:alt: Force-free motion of a hockey puck sliding on a rotating frictionless table of radius R that is rotating with constant angular frequency \omega out of the page.
+:alt: Force-free motion of a hockey puck sliding on a rotating frictionless table of radius R that is rotating with constant angular frequency ω out of the page.
 
 Force-free motion of a hockey puck sliding on a rotating frictionless table of radius $R$ that is rotating with constant angular frequency $\omega$ out of the page.
 :::
@@ -623,7 +623,7 @@ The Routhian reduction method is used extensively in science and engineering to 
 :::{figure} ../images/lt-21213-10.9.1.png
 :label: fig-12-9-1
 :enumerator: 12.9.1
-:alt: Cranked plane pendulum that is cranked around the vertical axis with angular velocity \dot{\phi} = \omega.
+:alt: Cranked plane pendulum that is cranked around the vertical axis with angular velocity φ̇ = ω.
 
 Cranked plane pendulum that is cranked around the vertical axis with angular velocity $\dot{\phi} = \omega$.
 :::
@@ -683,7 +683,7 @@ The adjacent figure shows the phase-space diagrams for a plane pendulum rotating
 :::{figure} ../images/lt-21718-13.9.1.png
 :label: fig-12-9-2
 :enumerator: 12.9.2
-:alt: Phase-space diagrams for the plane pendulum cranked at angular velocity \omega about a vertical axis. [Figure 12.9.2a](#fig-12-9-2) is for \omega < \frac{g}{l} while 12.9.2b is for \omega > \frac{g}{l}.
+:alt: Phase-space diagrams for the plane pendulum cranked at angular velocity ω about a vertical axis. Figure 12.9.2a is for ω < g/l while 12.9.2b is for ω > g/l.
 
 Phase-space diagrams for the plane pendulum cranked at angular velocity $\omega$ about a vertical axis. [Figure 12.9.2a](#fig-12-9-2) is for $\omega < \frac{g}{l}$ while 12.9.2b is for $\omega > \frac{g}{l}$.
 :::
@@ -697,7 +697,7 @@ Consider the rotation of axially-symmetric, prolate-deformed nucleus. Many nucle
 :::{figure} ../images/lt-21212-10.9.3.png
 :label: fig-12-9-3
 :enumerator: 12.9.3
-:alt: Schematic diagram for the strong coupling of a nucleon to the deformation axis. The projection of I on the symmetry axis is K, and the projection of j is \Omega. For axial symmetry Noether’s theorem gives that the projection of the angular momentum K on the symmetry axis is a conserved quantity.
+:alt: Schematic diagram for the strong coupling of a nucleon to the deformation axis. The projection of I on the symmetry axis is K, and the projection of j is Ω. For axial symmetry Noether’s theorem gives that the projection of the angular momentum K on the symmetry axis is a conserved quantity.
 
 Schematic diagram for the strong coupling of a nucleon to the deformation axis. The projection of $I$ on the symmetry axis is $K$, and the projection of $j$ is $\Omega$. For axial symmetry Noether’s theorem gives that the projection of the angular momentum $K$ on the symmetry axis is a conserved quantity.
 :::

@@ -96,7 +96,7 @@ $$
 :::{figure} ../images/lt-21265-16.3.1.png
 :label: fig-17-3-1
 :enumerator: 17.3.1
-:alt: The dependence of the Lorentz \gamma factor on \frac{v}{c}.
+:alt: The dependence of the Lorentz γ factor on v/c.
 
 The dependence of the Lorentz $\gamma$ factor on $\frac{v}{c}$.
 :::

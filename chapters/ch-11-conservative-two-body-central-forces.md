@@ -275,7 +275,7 @@ Since $\frac{l^{2}}{\mu r^{3}}=\mu r\dot{\psi}^{2}$, the second term in Equation
 :::{figure} ../images/lt-21187-9.4.1.png
 :label: fig-11-4-1
 :enumerator: 11.4.1
-:alt: The attractive inverse-square law potential (\frac{k}{r}), the centrifugal potential (\frac{l^2}{2\mu r^2}), and the combined effective bound potential.
+:alt: The attractive inverse-square law potential (k/r), the centrifugal potential (l²/(2μ r²)), and the combined effective bound potential.
 
 The attractive inverse-square law potential $(\frac{k}{r})$, the centrifugal potential $(\frac{l^2}{2\mu r^2})$, and the combined effective bound potential.
 :::
@@ -1362,7 +1362,7 @@ Two moving bodies, that are interacting via a central force, scatter when the fo
 :::{figure} ../images/lt-21198-9.12.1.png
 :label: fig-11-12-1
 :enumerator: 11.12.1
-:alt: Scattering probability for an incident beam of cross sectional area A by a target body of cross sectional area \sigma.
+:alt: Scattering probability for an incident beam of cross sectional area A by a target body of cross sectional area σ.
 
 Scattering probability for an incident beam of cross sectional area A by a target body of cross sectional area $\sigma$.
 :::
@@ -1408,7 +1408,7 @@ N. B., the above proof assumed that the target size is larger than the cross sec
 :::{figure} ../images/lt-21199-9.12.2.png
 :label: fig-11-12-2
 :enumerator: 11.12.2
-:alt: The equivalent one-body problem for scattering of a reduced mass \mu by a force center in the center of mass system.
+:alt: The equivalent one-body problem for scattering of a reduced mass μ by a force center in the center of mass system.
 
 The equivalent one-body problem for scattering of a reduced mass $\mu$ by a force center in the center of mass system.
 :::
@@ -1815,7 +1815,7 @@ Both normal and inverse kinematics are illustrated in Figure 11.13.2 which shows
 :::{figure} ../images/lt-21203-9.13.3.png
 :label: fig-11-13-3
 :enumerator: 11.13.3
-:alt: Recoil energies, in MeV, versus laboratory scattering angle, shown on the left for scattering of 447 MeV ^{104}Pd by ^{208}Pb with Q = −5.0 MeV, and shown on the right for scattering of 894 MeV ^{208}Pb on ^{104}Pd with Q = −5.0 MeV.
+:alt: Recoil energies, in MeV, versus laboratory scattering angle, shown on the left for scattering of 447 MeV ¹⁰⁴Pd by ²⁰⁸Pb with Q = −5.0 MeV, and shown on the right for scattering of 894 MeV ²⁰⁸Pb on ¹⁰⁴Pd with Q = −5.0 MeV.
 
 Recoil energies, in $MeV$, versus laboratory scattering angle, shown on the left for scattering of $447$ $MeV$ $^{104}$Pd by $^{208}$Pb with $Q = −5.0$ $MeV$, and shown on the right for scattering of $894$ $MeV$ $^{208}$Pb on $^{104}$Pd with $Q = −5.0$ $MeV$.
 :::

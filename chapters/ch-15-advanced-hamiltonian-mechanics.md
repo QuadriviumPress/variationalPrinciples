@@ -2005,7 +2005,7 @@ where $C$, and $t_0$ are integration constants. For the harmonic oscillator, equ
 :::{figure} ../images/lt-21256-14.5.1.png
 :label: fig-15-5-1
 :enumerator: 15.5.1
-:alt: The potential energy V (q), (upper) and corresponding phase space (p,q) (middle) for the harmonic oscillator at four equally spaced total energies E. The corresponding action-angles (I \phi) resulting from a canonical transformation of this system are shown in the lower plot.
+:alt: The potential energy V (q), (upper) and corresponding phase space (p,q) (middle) for the harmonic oscillator at four equally spaced total energies E. The corresponding action-angles (I φ) resulting from a canonical transformation of this system are shown in the lower plot.
 
 The potential energy $V (q)$, (upper) and corresponding phase space $(p,q)$ (middle) for the harmonic oscillator at four equally spaced total energies $E$. The corresponding action-angles $(I \phi)$ resulting from a canonical transformation of this system are shown in the lower plot.
 :::

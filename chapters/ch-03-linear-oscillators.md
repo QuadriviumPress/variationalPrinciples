@@ -156,7 +156,7 @@ where $\omega = \sqrt{\frac{k}{m}}$. For unequal restoring force constants, $k_x
 :::{figure} ../images/lt-21112-3.4.1.png
 :label: fig-3-4-1
 :enumerator: 3.4.1
-:alt: Configuration plots of (x,y) where x = \cos(4t) and y = \cos(5t - \delta) at four different phase values \delta. The curves are called Lissajous figures
+:alt: Configuration plots of (x,y) where x = cos(4t) and y = cos(5t - δ) at four different phase values δ. The curves are called Lissajous figures
 
 Configuration plots of $(x,y)$ where $x = \cos(4t)$ and $y = \cos(5t - \delta)$ at four different phase values $\delta$. The curves are called Lissajous figures
 :::
@@ -232,7 +232,7 @@ It is interesting to look at the solutions for the equation of motion for a plan
 :::{figure} ../images/lt-21113-3.4.3.png
 :label: fig-3-4-3
 :enumerator: 3.4.3
-:alt: State space diagram for a plane pendulum. The \theta axis is in units of \pi radians. Note that \theta = +\pi and −\pi correspond to the same physical point, that is the phase diagram should be rolled into a cylinder connected at \theta = \pm \pi.
+:alt: State space diagram for a plane pendulum. The θ axis is in units of π radians. Note that θ = +π and −π correspond to the same physical point, that is the phase diagram should be rolled into a cylinder connected at θ = ± π.
 
 State space diagram for a plane pendulum. The \theta axis is in units of $\pi$ radians. Note that $\theta = +\pi$ and $−\pi$ correspond to the same physical point, that is the phase diagram should be rolled into a cylinder connected at $\theta = \pm \pi$.
 :::
@@ -693,7 +693,7 @@ $$
 :::{figure} ../images/lt-21117-3.6.4.png
 :label: fig-3-6-4
 :enumerator: 3.6.4
-:alt: Elastic (solid) and absorptive (dashed) amplitudes of the steady-state solution for \Gamma = 0.10 \omega_0.
+:alt: Elastic (solid) and absorptive (dashed) amplitudes of the steady-state solution for Γ = 0.10 ω₀.
 
 Elastic (solid) and absorptive (dashed) amplitudes of the steady-state solution for $\Gamma = 0.10$ $\omega_0$.
 :::
@@ -955,7 +955,7 @@ which is complex and has the famous Lorentz form.
 :::{figure} ../images/lt-21122-3.9.2.png
 :label: fig-3-9-2
 :enumerator: 3.9.2
-:alt: The intensity f(t)^2 and Fourier transform |G(w)|^2 of the free linearly-underdamped harmonic oscillator with \omega_0 = 10 and damping \Gamma = 1.
+:alt: The intensity f(t)² and Fourier transform |G(w)|² of the free linearly-underdamped harmonic oscillator with ω₀ = 10 and damping Γ = 1.
 
 The intensity $f(t)^2$ and Fourier transform $|G(w)|^2$ of the free linearly-underdamped harmonic oscillator with $\omega_0 = 10$ and damping $\Gamma = 1$.
 :::

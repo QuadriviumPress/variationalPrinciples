@@ -2335,7 +2335,7 @@ This relates the difference in values of a scalar field at two points to the lin
 :::{figure} ../images/lt-23023-h1.png
 :label: fig-19-9-1
 :enumerator: 19.9.1
-:alt: A volume V enclosed by a closed surface S is cut into two pieces at the surface S_{ab}. This gives V_1 enclosed by S_1 and V_1 enclosed by S_2.
+:alt: A volume V enclosed by a closed surface S is cut into two pieces at the surface S_ab. This gives V₁ enclosed by S₁ and V₁ enclosed by S₂.
 
 A volume V enclosed by a closed surface S is cut into two pieces at the surface $S_{ab}$. This gives V$_1$ enclosed by S$_1$ and V$_1$ enclosed by S$_2$.
 :::
@@ -2387,7 +2387,7 @@ This is called the [*Divergence Theorem*](https://math.libretexts.org/Bookshelve
 :::{figure} ../images/lt-23024-h2.png
 :label: fig-19-9-2
 :enumerator: 19.9.2
-:alt: Computation of flux out of an infinitesimal rectangular box, \Delta x, \Delta y, \Delta z.
+:alt: Computation of flux out of an infinitesimal rectangular box, Δx, Δy, Δz.
 
 Computation of flux out of an infinitesimal rectangular box, $\Delta x$, $\Delta y$, $\Delta z$.
 :::
@@ -2591,7 +2591,7 @@ Consider the infinitesimal rectangle $\Delta x\Delta y$ pointing in the $\wideha
 :::{figure} ../images/lt-23022-h4.png
 :label: fig-19-9-4
 :enumerator: 19.9.4
-:alt: Circulation around an infinitesimal rectangle \Delta x\Delta y in the z direction.
+:alt: Circulation around an infinitesimal rectangle ΔxΔy in the z direction.
 
 Circulation around an infinitesimal rectangle $\Delta x\Delta y$ in the z direction.
 :::
@@ -3009,7 +3009,7 @@ The general principles are best explained by first considering the response of a
 :::{figure} ../images/lt-23026-i1.png
 :label: fig-19-10-1
 :enumerator: 19.10.1
-:alt: Response of a underdamped linear oscillator with \omega = 10, and \Gamma = 2 to the following impulsive force. (a) Step function force F = 0 for t < 0 and F = m for t > 0. (b) Square-wave force where F = m for 0 < t<\tau for \tau = 3, and F = 0 at other times. (c) Delta-function impulse P = 1.
+:alt: Response of a underdamped linear oscillator with ω = 10, and Γ = 2 to the following impulsive force. (a) Step function force F = 0 for t < 0 and F = m for t > 0. (b) Square-wave force where F = m for 0 < t<τ for τ = 3, and F = 0 at other times. (c) Delta-function impulse P = 1.
 
 Response of a underdamped linear oscillator with $\omega = 10$, and $\Gamma = 2$ to the following impulsive force. (a) Step function force $F = 0$ for $t < 0$ and $F = m$ for $t > 0$. (b) Square-wave force where $F = m$ for $0 < t<\tau$ for $\tau = 3$, and $F = 0$ at other times. (c) Delta-function impulse $P = 1$.
 :::
@@ -3065,7 +3065,7 @@ This response to a delta function impulse is shown in [Figure 19.10.1c](#fig-19-
 :::{figure} ../images/lt-23029-i2.png
 :label: fig-19-10-2
 :enumerator: 19.10.2
-:alt: Decomposition of the function x( t) = 2 \sin ( t)+ \sin (5 t)+ \frac{1}{ 3} \sin (15 t)+ \frac{1}{ 5} \sin (25 t) into a time-ordered sequence of \delta-function samples.
+:alt: Decomposition of the function x( t) = 2 sin ( t)+ sin (5 t)+ 1/3 sin (15 t)+ 1/5 sin (25 t) into a time-ordered sequence of δ-function samples.
 
 Decomposition of the function $x( t) = 2 \sin ( t)+ \sin (5 t)+ \frac{1}{ 3} \sin (15 t)+ \frac{1}{ 5} \sin (25 t)$ into a time-ordered sequence of $\delta$-function samples.
 :::

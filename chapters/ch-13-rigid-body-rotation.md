@@ -64,7 +64,7 @@ There are two especially convenient choices for the fixed point $O$. If no point
 :::{figure} ../images/lt-21220-11.3.1.png
 :label: fig-13-3-1
 :enumerator: 13.3.1
-:alt: Infinitesimal displacement dr^{\prime} in the primed frame, broken into a part dr^R due to rotation of the primed frame plus a part dr^{\prime\prime} due to displacement with respect to this rotating frame.
+:alt: Infinitesimal displacement dr′ in the primed frame, broken into a part dr^R due to rotation of the primed frame plus a part dr′′ due to displacement with respect to this rotating frame.
 
 Infinitesimal displacement $dr^{\prime}$ in the primed frame, broken into a part $dr^R$ due to rotation of the primed frame plus a part $dr^{\prime\prime}$ due to displacement with respect to this rotating frame.
 :::
@@ -1264,7 +1264,7 @@ where $I_1 = I_2$ and $N = 0$ apply.
 :::{figure} ../images/lt-21275-11.20.1.png
 :label: fig-13-20-1
 :enumerator: 13.20.1
-:alt: The force-free symmetric top angular velocity \omega precesses on a conical trajectory about the body-fixed symmetry axis \mathbf{\hat{3}}.
+:alt: The force-free symmetric top angular velocity ω precesses on a conical trajectory about the body-fixed symmetry axis 3-hat.
 
 The force-free symmetric top angular velocity $\omega$ precesses on a conical trajectory about the body-fixed symmetry axis $\mathbf{\hat{3}}$.
 :::
@@ -1910,7 +1910,7 @@ The negative sign of the Routhian cancels out when used in the Lagrange equation
 :::{figure} ../images/lt-21281-11.23.3.png
 :label: fig-13-23-3
 :enumerator: 13.23.3
-:alt: Nutational motion of the body-fixed symmetry axis projected onto the space-fixed unit sphere. The three case are (a) \dot{\phi} never vanishes, (b) \dot{\phi} = 0 at \theta = \theta_2 (c) \dot{\phi} changes sign between \theta_1 and \theta_2,
+:alt: Nutational motion of the body-fixed symmetry axis projected onto the space-fixed unit sphere. The three case are (a) φ̇ never vanishes, (b) φ̇ = 0 at θ = θ₂ (c) φ̇ changes sign between θ₁ and θ₂,
 
 Nutational motion of the body-fixed symmetry axis projected onto the space-fixed unit sphere. The three case are (a) $\dot{\phi}$ never vanishes, (b) $\dot{\phi} = 0$ at $\theta = \theta_2$ (c) $\dot{\phi}$ changes sign between $\theta_1$ and $\theta_2$,
 :::
@@ -2181,7 +2181,7 @@ For example, consider the symmetric rotor that has its symmetry axis at an angle
 :::{figure} ../images/lt-21285-11.25.1.png
 :label: fig-13-25-1
 :enumerator: 13.25.1
-:alt: Rotation of circular disk about an axis that is at an angle \alpha to the symmetry axis of the circular disk.
+:alt: Rotation of circular disk about an axis that is at an angle α to the symmetry axis of the circular disk.
 
 Rotation of circular disk about an axis that is at an angle $\alpha$ to the symmetry axis of the circular disk.
 :::

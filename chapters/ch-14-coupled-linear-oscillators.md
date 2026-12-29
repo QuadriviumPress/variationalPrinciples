@@ -22,7 +22,7 @@ Consider the two-coupled linear oscillator, shown in [Figure 14.2.1](#fig-14-2-1
 :::{figure} ../images/lt-21225-12.2.1.png
 :label: fig-14-2-1
 :enumerator: 14.2.1
-:alt: Two coupled linear oscillators. The equilibrium spring-lengths are l for the outer springs and l^{\prime} for the coupling spring. The displacement from the stable locations are given by x_1 and x_2. The separation between the two masses is r and the location of the center-of-mass is R_{cm}.
+:alt: Two coupled linear oscillators. The equilibrium spring-lengths are l for the outer springs and l′ for the coupling spring. The displacement from the stable locations are given by x₁ and x₂. The separation between the two masses is r and the location of the center-of-mass is R_cm.
 
 Two coupled linear oscillators. The equilibrium spring-lengths are $l$ for the outer springs and $l^{\prime}$ for the coupling spring. The displacement from the stable locations are given by $x_1$ and $x_2$. The separation between the two masses is $r$ and the location of the center-of-mass is $R_{cm}$.
 :::
@@ -84,7 +84,7 @@ Since superposition applies for these linear equations, then the general solutio
 :::{figure} ../images/lt-21226-12.2.2.png
 :label: fig-14-2-2
 :enumerator: 14.2.2
-:alt: Displacement of each of two coupled linear harmonic oscillators with \kappa = 4 and \kappa^{\prime} = 1 in relative units.
+:alt: Displacement of each of two coupled linear harmonic oscillators with κ = 4 and κ′ = 1 in relative units.
 
 Displacement of each of two coupled linear harmonic oscillators with $\kappa = 4$ and $\kappa^{\prime} = 1$ in relative units.
 :::
@@ -142,7 +142,7 @@ where $\eta_1$ corresponds to angular frequencies $\omega_1$, and $\eta_2$ corre
 :::{figure} ../images/lt-21228-12.3.1.png
 :label: fig-14-3-1
 :enumerator: 14.3.1
-:alt: Motion of two coupled harmonic oscillators in the (x_1, x_2) spatial configuration space and in terms of the normal modes (\eta_1, \eta_2). Initial conditions are x_2 = D, x_1 = \dot{x}_1 = \dot{x}_2 = 0.
+:alt: Motion of two coupled harmonic oscillators in the (x₁, x₂) spatial configuration space and in terms of the normal modes (η₁, η₂). Initial conditions are x₂ = D, x₁ = ẋ₁ = ẋ₂ = 0.
 
 Motion of two coupled harmonic oscillators in the $(x_1, x_2)$ spatial configuration space and in terms of the normal modes $(\eta_1, \eta_2)$. Initial conditions are $x_2 = D, x_1 = \dot{x}_1 = \dot{x}_2 = 0$.
 :::
@@ -184,7 +184,7 @@ The $\eta_1$ mode, which has angular frequency $\omega_1 = \sqrt{\frac{\kappa +2
 :::{figure} ../images/lt-21229-12.4.1.png
 :label: fig-14-4-1
 :enumerator: 14.4.1
-:alt: Time dependence of the center-of-mass R_{cm} and relative separation r for two coupled linear oscillators assuming spring constants of \kappa = 4M and \kappa^{\prime} = M.
+:alt: Time dependence of the center-of-mass R_cm and relative separation r for two coupled linear oscillators assuming spring constants of κ = 4M and κ′ = M.
 
 Time dependence of the center-of-mass $R_{cm}$ and relative separation $r$ for two coupled linear oscillators assuming spring constants of $\kappa = 4M$ and $\kappa^{\prime} = M$.
 :::
@@ -1640,7 +1640,7 @@ $$
 :::{figure} ../images/lt-21243-12.10.1.png
 :label: fig-14-10-1
 :enumerator: 14.10.1
-:alt: Portion of a lattice chain of identical masses m connected by identical springs of spring constant \kappa. The displacement of the j^{th} mass from the equilibrium position is q_j assumed to be positive to the right.
+:alt: Portion of a lattice chain of identical masses m connected by identical springs of spring constant κ. The displacement of the jth mass from the equilibrium position is qⱼ assumed to be positive to the right.
 
 Portion of a lattice chain of identical masses $m$ connected by identical springs of spring constant $\kappa$. The displacement of the $j^{th}$ mass from the equilibrium position is $q_j$ assumed to be positive to the right.
 :::
@@ -1912,7 +1912,7 @@ Equation [14.109](#eq-14-109) is a dispersion relation that is identical to Equa
 :::{figure} ../images/lt-21245-12.10.4.png
 :label: fig-14-10-4
 :enumerator: 14.10.4
-:alt: Plot of the dispersion curve (\omega versus k) for a monoatomic linear lattice chain subject to only nearest neighbor interactions. The first Brillouin zone is the segment between −\frac{\pi}{d} \leq k \leq \frac{\pi}{d} which covers all independent solutions.
+:alt: Plot of the dispersion curve (ω versus k) for a monoatomic linear lattice chain subject to only nearest neighbor interactions. The first Brillouin zone is the segment between −π/d ≤ k ≤ π/d which covers all independent solutions.
 
 Plot of the dispersion curve ($\omega$ versus $k$) for a monoatomic linear lattice chain subject to only nearest neighbor interactions. The first Brillouin zone is the segment between $−\frac{\pi}{d} \leq k \leq \frac{\pi}{d}$ which covers all independent solutions.
 :::
