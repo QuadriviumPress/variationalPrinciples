@@ -490,7 +490,7 @@ Bolas thrown by a guacho.
 :::{figure} ../images/lt-11017-imageedit_3_9351945381.png
 :label: fig-2-9-2
 :enumerator: 2.9.2
-:alt: A hunter using bolas while mounted on a horse. (Public Domain; [Pearson Scott Foresman](https://en.Wikipedia.org/wiki/Pearson_Scott_Foresman))
+:alt: A hunter using bolas while mounted on a horse.
 
 A hunter using bolas while mounted on a horse. (Public Domain; [Pearson Scott Foresman](https://en.Wikipedia.org/wiki/Pearson_Scott_Foresman))
 :::
