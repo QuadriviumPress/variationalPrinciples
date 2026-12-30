@@ -18,6 +18,13 @@ Read the [Preface](front/preface.md) and [Prologue](front/prologue.md), or begin
 Use the chapter summaries to review the main results. Where an exercise
 section is available, try deriving each result before consulting the text.
 
+## Downloadable editions
+
+<!-- export-downloads:start -->
+The published site lists the available PDF and Word editions here, with their
+export dates and source revisions. The website may contain more recent changes.
+<!-- export-downloads:end -->
+
 ## Source and license
 
 © Douglas Cline (2017–2021), ISBN 978-0-9988372-3-9.
