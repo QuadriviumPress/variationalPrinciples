@@ -19,3 +19,13 @@ LIBRETEXTS_BASE = (
 )
 SOURCE_HOME = "http://classicalmechanics.lib.rochester.edu/"
 USER_AGENT = "QuadriviumPress-myst-converter/0.1 (OER CC BY-NC-SA reuse)"
+
+BOOK = {
+    "title": "Variational Principles in Classical Mechanics",
+    "authors": ["Douglas Cline"],
+    "edition": "3",
+    "license": "CC-BY-NC-SA-4.0",
+    "source_url": "http://classicalmechanics.lib.rochester.edu/",
+    "libretexts_url": LIBRETEXTS_BASE,
+    "isbn": "978-0-9988372-3-9",
+}

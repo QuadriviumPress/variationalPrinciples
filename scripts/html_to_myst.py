@@ -10,6 +10,8 @@ from urllib.parse import urljoin, urlparse, unquote
 
 from bs4 import BeautifulSoup, NavigableString, Tag
 
+from libretexts_rules import FOOTER_AUTHORS, finish_math, render_box
+
 SKIP_FOOTER_RE = re.compile(
     r"^(Contributors and Attributions|Footnotes|References|This page titled)",
     re.I,
@@ -59,7 +61,7 @@ def clean_math(tex: str) -> str:
     # everything after it — including the closing delimiter — is swallowed.
     tex = re.sub(r"(?<!\\)%", "", tex)
     # LibreTexts often uses \[4pt] spacing in align — keep as-is (valid amsmath)
-    return tex.strip()
+    return finish_math(tex)
 
 
 # A row break inside amsmath is "\\", so "\\(" is a break followed by an open
@@ -337,7 +339,7 @@ class HtmlToMyst:
                 return ""
             if SKIP_FOOTER_RE.match(text):
                 return ""
-            if text.startswith("Douglas Cline"):
+            if text.startswith(FOOTER_AUTHORS):
                 return ""
             return text
 
@@ -495,16 +497,7 @@ class HtmlToMyst:
         if not body and not title:
             return ""
 
-        # A nested list-table already uses four colons.
-        fence = ":::::" if "::::{list-table}" in body else "::::"
-        head = fence + (f"{{admonition}} {title}" if title else "{note}")
-        lines = [head]
-        if title:
-            lines.append(f":class: {kind}")
-        lines.append("")
-        lines.append(body)
-        lines.append(fence)
-        return "\n".join(lines)
+        return render_box(kind, title, body)
 
     def _figure(self, node: Tag) -> str:
         img = node.find("img")
