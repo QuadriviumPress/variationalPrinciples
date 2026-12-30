@@ -27,6 +27,9 @@ project:
     heading_2: false
     heading_3: false
     equation: false
+  abbreviations:
+    FWHM: full width at half maximum
+    LIGO: Laser Interferometer Gravitational-Wave Observatory
   toc:
     - file: index.md
     - file: front/preface.md
@@ -60,6 +63,7 @@ project:
 site:
   title: Variational Principles in Classical Mechanics
   options:
+    outline_maxdepth: 2
     style: css/custom.css
     favicon: images/favicon.svg
     logo: images/logo.svg

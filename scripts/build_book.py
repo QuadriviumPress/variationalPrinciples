@@ -141,6 +141,9 @@ def write_myst_yml(outline: dict) -> None:
         # as \tag{}. Auto-numbering would renumber every display equation from
         # 1 per page — including the ones marked \notag.
         "    equation: false",
+        "  abbreviations:",
+        "    FWHM: full width at half maximum",
+        "    LIGO: Laser Interferometer Gravitational-Wave Observatory",
         "  toc:",
         "    - file: index.md",
     ]
@@ -164,6 +167,7 @@ def write_myst_yml(outline: dict) -> None:
         "site:",
         f"  title: {book['title']}",
         "  options:",
+        "    outline_maxdepth: 2",
         "    favicon: images/favicon.svg",
         "  actions:",
         "    - title: Original textbook",
