@@ -251,7 +251,7 @@ $$
 
 That is the two solutions are split equally spaced about the single uncoupled oscillator value given by Equation [14.23](#eq-14-23). Note that the single uncoupled oscillator frequency $\omega_0$ depends on the coupling strength $\kappa'$.
 
-This splitting of the characteristic frequencies is a feature exhibited by many systems of $n$ identical oscillators where half of the frequencies are shifted upwards and half downward. If $n$ is odd, then the central frequency is unshifted as illustrated for the case of $n = 3$. An example of this behavior is the Zeeman effect where the magnetic field couples the atomic motion resulting in a hyperfine splitting of the energy levels of the form illustrated.
+This splitting of the characteristic frequencies is a feature exhibited by many systems of $n$ identical oscillators where half of the frequencies are shifted upwards and half downward. If $n$ is odd, then the central frequency is unshifted as illustrated for the case of $n = 3$. An example of this behavior is the {term}`Zeeman effect` where the magnetic field couples the atomic motion resulting in a hyperfine splitting of the energy levels of the form illustrated.
 
 :::{figure} ../images/lt-10930-12.6.png
 :label: fig-14-5-1

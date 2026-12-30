@@ -15,7 +15,7 @@ label: ch-16-analytical-formulations-for-continuous-systems
 
 Lagrangian and Hamiltonian mechanics have been used to determine the equations of motion for discrete systems having a finite number of discrete variables $q_i$ where $1 \leq i \leq n$. There are important classes of systems where it is more convenient to treat the system as being continuous. For example, the interatomic spacing in solids is a few $10^{−10}m$ which is negligible compared with the size of typical macroscopic, three-dimensional solid objects. As a consequence, for wavelengths much greater than the atomic spacing in solids, it is useful to treat macroscopic crystalline lattice systems as continuous three-dimensional uniform solids, rather than as three-dimensional discrete lattice chains. Fluid and gas dynamics are other examples of continuous mechanical systems. Another important class of continuous systems involves the theory of fields, such as electromagnetic fields. Lagrangian and Hamiltonian mechanics of the continua extend classical mechanics into the advanced topic of field theory. This chapter goes beyond the scope of a typical undergraduate classical mechanics course in order to provide a brief glimpse of how Lagrangian and Hamiltonian mechanics can underlie advanced and important aspects of the mechanics of the continua, including field theory.
 
-:::{figure} ../images/lt-23572-mindtouch.jpg
+:::{figure} ../images/lt-23572-mindtouch.avif
 :label: fig-16-1-1
 :enumerator: 16.1.1
 :alt: Rubber bands are one type of elastic solid that can be described with continuous formalism. (CC BY-SA 3.0; Bill Ebbesen)
@@ -239,9 +239,9 @@ Note that Equation [16.31](#eq-16-31) differs from that for discontinuous system
 
 ## 16.5: Linear Elastic Solids
 
-Elasticity is a property of matter where the atomic forces in matter act to restore the shape of a solid when distorted due to the application of external forces. A perfectly elastic material returns to its original shape if the external force producing the deformation is removed. Materials are elastic when the external forces do not exceed the elastic limit. Above the elastic limit, solids can exhibit plastic flow and concomitant heat dissipation. Such non-elastic behavior in solids occurs when they are subject to strong external forces.
+{term}`Elasticity` is a property of matter where the atomic forces in matter act to restore the shape of a solid when distorted due to the application of external forces. A perfectly elastic material returns to its original shape if the external force producing the deformation is removed. Materials are elastic when the external forces do not exceed the elastic limit. Above the elastic limit, solids can exhibit plastic flow and concomitant heat dissipation. Such non-elastic behavior in solids occurs when they are subject to strong external forces.
 
-The discussion of linear systems, in chapters $3$ and $14$, focused on one dimensional systems, such as the linear chain, where the transverse rigidity of the chain was ignored. An extension of the one-dimensional linear chain to two-dimensional membranes, such as a drum skin, is straightforward if the membrane is thin enough so that the rigidity of the membrane can be ignored. Elasticity for three-dimensional solids requires accounting for the strong elastic forces exerted against any change in shape in addition to elastic forces opposing change in volume. The stiffness of solids to changes in shape, or volume, is best represented using the concepts of stress and strain.
+The discussion of linear systems, in chapters $3$ and $14$, focused on one dimensional systems, such as the linear chain, where the transverse rigidity of the chain was ignored. An extension of the one-dimensional linear chain to two-dimensional membranes, such as a drum skin, is straightforward if the membrane is thin enough so that the rigidity of the membrane can be ignored. Elasticity for three-dimensional solids requires accounting for the strong elastic forces exerted against any change in shape in addition to elastic forces opposing change in volume. The stiffness of solids to changes in shape, or volume, is best represented using the concepts of {term}`stress` and {term}`strain`.
 
 Forces in matter can be divided into two classes;
 
@@ -353,7 +353,7 @@ $$
 E \equiv \frac{T_{11}}{ \sigma_{11}} = \frac{\mu (3\lambda + 2\mu )}{ (\lambda + \mu ) } \tag{16.46} \label{eq-16-46}
 $$
 
-2)*Bulk modulus* $B = \frac{\Delta V}{V}$ defines the relative dilation or compression of a bodies volume to pressure applied uniformly in all directions.
+2)*{term}`Bulk modulus`* $B = \frac{\Delta V}{V}$ defines the relative dilation or compression of a bodies volume to pressure applied uniformly in all directions.
 
 $$
 B = \lambda + \frac{2}{ 3} \mu \tag{16.47} \label{eq-16-47}

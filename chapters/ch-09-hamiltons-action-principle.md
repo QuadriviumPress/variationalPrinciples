@@ -151,7 +151,7 @@ $$
 \frac{dS}{dt}=\mathbf{p\cdot \dot{q}}-H(\mathbf{q,p,}t)\tag{9.18} \label{eq-9-18}
 $$
 
-Combining equations [9.17](#eq-9-17) and [9.18](#eq-9-18) gives the *Hamilton-Jacobi equation* which is discussed in chapter $15.4$. 
+Combining equations [9.17](#eq-9-17) and [9.18](#eq-9-18) gives the *{term}`Hamilton-Jacobi equation`* which is discussed in chapter $15.4$. 
 $$
 \frac{\partial S}{\partial t}+H(\mathbf{q,p,}t)=0\tag{9.19} \label{eq-9-19}
 $$

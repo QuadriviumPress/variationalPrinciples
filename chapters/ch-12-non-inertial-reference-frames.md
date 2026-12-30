@@ -249,7 +249,7 @@ $$
 
 The scalar product $\mathbf{v} \cdot \mathbf{v}$ is the same in any rotated frame and can be evaluated in terms of the rotating frame variables using the same decomposition of the translational plus rotational motion as used previously and given in equation $(12.4.4)$.
 
-Equation $(12.4.4)$ decomposes the velocity in the fixed inertial frame $\mathbf{v}_{fix}$ into four vector terms, the translational velocity $\mathbf{V}_{fix}$ of the translating frame, the velocity in the rotating-translating frame $\mathbf{v}^{\prime\prime}_{rot}$, and rotational velocity $(\omega \times \mathbf{r}^{\prime}_{mov})$. Using equations [12.29](#eq-12-29) and $(12.4.4)$, plus appendix equation $19.2.21$ for the triple products, gives that the Lagrangian evaluated using $\mathbf{v}_{fix}\cdot \mathbf{v}_{fix}$ equals
+Equation $(12.4.4)$ decomposes the velocity in the fixed inertial frame $\mathbf{v}_{fix}$ into {term}`four vector` terms, the translational velocity $\mathbf{V}_{fix}$ of the translating frame, the velocity in the rotating-translating frame $\mathbf{v}^{\prime\prime}_{rot}$, and rotational velocity $(\omega \times \mathbf{r}^{\prime}_{mov})$. Using equations [12.29](#eq-12-29) and $(12.4.4)$, plus appendix equation $19.2.21$ for the triple products, gives that the Lagrangian evaluated using $\mathbf{v}_{fix}\cdot \mathbf{v}_{fix}$ equals
 
 $$
 L = \frac{1}{2} m \left[ \mathbf{V}_{fix}\cdot \mathbf{V}_{fix} + \mathbf{v}^{\prime\prime}_{rot} \cdot \mathbf{v}^{\prime\prime}_{rot} + 2\mathbf{V}_{fix} \cdot \mathbf{v}^{\prime\prime}_{rot} + 2\mathbf{V}_{fix} \cdot (\omega \times \mathbf{r}^{\prime}_{mov})+2\mathbf{v}^{\prime\prime}_{rot} \cdot (\omega \times \mathbf{r}^{\prime}_{mov})+(\omega \times \mathbf{r}^{\prime}_{mov})^2 \right] −U(r) \tag{12.30} \label{eq-12-30}
@@ -967,7 +967,7 @@ In the battle of the River de la Plata, during World War 2, the gunners on the B
 
 Weather systems on Earth provide a classic example of motion in a rotating coordinate system. In the northern hemisphere, air flowing into a low-pressure region is deflected to the right causing counterclockwise circulation, whereas air flowing out of a high-pressure region is deflected to the right causing a clockwise circulation. Trade winds on the Earth result from air rising or sinking due to thermal activity combined with the Coriolis effect. Similar behavior is observed on other planets such as the Red Spot on Jupiter.
 
-For a fluid or gas, equation****$(12.6.8)$ can be written in terms of the fluid density $\rho$ in the form
+For a fluid or gas, equation$(12.6.8)$ can be written in terms of the fluid density $\rho$ in the form
 
 $$
 \rho \mathbf{a}" = −\boldsymbol{\nabla}P − \rho [2\boldsymbol{\omega} \times \mathbf{v}" − \boldsymbol{\omega} \times (\boldsymbol{\omega} \times \mathbf{r}^{\prime} )] \tag{12.68} \label{eq-12-68}

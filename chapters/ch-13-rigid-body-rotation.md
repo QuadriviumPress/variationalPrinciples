@@ -29,7 +29,7 @@ A body can be constrained to rotate about a fixed point of the body but the orie
 
 The prior discussion in chapter $(2.12)$ showed that rigid-body rotation is more complicated than assumed in introductory treatments of rigid-body rotation. It is necessary to expand the concept of moment of inertia to the concept of the inertia tensor, plus the fact that the angular momentum may not point along the rotation axis. The most general case requires consideration of rotation about a body-fixed point where the orientation of the axis of rotation is unconstrained. The concept of the inertia tensor of a rotating body is crucial for describing rigid-body motion. It will be shown that working in the body-fixed coordinate frame of a rotating body allows a description of the equations of motion in terms of the inertia tensor for a given point of the body, and that it is possible to rotate the body-fixed coordinate system into a principal axis system where the inertia tensor is diagonal. For any principal axis, the angular momentum is parallel to the angular velocity if it is aligned with a principal axis. The use of a **principal axis** system greatly simplifies treatment of rigid-body rotation and exploits the powerful and elegant matrix algebra mentioned in appendix $19.1$.
 
-The following discussion of rigid-body rotation is broken into three topics, (1) the inertia tensor of the rigid body, (2) the transformation between the rotating body-fixed coordinate system and the laboratory frame, i.e., the Euler angles specifying the orientation of the body-fixed coordinate frame with respect to the laboratory frame, and (3) Lagrange and Euler’s equations of motion for rigid-bodies. This is followed by a discussion of practical applications.
+The following discussion of rigid-body rotation is broken into three topics, (1) the inertia tensor of the rigid body, (2) the transformation between the rotating body-fixed coordinate system and the laboratory frame, i.e., the {term}`Euler angles` specifying the orientation of the body-fixed coordinate frame with respect to the laboratory frame, and (3) Lagrange and Euler’s equations of motion for rigid-bodies. This is followed by a discussion of practical applications.
 
 ## 13.2: Rigid-body Coordinates
 
@@ -944,7 +944,7 @@ The use of three different coordinate systems, space-fixed, the intermediate lin
 ::::{admonition} Example 13.13.1: Euler angle transformation
 :class: example
 
-The definition of the Euler angles can be confusing, therefore it is useful to illustrate their use for a rotational transformation of a primed frame $(x^{\prime}, y^{\prime} , z^{\prime} )$ to an unprimed frame $(x,y,z)$. Assume the first rotation about the $z^{\prime}$ axis, is $\phi = 30^{\circ}$
+The definition of the Euler angles can be confusing, therefore it is useful to illustrate their use for a {term}`rotational transformation` of a primed frame $(x^{\prime}, y^{\prime} , z^{\prime} )$ to an unprimed frame $(x,y,z)$. Assume the first rotation about the $z^{\prime}$ axis, is $\phi = 30^{\circ}$
 
 $$
 \lambda_{\phi} = \begin{pmatrix} \frac{\sqrt{3}}{2} & \frac{1}{2} & 0 \\ −\frac{1}{2} & \frac{\sqrt{3}}{2} & 0 \\ 0 & 0 & 1 \end{pmatrix} \notag
@@ -1443,7 +1443,7 @@ $$
 \begin{align} \notag \boldsymbol{\omega} &= \hat{\mathbf{e}}_3 \times \left(\frac{d\hat{\mathbf{e}}_3}{dt}\right)_{space} + \omega_3\hat{\mathbf{e}}_3 \\[4pt] \notag &= \frac{L}{I_1} \hat{\mathbf{e}}_3 \times (\hat{\mathbf{z}} \times \hat{\mathbf{e}}_3) + \left( \frac{L \cos \alpha}{ I_3} \right) \hat{\mathbf{e}}_3 \\[4pt] &= \frac{L}{ I_1} \hat{\mathbf{z}} + L \cos \alpha \left( \frac{I_1 − I_3}{ I_1I_3}\right) \hat{\mathbf{e}}_3 \end{align}
 $$
 
-That is, the symmetry axis of the axially-symmetric rigid rotor makes an angle $\theta$ to the angular momentum vector $L\hat{\mathbf{z}}$ and precesses around $L\hat{\mathbf{z}}$ with a constant angular velocity $\frac{L}{I_1}$ while the axial spin of the rigid body has a constant value $\frac{L}{I_3}$. Thus, in the precessing frame, the rigid body appears to rotate about its fixed symmetry axis with a constant angular velocity $\frac{L \cos \alpha}{I_3} − \frac{L \cos \alpha}{I_1} = L \cos \alpha \left(\frac{I_1−I_3}{I_1 I_3}\right)$. The precession of the symmetry axis looks like a wobble superimposed on the spinning motion about the body-fixed symmetry axis. The angular precession rate in the space-fixed frame can be deduced by using the fact that
+That is, the symmetry axis of the axially-symmetric rigid rotor makes an angle $\theta$ to the angular momentum vector $L\hat{\mathbf{z}}$ and precesses around $L\hat{\mathbf{z}}$ with a constant angular velocity $\frac{L}{I_1}$ while the axial spin of the rigid body has a constant value $\frac{L}{I_3}$. Thus, in the precessing frame, the rigid body appears to rotate about its fixed symmetry axis with a constant angular velocity $\frac{L \cos \alpha}{I_3} − \frac{L \cos \alpha}{I_1} = L \cos \alpha \left(\frac{I_1−I_3}{I_1 I_3}\right)$. The precession of the symmetry axis looks like a wobble superimposed on the spinning motion about the body-fixed symmetry axis. The angular {term}`precession rate` in the space-fixed frame can be deduced by using the fact that
 
 $$
 \dot{\phi} \sin \theta = \omega \sin \alpha \tag{13.138} \label{eq-13-138}
@@ -1560,7 +1560,7 @@ These results are identical to those given in equations [13.120](#eq-13-120) and
 ::::{admonition} Example 13.20.1: Precession rate for torque-free rotating symmetric rigid rotor
 :class: example
 
-Table 13.20.1 lists the precession and spin angular velocities, in the space-fixed frame, for torque-free rotation of three extreme symmetric-top geometries spinning with constant angular momentum $\omega$ when the motion is slightly perturbed such that $\omega$ is at a small angle $\alpha$ to the symmetry axis. Note that this assumes the perpendicular axis theorem, equation $(13.9.1)$ which states that for a thin laminae $I_1 + I_2 = I_3$ giving, for a thin circular disk, $I_1 = I_2$ and thus $I_3 = 2I_1$.
+Table 13.20.1 lists the precession and spin angular velocities, in the space-fixed frame, for torque-free rotation of three extreme symmetric-top geometries spinning with constant angular momentum $\omega$ when the motion is slightly perturbed such that $\omega$ is at a small angle $\alpha$ to the symmetry axis. Note that this assumes the {term}`perpendicular axis theorem`, equation $(13.9.1)$ which states that for a thin laminae $I_1 + I_2 = I_3$ giving, for a thin circular disk, $I_1 = I_2$ and thus $I_3 = 2I_1$.
 
 | Rigid-body symmetric shape | Principal moment ratio $\frac{I_3}{I_1}$ | Precession rate $\dot{\phi}$ | Spin rate $\dot{\psi}$ |
 | --- | --- | --- | --- |
@@ -1575,7 +1575,7 @@ The precession angular velocity in the space frame ranges between 0 to $2\omega$
 
 ## 13.21: Torque-free rotation of an asymmetric rigid rotor
 
-The Euler equations of motion for the case of torque-free rotation of an asymmetric (triaxial) rigid rotor about the center of mass, with principal moments of inertia $I_1 \neq I_2 \neq I_3$, lead to more complicated motion than for the symmetric rigid rotor.[^13-21-3] The general features of the motion of the asymmetric rotor can be deduced using the conservation of angular momentum and rotational kinetic energy.
+The Euler equations of motion for the case of torque-free rotation of an asymmetric (triaxial) rigid rotor about the center of mass, with principal moments of inertia $I_1 \neq I_2 \neq I_3$, lead to more complicated motion than for the symmetric rigid rotor.[^13-21-3] The general features of the motion of the {term}`asymmetric rotor` can be deduced using the conservation of angular momentum and rotational kinetic energy.
 
 :::{figure} ../images/lt-21277-11.21.1.png
 :label: fig-13-21-1

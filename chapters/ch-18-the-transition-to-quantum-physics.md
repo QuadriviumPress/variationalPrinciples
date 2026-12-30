@@ -290,7 +290,7 @@ $$
 \hat{H} = − \frac{\hbar^2 }{2\mu} \nabla^2 + U(r) \tag{18.31} \label{eq-18-31}
 $$
 
-In 1926, Max Born and Norbert Wiener introduced the operator formalism into matrix mechanics for prediction of observables and this has become an integral part of quantum theory. In the operator formalism, the observables are represented by operators that project the corresponding observable from the wavefunction. That is, the quantum operator formalism for the assumed momentum and energy operators, that operate on the wavefunction $\psi$, are
+In 1926, Max Born and {term}`Norbert Wiener` introduced the operator formalism into matrix mechanics for prediction of observables and this has become an integral part of quantum theory. In the operator formalism, the observables are represented by operators that project the corresponding observable from the wavefunction. That is, the quantum operator formalism for the assumed momentum and energy operators, that operate on the wavefunction $\psi$, are
 
 $$
 p_j = \frac{\hbar}{ i} \frac{\partial}{ \partial q_j} \quad E = −\frac{\hbar}{ i} \frac{\partial}{ \partial t} \tag{18.32} \label{eq-18-32}

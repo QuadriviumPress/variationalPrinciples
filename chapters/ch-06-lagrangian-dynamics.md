@@ -1281,7 +1281,7 @@ c) Reaction force $N$ is negative:
 Here the mass is not subject to any constraints and it is in free fall.
 ::::
 
-The above example illustrates the flexibility provided by Lagrangian mechanics that allows simultaneous use of Lagrange multipliers, generalized forces, and scalar potential to handle combinations of several holonomic and nonholonomic constraints for a complicated problem.
+The above example illustrates the flexibility provided by Lagrangian mechanics that allows simultaneous use of Lagrange multipliers, generalized forces, and scalar potential to handle combinations of several holonomic and {term}`nonholonomic constraints` for a complicated problem.
 
 [^6-9-3]: This problem is solved in detail in example 3.19 of "Classical Mechanics and Relativity". by Muller-Kirsten $\left[ Mu06\right]$.
 
@@ -1300,7 +1300,7 @@ $$
 \begin{align} \mathbf{\nabla \cdot E} &\mathbf{=}& \frac{\rho }{\varepsilon _{0}} \\ \mathbf{\nabla \times E+}\frac{\partial \mathbf{B}}{\partial t} &=&0 \notag \\ \mathbf{\nabla \cdot B} &\mathbf{=}&0 \notag \\ \mathbf{\nabla \times B-}\mu _{0}\varepsilon _{0}\frac{\partial \mathbf{E}}{ \partial t} &=&\mathbf{J} \notag\end{align}
 $$
 
-Since $\mathbf{\nabla \cdot B=}0$ then it follows from Appendix $19.8$ that $\mathbf{B}$****can be represented by the curl of a vector potential, $\mathbf{A,}$ that is
+Since $\mathbf{\nabla \cdot B=}0$ then it follows from Appendix $19.8$ that $\mathbf{B}$can be represented by the curl of a vector potential, $\mathbf{A,}$ that is
 
 $$
 \mathbf{B=\nabla \times A}

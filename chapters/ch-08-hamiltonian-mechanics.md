@@ -61,7 +61,7 @@ $$
 \mathbf{v=\nabla }_{\mathbf{u}}F(\mathbf{u,w}) \tag{8.5} \label{eq-8-5}
 $$
 
-and where $\mathbf{w}$ designates passive variables. The function $\mathbf{ \nabla }_{\mathbf{u}}F(\mathbf{u,w})$ is the first-order derivative, (gradient) of $F(\mathbf{u,w})$ with respect to the components of the vector $\mathbf{u}$. The Legendre transform states that the inverse formula can always be written as a first-order derivative
+and where $\mathbf{w}$ designates passive variables. The function $\mathbf{ \nabla }_{\mathbf{u}}F(\mathbf{u,w})$ is the first-order derivative, (gradient) of $F(\mathbf{u,w})$ with respect to the components of the vector $\mathbf{u}$. The {term}`Legendre transform` states that the inverse formula can always be written as a first-order derivative
 
 $$
 \mathbf{u=\nabla }_{\mathbf{v}}G(\mathbf{v,w})\tag{8.6} \label{eq-8-6}
@@ -83,7 +83,7 @@ $$
 
 The relationship between the functions $F(\mathbf{u,w})$ and $G(\mathbf{v,w})$ is symmetrical and each is said to be the Legendre transform of the other.
 
-The general Legendre transform can be used to relate the Lagrangian and Hamiltonian by identifying the active variables $\mathbf{v}$****with $\mathbf{p,}$ and $\mathbf{u}$ with $\mathbf{\dot{q},}$ the passive variable $\mathbf{w}$ with $\mathbf{q,}t$, and the corresponding functions $F(\mathbf{ u,w)=}L(\mathbf{q,\dot{q},}t)$ and $G(\mathbf{v,w)=}H(\mathbf{q,p,}t )$. Thus the generalized momentum $(8.1.1)$ corresponds to
+The general Legendre transform can be used to relate the Lagrangian and Hamiltonian by identifying the active variables $\mathbf{v}$with $\mathbf{p,}$ and $\mathbf{u}$ with $\mathbf{\dot{q},}$ the passive variable $\mathbf{w}$ with $\mathbf{q,}t$, and the corresponding functions $F(\mathbf{ u,w)=}L(\mathbf{q,\dot{q},}t)$ and $G(\mathbf{v,w)=}H(\mathbf{q,p,}t )$. Thus the generalized momentum $(8.1.1)$ corresponds to
 
 $$
 \mathbf{p=\nabla }_{\mathbf{\dot{q}}}L(\mathbf{q,\dot{q},}t)\tag{8.9} \label{eq-8-9}
@@ -583,7 +583,7 @@ The Routhian is a hybrid of Lagrangian and Hamiltonian mechanics. Some textbooks
 
 ### R$_{cyclic}$ - Routhian is a Hamiltonian for the cyclic variables
 
-The cyclic Routhian $R_{cyclic}$ is defined assuming that the variables between $1\leq i\leq s$ are non-cyclic, where $s=n-m$, while the $m$ variables between $s+1\leq i\leq n$ are ignorable cyclic coordinates. The cyclic Routhian $R_{cyclic}$ expresses the cyclic coordinates in terms of $(q, p)$ which are required for use by Hamilton’s equations, while the non-cyclic variables are expressed in terms of $(q, \dot{q})$ for use by the Lagrange equations. That is, the cyclic Routhian $R_{cyclic}$ is defined to be
+The {term}`cyclic Routhian` $R_{cyclic}$ is defined assuming that the variables between $1\leq i\leq s$ are non-cyclic, where $s=n-m$, while the $m$ variables between $s+1\leq i\leq n$ are ignorable cyclic coordinates. The cyclic Routhian $R_{cyclic}$ expresses the cyclic coordinates in terms of $(q, p)$ which are required for use by Hamilton’s equations, while the non-cyclic variables are expressed in terms of $(q, \dot{q})$ for use by the Lagrange equations. That is, the cyclic Routhian $R_{cyclic}$ is defined to be
 
 $$
 R_{cyclic}(q_{1}, ..., q_{n};\dot{q}_{1}, ..., \dot{q}_{s};p_{s+1}, ...., p_{n};t) \equiv \sum_{cyclic}^{m}p_{i}\dot{q}_{i}-L
@@ -624,7 +624,7 @@ Note that there are several definitions used to define the Routhian, for example
 
 ### R$_{noncyclic}$ - Routhian is a Hamiltonian for the non-cyclic variables
 
-The non-cyclic Routhian $R_{noncyclic}$ complements $R_{cyclic}$. Again the generalized coordinates between $1\leq i\leq s$ are assumed to be non-cyclic, while those between $s+1\leq i\leq n$ are ignorable cyclic coordinates. However, the expression in terms of $(q, p)$ and $(q, \dot{q})$ are interchanged, that is, the cyclic variables are expressed in terms of $(q, \dot{q})$ and the non-cyclic variables are expressed in terms of $(q, p)$ which is opposite of what was used for $R_{cyclic}$.
+The {term}`non-cyclic Routhian` $R_{noncyclic}$ complements $R_{cyclic}$. Again the generalized coordinates between $1\leq i\leq s$ are assumed to be non-cyclic, while those between $s+1\leq i\leq n$ are ignorable cyclic coordinates. However, the expression in terms of $(q, p)$ and $(q, \dot{q})$ are interchanged, that is, the cyclic variables are expressed in terms of $(q, \dot{q})$ and the non-cyclic variables are expressed in terms of $(q, p)$ which is opposite of what was used for $R_{cyclic}$.
 
 $$
 \begin{align} R_{noncyclic}(q_{1}, ..., q_{n};p_{1}, ..., p_{s};\dot{q}_{s+1}, ...., \dot{q} _{n};t) &=&\sum_{noncyclic}^{s}p_{i}\dot{q}_{i}-L_{noncyclic}-L_{cyclic} \\ &=&H_{noncyclic}-L_{cyclic}\end{align}
@@ -904,7 +904,7 @@ The first term is the usual mass times acceleration, while the second term arise
 
 ### Moving chains:
 
-The motion of a flexible, frictionless, heavy chain that is falling in a gravitational field, often can be split into two coupled variable-mass partitions that have different chain-link velocities. These partitions are coupled at the moving intersection between the chain partitions. That is, these partitions share time-dependent fractions of the total chain mass. Moving chains were discussed first by Cayley in $1857$ and since then the moving chain problem has had a controversial history due to the frequent erroneous assumption that, in the gravitational field, the chain partitions fall with acceleration $g$ rather than applying the correct energy conservation assumption for this conservative system. The following two examples of conservative falling-chain systems illustrate solutions obtained using variational principles applied to a single chain that is partitioned into two variable length sections.[^8-7-1]
+The motion of a flexible, frictionless, heavy chain that is falling in a gravitational field, often can be split into two coupled variable-mass partitions that have different chain-link velocities. These partitions are coupled at the moving intersection between the chain partitions. That is, these partitions share time-dependent fractions of the total chain mass. Moving chains were discussed first by {term}`Cayley` in $1857$ and since then the moving chain problem has had a controversial history due to the frequent erroneous assumption that, in the gravitational field, the chain partitions fall with acceleration $g$ rather than applying the correct energy conservation assumption for this conservative system. The following two examples of conservative falling-chain systems illustrate solutions obtained using variational principles applied to a single chain that is partitioned into two variable length sections.[^8-7-1]
 
 Consider the following two possible scenarios for motion of a flexible, heavy, frictionless, chain located in a uniform gravitational field $g$. The first scenario is the "folded chain" system which assumes that one end of the chain is held fixed, while the adjacent free end is released at the same altitude as the top of the fixed arm, and this free end is allowed to fall in the constant gravitational field $g$. The second "falling chain", scenario assumes that one end of the chain is hanging down through a hole in a frictionless, smooth, rigid, horizontal table, with the stationary partition of the chain sitting on the table surrounding the hole. The falling section of this chain is being pulled out of the stationary pile by the hanging partition. Both of these systems are conservative since it is assumed that the total mass of the chain is fixed, and no dissipative forces are acting. The chains are assumed to be inextensible, flexible, and frictionless, and subject to a uniform gravitational field $g$ in the vertical $y$ direction. In both examples, the chain, with mass $M$ and length $L,$ is partitioned into a stationary segment, plus a moving segment, where the mass per unit length of the chain is $\mu =\frac{M}{L}$. These partitions are strongly coupled at their intersection which propagates downward with time for the "folded chain" and propagates upward, relative to the lower end of the falling chain, for the "falling chain". For the "folded chain", the chain links are transferred from the moving segment to the stationary segment as the moving section falls. By contrast, for the "falling system", the chain links are transferred from the stationary upper section to the moving lower segment of the chain.
 
@@ -1202,7 +1202,7 @@ d) The Hamiltonian is not conserved and does not equal the mechanical total ener
 
 ---
 
-<sup>2</sup>**Recommended****reading:** *"Classical Mechanics"* H. Goldstein, Addison-Wesley, Reading (1950). The present chapter closely follows the notation used by Goldstein to facilitate cross-referencing and reading the many other textbooks that have adopted this notation.
+<sup>2</sup>**Recommendedreading:** *"Classical Mechanics"* H. Goldstein, Addison-Wesley, Reading (1950). The present chapter closely follows the notation used by Goldstein to facilitate cross-referencing and reading the many other textbooks that have adopted this notation.
 
 (review-08-summary)=
 ## 8.S: Hamiltonian Mechanics (Summary)

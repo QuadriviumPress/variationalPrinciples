@@ -15,7 +15,7 @@ label: ch-02-review-of-newtonian-mechanics
 
 It is assumed that the reader has been introduced to Newtonian mechanics applied to one or two point objects. This chapter reviews Newtonian mechanics for motion of many-body systems as well as for macroscopic sized bodies. Newton’s Law of Gravitation also is reviewed. The purpose of this review is to ensure that the reader has a solid foundation of elementary Newtonian mechanics upon which to build the powerful analytic Lagrangian and Hamiltonian approaches to classical dynamics.
 
-Newtonian mechanics is based on application of Newton’s Laws of motion which assume that the concepts of distance, time, and mass, are absolute, that is, motion is in an inertial frame. The Newtonian idea of the complete separation of space and time, and the concept of the absoluteness of time, are violated by the Theory of Relativity as discussed in chapter $17$. However, for most practical applications, relativistic effects are negligible and Newtonian mechanics is an adequate description at low velocities. Therefore chapters $2-16$ will assume velocities for which Newton’s laws of motion are applicable.
+Newtonian mechanics is based on application of Newton’s Laws of motion which assume that the concepts of distance, time, and mass, are absolute, that is, motion is in an {term}`inertial frame`. The Newtonian idea of the complete separation of space and time, and the concept of the absoluteness of time, are violated by the Theory of Relativity as discussed in chapter $17$. However, for most practical applications, relativistic effects are negligible and Newtonian mechanics is an adequate description at low velocities. Therefore chapters $2-16$ will assume velocities for which Newton’s laws of motion are applicable.
 
 ## 2.2: Newton's Laws of motion
 
@@ -38,7 +38,7 @@ $$
 
 3. *Action and reaction*: If two bodies exert forces on each other these forces are equal in magnitude and opposite in direction.
 
-Newton’s second law contains the essential physics relating the force $\mathbf{F}$ and the rate of change of linear momentum****$\mathbf{p}$.
+Newton’s second law contains the essential physics relating the force $\mathbf{F}$ and the rate of change of linear momentum$\mathbf{p}$.
 
 Newton’s first law, the law of inertia, is a special case of Newton’s second law in that if
 
@@ -46,7 +46,7 @@ $$
 \tag{2.3} \label{eq-2-3}\mathbf{F}=\frac{d\mathbf{p}}{dt}=0
 $$
 
-then $\mathbf{p}$****is a *constant of motion*.
+then $\mathbf{p}$is a *constant of motion*.
 
 Newton’s third law also can be interpreted as a statement of the conservation of momentum, that is, for a two particle system with no external forces acting,
 
@@ -101,13 +101,13 @@ $$
 Frame $O'$ moving with a constant velocity $V$ with respect to frame $O$ at the time $t$.
 :::
 
-Thus Newton’s Laws of motion are invariant under a Galilean transformation, that is, the inertial mass is unchanged under Galilean transformations. *If Newton’s laws are valid in one inertial frame of reference, then they are valid in any frame of reference in uniform motion with respect to the first frame of reference*. This invariance is called **Galilean invariance**. There are an infinite number of possible inertial frames all connected by Galilean transformations.
+Thus Newton’s Laws of motion are invariant under a Galilean transformation, that is, the {term}`inertial mass` is unchanged under Galilean transformations. *If Newton’s laws are valid in one inertial frame of reference, then they are valid in any frame of reference in uniform motion with respect to the first frame of reference*. This invariance is called **{term}`Galilean invariance`**. There are an infinite number of possible inertial frames all connected by Galilean transformations.
 
 Galilean invariance violates Einstein’s Theory of Relativity. In order to satisfy Einstein’s postulate that the laws of physics are the same in all inertial frames, as well as satisfy Maxwell’s equations for electromagnetism, it is necessary to replace the Galilean transformation by the Lorentz transformation. As will be discussed in chapter $17$, the Lorentz transformation leads to Lorentz contraction and time dilation both of which are related to the parameter $\gamma \equiv \frac{1}{\sqrt{1 - (\frac{v}{c})^2}}$ where *c* is the velocity of light in vacuum. Fortunately, most situations in life involve velocities where $v < < c$; for example, for a body moving at 25 000 mph (11 111 m/s) which is the escape velocity for a body at the surface of the earth, the $\gamma$ factor differs from unity by about $6.8 \times 10^{-10}$ which is negligible. Relativistic effects are significant only in nuclear and particle physics and some exotic conditions in astrophysics. Thus, for the purpose of classical mechanics usually it is reasonable to assume that the Galilean transformation is valid and is well obeyed under most practical conditions.
 
 ## 2.4: First-order Integrals in Newtonian mechanics
 
-A fundamental goal of mechanics is to determine the equations of motion for an $n$−body system, where the force ${\bf F}_i$ acts on the individual mass $m_i$ where $1 \leq i \leq n$. Newton’s second-order equation of motion, equation $(2.2.6)$ must be solved to calculate the instantaneous spatial locations, velocities, and accelerations for each mass $m_i$ of an $n$-body system. Both ${\bf F}_i$ and ${\bf \ddot{r}}_i$ are vectors each having three orthogonal components. The solution of equation $(2.2.6)$ involves integrating second-order equations of motion subject to a set of initial conditions. Although this task appears simple in principle, it can be exceedingly complicated for many-body systems. Fortunately, solution of the motion often can be simplified by exploiting three first-order integrals of Newton’s equations of motion, that relate directly to conservation of either the linear momentum, angular momentum, or energy of the system. In addition, for the special case of these three first-order integrals, the internal motion of any many-body system can be factored out by a simple transformations into the center of mass of the system. As a consequence, the following three first-order integrals are exploited extensively in classical mechanics.
+A fundamental goal of mechanics is to determine the equations of motion for an $n$−body system, where the force ${\bf F}_i$ acts on the individual mass $m_i$ where $1 \leq i \leq n$. Newton’s second-order equation of motion, equation $(2.2.6)$ must be solved to calculate the instantaneous spatial locations, velocities, and accelerations for each mass $m_i$ of an $n$-body system. Both ${\bf F}_i$ and ${\bf \ddot{r}}_i$ are vectors each having three orthogonal components. The solution of equation $(2.2.6)$ involves integrating second-order equations of motion subject to a set of initial conditions. Although this task appears simple in principle, it can be exceedingly complicated for many-body systems. Fortunately, solution of the motion often can be simplified by exploiting three first-order integrals of Newton’s equations of motion, that relate directly to conservation of either the linear momentum, angular momentum, or energy of the system. In addition, for the special case of these three first-order integrals, the internal motion of any many-body system can be factored out by a simple transformations into the {term}`center of mass` of the system. As a consequence, the following three first-order integrals are exploited extensively in classical mechanics.
 
 ### Linear Momentum
 
@@ -346,7 +346,7 @@ then ${\bf P \cdot \hat{e}}$ is a constant. This fact is used frequently to solv
 
 Consider a cannon shell of mass $M$ moves along a parabolic trajectory in the earths gravitational field. An internal explosion, generating an amount $E$ of mechanical energy, blows the shell into two parts. One part of mass $kM$, where $k < 1$, continues moving along the same trajectory with velocity $v^\prime$ while the other part is reduced to rest. Find the velocity of the mass $kM$ immediately after the explosion.
 
-It is important to remember that the energy release $E$ is given in the center of mass. If the velocity of the shell immediately before the explosion is $v$ and $v^\prime$ is the velocity of the $kM$ part immediately after the explosion, then energy conservation gives that $\frac{1}{2}Mv^2 + E = \frac{1}{2}kMv^{\prime 2} T$. The conservation of linear momentum gives $Mv = kMv^\prime$. Eliminating $v$ from these equations gives
+It is important to remember that the energy release $E$ is given in the center of mass. If the velocity of the shell immediately before the explosion is $v$ and $v^\prime$ is the velocity of the $kM$ part immediately after the explosion, then energy conservation gives that $\frac{1}{2}Mv^2 + E = \frac{1}{2}kMv^{\prime 2} T$. The {term}`conservation of linear momentum` gives $Mv = kMv^\prime$. Eliminating $v$ from these equations gives
 
 $$
 \nonumber v^\prime = \sqrt{\frac{2E}{ [ k (1-k) M ] }}
@@ -1130,7 +1130,7 @@ $$
 
 where $U$ depends on the height of the track at any the given location. The kinetic energy is greatest when the potential energy is lowest. The forces of constraint can be deduced if the velocity of motion on the track is known. Assuming that the motion is confined to a vertical plane, then one has a centripetal force of constraint $\frac{mv^2}{ \rho }$ normal to the track inwards towards the center of the radius of curvature $\rho$, plus the gravitation force downwards of $mg$.
 
-The constraint force is $\frac{mv^2_T}{ \rho } - mg$ upwards at the top of the loop, while it is $\frac{mv^2_B}{ \rho } + mg$ downwards at the bottom of the loop. To ensure that the car and occupants do not leave the required trajectory, the force upwards at the top of the loop has to be positive, that is, $v^2_T \geq \rho g$. The velocity at the bottom of the loop is given by $\frac{1}{2} m v^2_B = \frac{1}{2}mv_T^2 + 2mg \rho$ assuming that the track has a constant radius of curvature $\rho$. That is; at a minimum $v^2 _B = \rho g + 4 \rho g = 5 \rho g$ Therefore the occupants now will feel an acceleration downwards of at least $\frac{v^2_B}{\rho} + g = 6g$ at the bottom of the loop. The first roller coaster was built with such a constant radius of curvature but an acceleration of $6g$ was too much for the average passenger. Therefore roller coasters are designed such that the radius of curvature is much larger at the bottom of the loop, as illustrated, in order to maintain sufficiently low $g$ loads and also ensure that the required constraint forces exist.
+The constraint force is $\frac{mv^2_T}{ \rho } - mg$ upwards at the top of the loop, while it is $\frac{mv^2_B}{ \rho } + mg$ downwards at the bottom of the loop. To ensure that the car and occupants do not leave the required trajectory, the force upwards at the top of the loop has to be positive, that is, $v^2_T \geq \rho g$. The velocity at the bottom of the loop is given by $\frac{1}{2} m v^2_B = \frac{1}{2}mv_T^2 + 2mg \rho$ assuming that the track has a constant radius of curvature $\rho$. That is; at a minimum $v^2 _B = \rho g + 4 \rho g = 5 \rho g$ Therefore the occupants now will feel an acceleration downwards of at least $\frac{v^2_B}{\rho} + g = 6g$ at the bottom of the loop. The first roller coaster was built with such a constant radius of curvature but an acceleration of $6g$ was too much for the average passenger. Therefore roller coasters are designed such that the radius of curvature is much larger at the bottom of the loop, as illustrated, in order to maintain sufficiently low $g$ loads and also ensure that the required {term}`constraint forces` exist.
 
 Note that the minimum velocity at the top of the loop, $v_T$, implies that if the cart starts from rest it must start at a height $h \geqslant \frac{\rho}{2}$ above the top of the loop if friction is negligible. Note that the solution for the rolling ball on such a roller coaster differs from that for a sliding object since one must include the rotational energy of the ball as well as the linear velocity.
 
@@ -1417,7 +1417,7 @@ $$
 \tag{2.130} \label{eq-2-130} \mathbf{\omega} = \omega_z \hat{\mathbf{z}}
 $$
 
-In cartesian coordinates the fixed-frame vector for particle i is
+In {term}`cartesian coordinates` the fixed-frame vector for particle i is
 
 $$
 \tag{2.131} \label{eq-2-131} \mathbf{r}_i = ( x_i, y_i, z_i )
@@ -1457,7 +1457,7 @@ $$
 
 where [2.134](#eq-2-134) gives the elementary formula for the moment of inertia $I_{zz} = I_{sym}$ about the $z$ axis given earlier in [2.129](#eq-2-129). The surprising result is that $L_x$ and $L_y$ are non-zero implying that the total angular momentum vector $\mathbf{L}$ is in general not parallel with $\mathbf{\omega}$ This can be understood by considering the single body $m$ shown in [Figure 2.12.6](#fig-2-12-6). When the body is in the $y, z$ plane then $x = 0$ and $L_x = 0$. Thus the angular momentum vector $\mathbf{L}$ has a component along the $−y$ direction as shown which is not parallel with $\omega$ and, since the vectors $\mathbf{ \omega, L, r}_i$ are coplanar, then $\mathbf{L}$ must sweep around the rotation axis $\omega$ to remain coplanar with the body as it rotates about the $\omega$ axis. Instantaneously the velocity of the body $v_i$ is into the plane of the paper and, since $\mathbf{L}_i = m_i\mathbf{r}_i \times \mathbf{v}_i$, then $\mathbf{L}_i$ is at an angle $(90^\circ − \alpha)$ to the $z$ axis. This implies that a torque must be applied to rotate the angular momentum vector. This explains why your automobile shakes if the rotation axis and symmetry axis are not parallel for one wheel.
 
-The first two moments in [2.133](#eq-2-133) are called **products of inertia** of the body designated by the pair of axes involved. Therefore, to avoid confusion, it is necessary to define the diagonal moment, which is called the **moment of inertia**, by two subscripts as $I_{zz}$ Thus in general, a body can have three moments of inertia about the three axes plus three products of inertia. This group of moments comprise the inertia tensor which will be discussed further in chapter $13$. If a body has an axis of symmetry along the $z$ axis then the summations will give $I_{xz} = I_{yz} = 0$ while $I_{zz}$ will be unchanged. That is, for rotation about a symmetry axis the angular momentum and rotation axes are parallel. For any axis along which the angular momentum and angular velocity coincide is called a principal axis of the body.
+The first two moments in [2.133](#eq-2-133) are called **products of inertia** of the body designated by the pair of axes involved. Therefore, to avoid confusion, it is necessary to define the diagonal moment, which is called the **moment of inertia**, by two subscripts as $I_{zz}$ Thus in general, a body can have three moments of inertia about the three axes plus three products of inertia. This group of moments comprise the {term}`inertia tensor` which will be discussed further in chapter $13$. If a body has an axis of symmetry along the $z$ axis then the summations will give $I_{xz} = I_{yz} = 0$ while $I_{zz}$ will be unchanged. That is, for rotation about a symmetry axis the angular momentum and rotation axes are parallel. For any axis along which the angular momentum and angular velocity coincide is called a principal axis of the body.
 
 ::::{admonition} Example 2.12.5: Moment of inertia of a thin door
 :class: example
@@ -1473,7 +1473,7 @@ $$
 ::::{admonition} Example 2.12.6: Merry-go-round
 :class: example
 
-A child of mass m jumps onto the outside edge of a circular merry-go-round of moment of inertia $I$, and radius $R$ and initial angular velocity $\omega_0$ What is the final angular velocity $\omega _f$ ? If the initial angular momentum is $L_0$ and, assuming the child jumps with zero angular velocity, then the conservation of angular momentum implies that
+A child of mass m jumps onto the outside edge of a circular merry-go-round of moment of inertia $I$, and radius $R$ and initial angular velocity $\omega_0$ What is the final angular velocity $\omega _f$ ? If the initial angular momentum is $L_0$ and, assuming the child jumps with zero angular velocity, then the {term}`conservation of angular momentum` implies that
 
 $$
 \begin{align*} L_0 & = & L_f \\ I\omega_0 & = & I_\omega + mv_fR \\ I \frac{v_0}{R} & =& \frac{v_f}{R} ( I + mR^2 ) \end{align*}
@@ -1665,7 +1665,7 @@ $$
 \nonumber \mathbf{s \cdot y} = - \frac{I_{cm}}{M} = - k^2_{cm}
 $$
 
-where $k_{cm}$ is called the radius of gyration of the body about the center of mass. Note that when the scalar product $s \cdot y = - \frac{I_{cm}}{M} = -k^2_{cm}$ then there will be no translational motion at the point $O$. This point on the $y$ axis lies on the opposite side of the center of mass from the strike point $S$, and is called the center of percussion corresponding to the impulse at the point $S$. The center of percussion often is referred to as the "sweet spot" for an object corresponding to the impulse at the point $S$. For a baseball bat the batter holds the bat at the center of percussion so that they do not feel an impulse in their hands when the ball is struck at the point $S$. This principle is used extensively to design bats for all sports involving striking a ball with a bat, such as, cricket, squash, tennis, etc. as well as weapons such of swords and axes used to decapitate opponents.
+where $k_{cm}$ is called the {term}`radius of gyration` of the body about the center of mass. Note that when the scalar product $s \cdot y = - \frac{I_{cm}}{M} = -k^2_{cm}$ then there will be no translational motion at the point $O$. This point on the $y$ axis lies on the opposite side of the center of mass from the strike point $S$, and is called the center of percussion corresponding to the impulse at the point $S$. The center of percussion often is referred to as the "sweet spot" for an object corresponding to the impulse at the point $S$. For a baseball bat the batter holds the bat at the center of percussion so that they do not feel an impulse in their hands when the ball is struck at the point $S$. This principle is used extensively to design bats for all sports involving striking a ball with a bat, such as, cricket, squash, tennis, etc. as well as weapons such of swords and axes used to decapitate opponents.
 ::::
 
 ::::{admonition} Example 2.12.9: Energy transfer in charged-particle scattering
@@ -1734,7 +1734,7 @@ An example of this approach is when making Hartree-Foch calculations of the elec
 
 ### Perturbation method
 
-The perturbation technique can be applied if the force separates into two parts $F = F_1 + F_2$ where $F_1 > > F_2$ and the solution is known for the dominant $F_1$ part of the force. Then the correction to this solution due to addition of the perturbation $F_2$ usually is easier to evaluate. As an example, consider that one of the Space Shuttle thrusters fires. In principle one has all the gravitational forces acting plus the thrust force of the thruster. The perturbation approach is to assume that the trajectory of the Space Shuttle in the earth’s gravitational field is known. Then the perturbation to this motion due to the very small thrust, produced by the thruster, is evaluated as a small correction to the motion in the Earth’s gravitational field. This perturbation technique is used extensively in physics, especially in quantum physics. An example from my own research is scattering of a $1 GeV \ ^{208}$Pb ion in the Coulomb field of a $^{197}$Au nucleus. The trajectory for elastic scattering is simple to calculate since neither nucleus is excited and thus the total energy and momenta are conserved. However, usually one of these nuclei will be internally excited by the electromagnetic interaction. This is called Coulomb excitation. The effect of the Coulomb excitation usually can be treated as a perturbation by assuming that the trajectory is given by the elastic scattering solution and then calculate the excitation probability assuming the Coulomb excitation of the nucleus is a small perturbation to the trajectory.
+The perturbation technique can be applied if the force separates into two parts $F = F_1 + F_2$ where $F_1 > > F_2$ and the solution is known for the dominant $F_1$ part of the force. Then the correction to this solution due to addition of the perturbation $F_2$ usually is easier to evaluate. As an example, consider that one of the Space Shuttle thrusters fires. In principle one has all the gravitational forces acting plus the thrust force of the thruster. The perturbation approach is to assume that the trajectory of the Space Shuttle in the earth’s gravitational field is known. Then the perturbation to this motion due to the very small thrust, produced by the thruster, is evaluated as a small correction to the motion in the Earth’s gravitational field. This perturbation technique is used extensively in physics, especially in quantum physics. An example from my own research is scattering of a $1 GeV \ ^{208}$Pb ion in the Coulomb field of a $^{197}$Au nucleus. The trajectory for elastic scattering is simple to calculate since neither nucleus is excited and thus the total energy and momenta are conserved. However, usually one of these nuclei will be internally excited by the electromagnetic interaction. This is called {term}`Coulomb excitation`. The effect of the Coulomb excitation usually can be treated as a perturbation by assuming that the trajectory is given by the elastic scattering solution and then calculate the excitation probability assuming the Coulomb excitation of the nucleus is a small perturbation to the trajectory.
 
 ## 2.14: Newton's Law of Gravitation
 
@@ -1746,7 +1746,7 @@ $$
 \tag{2.143} \label{eq-2-143} \mathbf{F}_m = -G \frac{m_G M_G}{r^2} \hat{\mathbf{r}}
 $$
 
-where $\hat{\mathbf{r}}$ is the unit vector pointing from the gravitational mass $M_G$ to the gravitational mass $m_g$ as shown in [Figure 2.14.1](#fig-2-14-1). Note that the force is attractive, that is, it points toward the other mass. This is in contrast to the repulsive electrostatic force between two similar charges. Newton’s law was verified by Cavendish using a torsion balance. The experimental value of $G = (6.6726 \pm 0.0008 \times 10^{-11} \ N \times m^2 / kg^2$
+where $\hat{\mathbf{r}}$ is the unit vector pointing from the {term}`gravitational mass` $M_G$ to the gravitational mass $m_g$ as shown in [Figure 2.14.1](#fig-2-14-1). Note that the force is attractive, that is, it points toward the other mass. This is in contrast to the repulsive electrostatic force between two similar charges. Newton’s law was verified by Cavendish using a torsion balance. The experimental value of $G = (6.6726 \pm 0.0008 \times 10^{-11} \ N \times m^2 / kg^2$
 
 The gravitational force between point particles can be extended to finite-sized bodies using the fact that the gravitational force field satisfies the superposition principle, that is, the net force is the vector sum of the individual forces between the component point particles. Thus the force summed over the mass distribution is
 
@@ -1854,7 +1854,7 @@ $$
 Work done against a force field moving from a to b.
 :::
 
-Expressing $d\mathbf{l}$ in spherical coordinates $d\mathbf{l} = dr \mathbf{\hat{r}} + rd\theta \mathbf{\hat{\theta}} + r \sin \theta d \phi \mathbf{\hat{\phi}}$ gives that the path integral [2.154](#eq-2-154) from $( r_a \theta_a \phi_a )$ to $( r_b \theta_b \phi_b )$ is
+Expressing $d\mathbf{l}$ in {term}`spherical coordinates` $d\mathbf{l} = dr \mathbf{\hat{r}} + rd\theta \mathbf{\hat{\theta}} + r \sin \theta d \phi \mathbf{\hat{\phi}}$ gives that the path integral [2.154](#eq-2-154) from $( r_a \theta_a \phi_a )$ to $( r_b \theta_b \phi_b )$ is
 
 $$
 \tag{2.156} \label{eq-2-156} \begin{split} \Delta U_{a \rightarrow b} &= - \int_a^b \mathbf{F} \cdot d\mathbf{l} = \int_a^b \big [ G \frac{m_1m_2}{r^2} ( \mathbf{\hat{r} \cdot \widehat{r}} dr + \mathbf{\hat{r}} \cdot \mathbf{\hat{\theta}} d \theta + r \sin \theta \mathbf{\hat{r}} \cdot \hat{\mathbf{\phi}} d \phi ) \big ] = G \int_a^b \frac{m_1m_0}{r^2} \widehat{\mathbf{r}} \cdot \widehat{\mathbf{r}} dr \\ &= -Gm_1m_0 \Big [ \frac{1}{r_b} - \frac{1}{r_a} \Big ] \end{split}
@@ -2318,7 +2318,7 @@ $$
 
 6. Consider a fluid with density $\rho$ and velocity $v$ in some volume $V$. The mass current $J = \rho v$ determines the amount of mass exiting the surface per unit time by the integral $\int_S J \cdot dA$.
 
-1. Using the divergence theorem, prove the continuity equation, $\nabla \cdot J + \frac{\partial \rho}{\partial t} = 0$
+1. Using the divergence theorem, prove the {term}`continuity equation`, $\nabla \cdot J + \frac{\partial \rho}{\partial t} = 0$
 
 7. A rocket of initial mass $M$ burns fuel at constant rate $k$ (kilograms per second), producing a constant force $f$. The total mass of available fuel is $m_o$. Assume the rocket starts from rest and moves in a fixed direction with no external forces acting on it.
 

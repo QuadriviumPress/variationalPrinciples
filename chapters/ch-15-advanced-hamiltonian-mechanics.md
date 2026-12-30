@@ -23,7 +23,7 @@ Hamilton’s development of Hamiltonian mechanics in 1834 is the crowning achiev
 
 3. action-angle variable theory; and
 
-4. canonical perturbation theory.
+4. {term}`canonical perturbation theory`.
 
 Prior to further development of the theory of Hamiltonian mechanics, it is useful to summarize the major formula relevant to Hamiltonian mechanics that have been presented in chapters $7$, $8$, and $9$.
 
@@ -293,7 +293,7 @@ $$
 \frac{(F_1G_1 − G_1F_1)}{ \{F_1, G_1\}} = \frac{(F_2G_2 − G_2F_2)}{ \{F_2, G_2\} } = \lambda
 $$
 
-Since the left-hand ratio holds for $F_1, G_1$ independent of $F_2, G_2$, and vice versa, then they must equal a constant $\lambda$ that does not depend on $F_1, G_1$, does not depend on $F_2, G_2$, and $\lambda$ must commute with $(F_1G_1 − G_1F_1)$. That is, $\lambda$ must be a constant number independent of these variables.
+Since the left-hand ratio holds for $F_1, G_1$ independent of $F_2, G_2$, and vice versa, then they must equal a constant $\lambda$ that does not depend on $F_1, G_1$, does not depend on $F_2, G_2$, and $\lambda$ must {term}`commute` with $(F_1G_1 − G_1F_1)$. That is, $\lambda$ must be a constant number independent of these variables.
 
 $$
 (F_1G_1 − G_1F_1) = \lambda \{F_1, G_1\} \equiv \lambda \sum_i \left(\frac{\partial F_1}{ \partial q_i} \frac{\partial G_1 }{\partial p_i} − \frac{\partial F_1 }{\partial p_i }\frac{\partial G_1}{ \partial q_i} \right) \tag{15.38} \label{eq-15-38}
@@ -1298,7 +1298,7 @@ $$
 S(\mathbf{q}, \boldsymbol{\alpha},t) = W (\mathbf{q}, \boldsymbol{\alpha}) − E (\boldsymbol{\alpha})t \tag{15.101} \label{eq-15-101}
 $$
 
-That is, the action integral has separated into a time independent term $W (\mathbf{q}, \boldsymbol{\alpha})$ which is called **Hamilton’s characteristic function** plus a time-dependent term $−E (\boldsymbol{\alpha})t$. Thus using equations [15.97](#eq-15-97), [15.101](#eq-15-101) gives that the generalized momentum is
+That is, the action integral has separated into a time independent term $W (\mathbf{q}, \boldsymbol{\alpha})$ which is called **Hamilton’s {term}`characteristic function`** plus a time-dependent term $−E (\boldsymbol{\alpha})t$. Thus using equations [15.97](#eq-15-97), [15.101](#eq-15-101) gives that the generalized momentum is
 
 $$
 p_i = \frac{\partial W(\mathbf{q}, \boldsymbol{\alpha})}{ \partial q_i} \tag{15.102} \label{eq-15-102}
@@ -1932,7 +1932,7 @@ The above pictorial representation is analogous to the situation for motion of a
 
 Initially, only a few scientists, like Jacobi, recognized the advantages of Hamiltonian mechanics. In 1843 Jacobi made some brilliant mathematical developments in Hamilton-Jacobi theory that greatly enhanced exploitation of Hamiltonian mechanics. Hamilton-Jacobi theory now serves as a foundation for contemporary physics, such as quantum and statistical mechanics. A major advantage of Hamilton-Jacobi theory, compared to other formulations of analytic mechanics, is that it provides a *single, first-order* partial differential equation for the action $S$, which is a function of the $n$ generalized coordinates $\mathbf{q}$ and time $t$. The generalized momenta no longer appear explicitly in the Hamiltonian in equations [15.94](#eq-15-94), [15.95](#eq-15-95). Note that the generalized momentum do not explicitly appear in the equivalent Euler-Lagrange equations of Lagrangian mechanics, but these comprise a system of $n$ *second-order*, partial differential equations for the time evolution of the generalized coordinate $\mathbf{q}$. Hamilton’s equations of motion are a system of $2n$ *first-order equations* for the time evolution of the generalized coordinates and their conjugate momenta.
 
-An important advantage of the Hamilton-Jacobi theory is that it provides a formulation of classical mechanics in which motion of a particle can be represented by a wave. In this sense, the Hamilton-Jacobi equation fulfilled a long-held goal of theoretical physics, that dates back to Johann Bernoulli, of finding an analogy between the propagation of light and the motion of a particle. This goal motivated Hamilton to develop Hamiltonian mechanics. A consequence of this wave-particle analogy is that the Hamilton-Jacobi formalism featured prominently in the derivation of the Schrödinger equation during the development of quantum-wave mechanics.
+An important advantage of the Hamilton-Jacobi theory is that it provides a formulation of classical mechanics in which motion of a particle can be represented by a wave. In this sense, the Hamilton-Jacobi equation fulfilled a long-held goal of theoretical physics, that dates back to Johann Bernoulli, of finding an analogy between the propagation of light and the motion of a particle. This goal motivated Hamilton to develop Hamiltonian mechanics. A consequence of this wave-particle analogy is that the Hamilton-Jacobi formalism featured prominently in the derivation of the {term}`Schrödinger equation` during the development of quantum-wave mechanics.
 
 ## 15.5: Action-angle Variables
 

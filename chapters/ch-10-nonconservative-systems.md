@@ -57,7 +57,7 @@ $$
 
 Note that since the drag force is dissipative the dominant component of the drag force must point in the opposite direction to the velocity vector.
 
-In $1881$ Lord Rayleigh showed that if a dissipative force $\mathbf{F}$ depends linearly on velocity, it can be expressed in terms of a scalar potential functional of the generalized coordinates called the *Rayleigh dissipation function* $\mathcal{R(}\mathbf{\dot{q})}$. **The Rayleigh dissipation function is an elegant way to include linear velocity-dependent dissipative forces in both Lagrangian and Hamiltonian mechanics, as is illustrated below for both Lagrangian and Hamiltonian mechanics.
+In $1881$ Lord Rayleigh showed that if a dissipative force $\mathbf{F}$ depends linearly on velocity, it can be expressed in terms of a scalar potential functional of the generalized coordinates called the *{term}`Rayleigh dissipation function`* $\mathcal{R(}\mathbf{\dot{q})}$. **The Rayleigh dissipation function is an elegant way to include linear velocity-dependent dissipative forces in both Lagrangian and Hamiltonian mechanics, as is illustrated below for both Lagrangian and Hamiltonian mechanics.
 
 ### Generalized dissipative forces for linear velocity dependence
 

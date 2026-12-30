@@ -25,7 +25,7 @@ Matrix algebra provides an elegant and powerful representation of multivariate o
 
 It is interesting that although determinants were used by physicists in the late $19^{th}$ century, and the concept of matrix algebra was developed by Arthur Cayley in England in 1855, many of these ideas were the work of Hamilton, and the discussion of matrix algebra was buried in a more general discussion of determinants. Matrix algebra was an esoteric branch of mathematics, little known by the physics community, until 1925 when Heisenberg proposed his innovative new quantum theory. The striking feature of this new theory was its representation of physical quantities by sets of time-dependent complex numbers and a peculiar multiplication rule. Max Born recognized that Heisenberg’s multiplication rule is just the standard “row times column” multiplication rule of matrix algebra; a topic that he had encountered as a young student in a mathematics course. In 1924 Richard Courant had just completed the first volume of the new text *Methods of Mathematical Physics* during which Pascual Jordan had served as his young assistant working on matrix manipulation. Fortuitously, Jordan and Born happened to share a carriage on a train to Hanover during which Jordan overheard Born talk about his problems trying to work with matrices. Jordan introduced himself to Born and offered to help. This led to publication, in September 1925, of the famous Born-Jordan paper[Bor25a] that gave the first rigorous formulation of matrix mechanics in physics. This was followed in November by the Born-Heisenberg-Jordan sequel[Bor25b] that established a logical consistent general method for solving matrix mechanics problems plus a connection between the mathematics of matrix mechanics and linear algebra. Matrix algebra developed into an important tool in mathematics and physics during World War 2 and now it is an integral part of undergraduate linear algebra courses.
 
-Most applications of matrix algebra in this book are restricted to real, symmetric, square matrices. The size of a matrix is defined by the rank, which equals the row rank and column rank, i.e. the number of independent row vectors or column vectors in the square matrix. It is presumed that you have studied matrices in a linear algebra course. Thus the goal of this review is to list simple manipulation of symmetric matrices and matrix diagonalization that will be used in this course. You are referred to a linear algebra textbook if you need further details.
+Most applications of matrix algebra in this book are restricted to real, symmetric, square matrices. The size of a matrix is defined by the rank, which equals the row rank and column rank, i.e. the number of independent row vectors or column vectors in the square matrix. It is presumed that you have studied matrices in a linear algebra course. Thus the goal of this review is to list simple manipulation of symmetric matrices and {term}`matrix diagonalization` that will be used in this course. You are referred to a linear algebra textbook if you need further details.
 
 #### Matrix definition
 
@@ -1538,7 +1538,7 @@ $$
 \mathbf{T}^{\prime} = \boldsymbol{\lambda} \cdot \mathbf{T} \cdot \boldsymbol{\lambda}^T \tag{E.7} \label{eq-e-7}
 $$
 
-Equation [E.7](#eq-e-7) defines the rotational properties of a spherical tensor.
+Equation [E.7](#eq-e-7) defines the rotational properties of a {term}`spherical tensor`.
 
 ### Tensor products
 
@@ -1762,7 +1762,7 @@ $$
 S = \sum_{\mu \nu} g_{\mu \nu} X^{\mu} Y^{\nu} \tag{E.25} \label{eq-e-25}
 $$
 
-where $g_{\mu \nu}$ is a unitary matrix called a covariant metric. The covariant metric transforms a contravariant to a covariant tensor. For example the matrix element of a covariant tensor $X_{\nu}$ can be written as
+where $g_{\mu \nu}$ is a unitary matrix called a covariant metric. The covariant metric transforms a contravariant to a {term}`covariant tensor`. For example the matrix element of a covariant tensor $X_{\nu}$ can be written as
 
 $$
 X_{\nu} = \sum_{\mu} g_{\mu \nu} X^{\mu} \tag{E.26} \label{eq-e-26}

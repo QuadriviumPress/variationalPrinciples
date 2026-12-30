@@ -19,7 +19,7 @@ The French mathematician Poincaré is credited with being the first to recognize
 
 Laplace, and many other scientists, believed in the deterministic view of nature which assumes that if the position and velocities of all particles are known, then one can unambiguously predict the future motion using Newtonian mechanics. Researchers in many fields of science now realize that this “clockwork universe" is invalid. That is, knowing the laws of nature can be insufficient to predict the evolution of nonlinear systems in that the time evolution can be extremely sensitive to the initial conditions even though they follow a completely deterministic development. There are two major classifications of nonlinear systems that lead to chaos in nature. The first classification encompasses nondissipative Hamiltonian systems such as Poincaré’s three-body celestial mechanics system. The other main classification involves driven, damped, non-linear oscillatory systems.
 
-Nonlinearity and chaos is a broad and active field and thus this chapter will focus only on a few examples that illustrate the general features of non-linear systems. Weak non-linearity is used to illustrate bifurcation and asymptotic attractor solutions for which the system evolves independent of the initial conditions. The common sinusoidally-driven linearly-damped plane pendulum illustrates several features characteristic of the evolution of a non-linear system from order to chaos. The impact of non-linearity on wavepacket propagation velocities and the existence of soliton solutions is discussed. The example of the three-body problem is discussed in chapter $11$. The transition from laminar flow to turbulent flow is illustrated by fluid mechanics discussed in chapter $16.8$. Analytic solutions of nonlinear systems usually are not available and thus one must resort to computer simulations. As a consequence the present discussion focuses on the main features of the solutions for these systems and ignores how the equations of motion are solved.
+Nonlinearity and chaos is a broad and active field and thus this chapter will focus only on a few examples that illustrate the general features of non-linear systems. Weak non-linearity is used to illustrate bifurcation and asymptotic {term}`attractor` solutions for which the system evolves independent of the initial conditions. The common sinusoidally-driven linearly-damped plane pendulum illustrates several features characteristic of the evolution of a non-linear system from order to chaos. The impact of non-linearity on wavepacket propagation velocities and the existence of {term}`soliton` solutions is discussed. The example of the three-body problem is discussed in chapter $11$. The transition from laminar flow to {term}`turbulent flow` is illustrated by fluid mechanics discussed in chapter $16.8$. Analytic solutions of nonlinear systems usually are not available and thus one must resort to computer simulations. As a consequence the present discussion focuses on the main features of the solutions for these systems and ignores how the equations of motion are solved.
 
 ## 4.2: Weak Nonlinearity
 
@@ -197,7 +197,7 @@ $$
 
 The state-space plot in [Figure 4.3.1](#fig-4-3-1) shows contours of constant energy with the minima at $(x,\dot{x})=(\pm 2,0)$. At slightly higher total energy the contours are closed loops around either of the two minima at $x=\pm 2$. At total energies above the saddle energy of $8$ the contours are peanut-shaped and are symmetric about the origin. Assuming that the motion is weakly damped, then a particle released with total energy $E_{total}$ which is higher than $E_{saddle}$ will follow a peanut-shaped spiral trajectory centered at $(x,\dot{x})=(0,0)$ in the state-space diagram for $E_{total}>E_{saddle}$. For $E_{total}<E_{saddle}$ there are two separate solutions for the two minimum centered at $x=\pm 2$ and $\dot{x} =0$. This is an example of *bifurcation* where the one solution for $E_{total}>E_{saddle}$ bifurcates into either of the two solutions for $E_{total}<E_{saddle}$.
 
-:::{figure} ../images/lt-16376-bifurcationplots.jpg
+:::{figure} ../images/lt-16376-bifurcationplots.avif
 :label: fig-4-3-1
 :enumerator: 4.3.1
 :alt: The left side shows the potential energy for a bimodal symmetric potential U(x) = 8 - 4x² + 0.5x⁴. The right-hand figure shows contours of the sum of kinetic and potential energies on a state-space diagram. For total energies above the saddle point the particle follows peanut-shaped trajectories in statespace centered around (x, ẋ) = (0, 0). For total energies below the saddle point the particle will have closed trajectories about either of the two symmetric minima located at (x, ẋ) = (± 2, 0). Thus the system solution bifurcates when the total energy is below the saddle point.
@@ -217,7 +217,7 @@ $$
 \dot{x} = f(x,y)\hspace{0.55in}\dot{y} = g(x,y) \tag{4.10} \label{eq-4-10}
 $$
 
-occur frequently in physics. The state-space paths do not cross for such two-dimensional autonomous systems, where an autonomous system is not explicitly dependent on time.
+occur frequently in physics. The state-space paths do not cross for such two-dimensional autonomous systems, where an {term}`autonomous system` is not explicitly dependent on time.
 
 The Poincaré-Bendixson theorem states that, state-space, and phase-space, can have three possible paths:
 
@@ -234,7 +234,7 @@ The limit cycle is unusual in that the periodic motion tends asymptotically to t
 :enumerator: 4.4.1
 :alt: Three phase portraits show a closed path, a spiral approaching a fixed point and trajectories approaching a limit cycle.
 
-The Poincaré-Bendixson theorem allows the following three scenarios for two-dimensional autonomous systems. (1) Closed paths as illustrated by the undamped harmonic oscillator. (2) Terminate at an equilibrium point as $t\rightarrow \infty$, as illustrated by the damped harmonic oscillator, and (3) Tend to a limit cycle as $t\rightarrow \infty$ as illustrated by the van der Pol oscillator.
+The Poincaré-Bendixson theorem allows the following three scenarios for two-dimensional autonomous systems. (1) Closed paths as illustrated by the undamped harmonic oscillator. (2) Terminate at an equilibrium point as $t\rightarrow \infty$, as illustrated by the damped harmonic oscillator, and (3) Tend to a limit cycle as $t\rightarrow \infty$ as illustrated by the {term}`van der Pol oscillator`.
 :::
 
 ### van der Pol damped harmonic oscillator
@@ -497,7 +497,7 @@ Rolling motion for the driven damped plane pendulum for $\gamma = 1.4$. (a) The 
 
 When the drive strength is increased to $\gamma =1.105,$ then the system does not approach a unique attractor as illustrated by Figure 4.5.4 left which shows state space orbits for cycles $25-200$. Note that these orbits do not repeat implying the onset of chaos. For drive strengths greater than $\gamma _{c}=1.0829$ the driven damped plane pendulum starts to exhibit chaotic behavior. The onset of chaotic motion is illustrated by making a $3$-dimensional plot which combines the time coordinate with the state-space coordinates as illustrated in Figure 4.5.4 right. This plot shows $16$ trajectories starting at different initial values in the range $-0.15<\theta <0.15$ for $\gamma =1.168$. Some solutions are erratic in that, while trying to oscillate at the drive frequency, they never settle down to a steady periodic motion which is characteristic of chaotic motion. Figure 4.5.4 right illustrates the considerable sensitivity of the motion to the initial conditions. That is, this deterministic system can exhibit either order, or chaos, dependent on minuscule differences in initial conditions.
 
-:::{figure} ../images/lt-16378-statespacechaos3.jpg
+:::{figure} ../images/lt-16378-statespacechaos3.avif
 :label: fig-4-5-4
 :enumerator: 4.5.4
 :alt: Left: Space-space orbits for the driven damped pendulum with γ = 1.105. Note that the orbits do not repeat for cycles 25 to 200. Right: Time-state-space diagram for γ = 1.168. The plot shows 16 trajectories starting with different initial values in the range −0.15 < θ < 0.15.
@@ -505,7 +505,7 @@ When the drive strength is increased to $\gamma =1.105,$ then the system does no
 Left: Space-space orbits for the driven damped pendulum with $\gamma = 1.105$. Note that the orbits do not repeat for cycles 25 to 200. Right: Time-state-space diagram for $\gamma = 1.168$. The plot shows 16 trajectories starting with different initial values in the range $−0.15 < \theta < 0.15$.
 :::
 
-:::{figure} ../images/lt-16380-sketch001.jpg
+:::{figure} ../images/lt-16380-sketch001.avif
 :label: fig-4-5-5
 :enumerator: 4.5.5
 :alt: State-space plots for the harmonically-driven, linearly-damped, pendulum for driving amplitudes of F_D = 0.5 and F_D = 1.2. These calculations were performed using the Runge-Kutta method by E. Shah, (Private communication)
@@ -517,7 +517,7 @@ State-space plots for the harmonically-driven, linearly-damped, pendulum for dri
 
 ## 4.6: Differentiation Between Ordered and Chaotic Motion
 
-Chapter $4.5$ showed that motion in non-linear systems can exhibit both order and chaos. The transition between ordered motion and chaotic motion depends sensitively on both the initial conditions and the model parameters. It is surprisingly difficult to unambiguously distinguish between complicated ordered motion and chaotic motion. Moreover, the motion can fluctuate between order and chaos in an erratic manner depending on the initial conditions. The extremely sensitivity to initial conditions of the motion for non-linear systems, makes it essential to have quantitative measures that can characterize the degree of order, and interpret the complicated dynamical motion of systems. As an illustration, consider the harmonically-driven, linearly-damped, pendulum with $Q = 2,$ and driving force $F(t) = F_{D}\sin \tilde{\omega}\tilde{t}$ where $\tilde{\omega} = \frac{2}{3}$. Figure (4.5.5) shows the state-space plots for two driving amplitudes, $F_{D} = 0.5$ which leads to ordered motion, and $F_{D} = 1.2$ which leads to possible chaotic motion. It can be seen that for $F_{D} = 0.5$ the state-space diagram converges to a single attractor once the transient solution has died away. This is in contrast to the case for $F_{D} = 1.2,$ where the state-space diagram does not converge to a single attractor, but exhibits possible chaotic motion. Three quantitative measures can be used to differentiate ordered motion from chaotic motion for this system; namely, the Lyapunov exponent, the bifurcation diagram, and the Poincaré section, as illustrated below.
+Chapter $4.5$ showed that motion in non-linear systems can exhibit both order and chaos. The transition between ordered motion and chaotic motion depends sensitively on both the initial conditions and the model parameters. It is surprisingly difficult to unambiguously distinguish between complicated ordered motion and chaotic motion. Moreover, the motion can fluctuate between order and chaos in an erratic manner depending on the initial conditions. The extremely sensitivity to initial conditions of the motion for non-linear systems, makes it essential to have quantitative measures that can characterize the degree of order, and interpret the complicated dynamical motion of systems. As an illustration, consider the harmonically-driven, linearly-damped, pendulum with $Q = 2,$ and driving force $F(t) = F_{D}\sin \tilde{\omega}\tilde{t}$ where $\tilde{\omega} = \frac{2}{3}$. Figure (4.5.5) shows the state-space plots for two driving amplitudes, $F_{D} = 0.5$ which leads to ordered motion, and $F_{D} = 1.2$ which leads to possible chaotic motion. It can be seen that for $F_{D} = 0.5$ the state-space diagram converges to a single attractor once the transient solution has died away. This is in contrast to the case for $F_{D} = 1.2,$ where the state-space diagram does not converge to a single attractor, but exhibits possible chaotic motion. Three quantitative measures can be used to differentiate ordered motion from chaotic motion for this system; namely, the {term}`Lyapunov exponent`, the {term}`bifurcation diagram`, and the Poincaré section, as illustrated below.
 
 ### Lyapunov Exponent
 
@@ -534,7 +534,7 @@ $$
 
 Systems for which the Lyapunov exponent $\lambda <0$ (negative), converge exponentially to the same attractor solution at long times since $\left\vert \delta Z(t)\right\vert \rightarrow 0$ for $t\rightarrow \infty$. By contrast, systems for which $\lambda >0$ (positive) diverge to completely different long-time solutions, that is, $\left\vert \delta Z(t)\right\vert \rightarrow \infty$ for $t\rightarrow \infty$. Even for infinitesimally small differences in the initial conditions, systems having a positive Lyapunov exponent diverge to different attractors, whereas when the Lyapunov exponent $\lambda <0$ they correspond to stable solutions.
 
-:::{figure} ../images/lt-16381-lyapunovcoeff.jpg
+:::{figure} ../images/lt-16381-lyapunovcoeff.avif
 :label: fig-4-6-1
 :enumerator: 4.6.1
 :alt: The separation of nearby trajectories decays in one logarithmic plot and initially grows before leveling off in the other.
@@ -550,7 +550,7 @@ A dynamical system in $n$-dimensional phase space will have a set of $n$ Lyapuno
 
 The **bifurcation diagram** simplifies the presentation of the dynamical motion by sampling the status of the system once per period, synchronized to the driving frequency, for many sets of initial conditions. The results are presented graphically as a function of one parameter of the system in the bifurcation diagram. For example, the wildly different behavior in the driven damped plane pendulum is represented on a bifurcation diagram in Figure 4.6.2, which shows the observed angular velocity $\omega$ of the pendulum sampled once per drive cycle plotted versus drive strength. The bifurcation diagram is obtained by sampling either the angle $\theta$, or angular velocity $\omega$, once per drive cycle, that is, it represents the observables of the pendulum using a stroboscopic technique that samples the motion synchronous with the drive frequency. Bifurcation plots also can be created as a function of either the time $\tilde{t}$, the damping factor $Q$, the normalized frequency $\tilde{\omega} = \frac{\omega }{\omega _{0}}$, or the driving amplitude $\gamma$.
 
-:::{figure} ../images/lt-16382-bifurcationddpp.jpg
+:::{figure} ../images/lt-16382-bifurcationddpp.avif
 :label: fig-4-6-2
 :enumerator: 4.6.2
 :alt: Bifurcation diagram samples the angular velocity ω once per period for the driven, linearly-damped, plane pendulum plotted as a function of the drive strength γ. Regions of period doubling, and chaos, as well as islands of stability all are manifest as the drive strength γ is changed. Note that the limited number of samples causes broadening of the lines adjacent to bifurcations.
@@ -566,7 +566,7 @@ These results show that the bifurcation diagram nicely illustrates the order to 
 
 State-space plots are very useful for characterizing periodic motion, but they become too dense for useful interpretation when the system approaches chaos as illustrated in Figure 4.6.2. Poincaré sections solve this difficulty by taking a stroboscopic sample once per cycle of the state-space diagram. That is, the point on the state space orbit is sampled once per drive frequency. For period-$1$ motion this corresponds to a single point $(\theta ,\omega )$. For period-$2$ motion this corresponds to two points etc. For chaotic systems the sequence of state-space sample points follow complicated trajectories. Figure 4.6.3 shows the Poincaré sections for the corresponding state space diagram shown in figure (4.5.5) for cycles $10$ to $6000$. Note the complicated curves do not cross or repeat. Enlargements of any part of this plot will show increasingly dense parallel trajectories, called **fractals**, that indicates the complexity of the chaotic cyclic motion. That is, zooming in on a small section of this Poincaré plot shows many closely parallel trajectories. The fractal attractors are surprisingly robust to large differences in initial conditions. Poincaré sections are a sensitive probe of periodic motion for systems where periodic motion is not readily apparent.
 
-:::{figure} ../images/lt-16383-poincareplots.jpg
+:::{figure} ../images/lt-16383-poincareplots.avif
 :label: fig-4-6-3
 :enumerator: 4.6.3
 :alt: Three Poincaré sections show sampled points tracing folded bands with different concentrations along the curves.
@@ -574,13 +574,13 @@ State-space plots are very useful for characterizing periodic motion, but they b
 Three Poincaré section plots for the harmonically-driven, linearly-damped, pendulum for various initial conditions with $F_D = 1.2$, $\tilde\omega = \frac{2}{3}$, and $\Delta t = \frac{\pi}{100}$. These calculations used the Runge-Kutta method and were performed for 6000 cycles by E. Shah (Private communication).
 :::
 
-In summary, the behavior of the well-known, harmonically-driven, linearly-damped, plane pendulum becomes remarkably complicated at large driving amplitudes where non-linear effects dominate. That is, when the restoring force is non-linear. The system exhibits bifurcation where it can evolve to multiple attractors that depend sensitively on the initial conditions. The system exhibits both oscillatory, and rolling, solutions depending on the amplitude of the motion. The system exhibits domains of simple ordered motion separated by domains of very complicated ordered motion as well as chaotic regions. The transitions between these dramatically different modes of motion are extremely sensitive to the amplitude and phase of the driver. Eventually the motion becomes completely chaotic. The Lyapunov exponent, bifurcation diagram, and Poincaré section plots, are sensitive measures of the order of the motion. These three sensitive measures of order and chaos are used extensively in many fields in classical mechanics. Considerable computing capabilities are required to elucidate the complicated motion involved in non-linear systems. Examples include laminar and turbulent flow in fluid dynamics and weather forecasting of hurricanes, where the motion can span a wide dynamic range in dimensions from $10^{-5}$ to $10^{4}$ $m$.
+In summary, the behavior of the well-known, harmonically-driven, linearly-damped, plane pendulum becomes remarkably complicated at large driving amplitudes where non-linear effects dominate. That is, when the restoring force is non-linear. The system exhibits bifurcation where it can evolve to multiple attractors that depend sensitively on the initial conditions. The system exhibits both oscillatory, and rolling, solutions depending on the amplitude of the motion. The system exhibits domains of simple ordered motion separated by domains of very complicated ordered motion as well as chaotic regions. The transitions between these dramatically different modes of motion are extremely sensitive to the amplitude and phase of the driver. Eventually the motion becomes completely chaotic. The Lyapunov exponent, bifurcation diagram, and Poincaré section plots, are sensitive measures of the order of the motion. These three sensitive measures of order and chaos are used extensively in many fields in classical mechanics. Considerable computing capabilities are required to elucidate the complicated motion involved in non-linear systems. Examples include laminar and turbulent flow in {term}`fluid dynamics` and weather forecasting of hurricanes, where the motion can span a wide dynamic range in dimensions from $10^{-5}$ to $10^{4}$ $m$.
 
 ## 4.7: Wave Propagation for Non-linear Systems
 
 ### Phase, group, and signal velocities
 
-Chapter $3$ discussed the wave equation and solutions for linear systems. It was shown that, for linear systems, the wave motion obeys superposition and exhibits dispersion, that is, a frequency-dependent phase velocity, and, in some cases, attenuation. Nonlinear systems introduce intriguing new wave phenomena. For example for nonlinear systems, second, and higher terms must be included in the Taylor expansion given in equation $(4.2.2)$. These second and higher order terms result in the group velocity being a function of $\omega ,$ that is, group velocity dispersion occurs which leads to the shape of the envelope of the wave packet being time dependent. As a consequence the group velocity in the wave packet is not well defined, and does not equal the signal velocity of the wave packet or the phase velocity of the wavelets. Nonlinear optical systems have been studied experimentally where $v_{group}<<c$, which is called slow light, while other systems have $v_{group}>c$ which is called superluminal light. The ability to control the velocity of light in such optical systems is of considerable current interest since it has signal transmission applications.
+Chapter $3$ discussed the wave equation and solutions for linear systems. It was shown that, for linear systems, the wave motion obeys superposition and exhibits dispersion, that is, a frequency-dependent phase velocity, and, in some cases, attenuation. Nonlinear systems introduce intriguing new wave phenomena. For example for nonlinear systems, second, and higher terms must be included in the Taylor expansion given in equation $(4.2.2)$. These second and higher order terms result in the group velocity being a function of $\omega ,$ that is, group velocity dispersion occurs which leads to the shape of the envelope of the wave packet being time dependent. As a consequence the group velocity in the wave packet is not well defined, and does not equal the signal velocity of the wave packet or the phase velocity of the wavelets. Nonlinear optical systems have been studied experimentally where $v_{group}<<c$, which is called {term}`slow light`, while other systems have $v_{group}>c$ which is called superluminal light. The ability to control the velocity of light in such optical systems is of considerable current interest since it has signal transmission applications.
 
 The dispersion relation for a nonlinear system can be expressed as a Taylor expansion of the form
 
@@ -620,7 +620,7 @@ $$
 n\equiv \frac{c}{v_{phase}}
 $$
 
-and the group refractive index
+and the group {term}`refractive index`
 
 $$
 n_{group}\equiv \frac{c}{v_{group}}
@@ -631,7 +631,7 @@ $$
 n_{group}=n+\omega \frac{\partial n}{\partial \omega } \tag{4.48} \label{eq-4-48}
 $$
 
-:::{figure} ../images/lt-16384-5_2c17.jpg
+:::{figure} ../images/lt-16384-5_2c17.avif
 :label: fig-4-7-1
 :enumerator: 4.7.1
 :alt: The real and imaginary parts of the phase refractive index n plus the real part of the group refractive index associated with an isolated atomic resonance.
@@ -651,7 +651,7 @@ Note that Sommerfeld and Brillouin showed that even though the group velocity ma
 
 The soliton is a fascinating and very special wave propagation phenomenon that occurs for certain non-linear systems. The soliton is a self-reinforcing solitary localized wave packet that maintains its shape while traveling long distances at a constant speed. Solitons are caused by a cancellation of phase modulation resulting from non-linear velocity dependence, and the group velocity dispersive effects in a medium. Solitons arise as solutions of a widespread class of weakly-nonlinear dispersive partial differential equations describing many physical systems. Figure 4.7.2 shows a soliton comprising a solitary water wave approaching the coast of Hawaii. While the soliton in Fig. 4.7.2 may appear like a normal wave, it is unique in that there are no other waves accompanying it. This wave was probably created far away from the shore when a normal wave was modulated by a geometrical change in the ocean depth, such as the rising sea floor, which forced it into the appropriate shape for a soliton. The wave then was able to travel to the coast intact, despite the apparently placid nature of the ocean near the beach. Solitons are notable in that they interact with each other in ways very different from normal waves. Normal waves are known for their complicated interference patterns that depend on the frequency and wavelength of the waves. Solitons, can pass right through each other without being a affected at all. This makes solitons very appealing to scientists because soliton waves are more sturdy than normal waves, and can therefore be used to transmit information in ways that are distinctly different than for normal wave motion. For example, optical solitons are used in optical fibers made of a dispersive, nonlinear optical medium, to transmit optical pulses with an invariant shape.
 
-:::{figure} ../images/lt-16385-solitonwaterwavehawaii.jpg
+:::{figure} ../images/lt-16385-solitonwaterwavehawaii.avif
 :label: fig-4-7-2
 :enumerator: 4.7.2
 :alt: A solitary wave approaches the coast of Hawaii. (Image: Robert Odom/University of Washington)

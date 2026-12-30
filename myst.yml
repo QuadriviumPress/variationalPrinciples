@@ -18,6 +18,12 @@ project:
     content: CC-BY-NC-SA-4.0
   open_access: true
   github: QuadriviumPress/variationalPrinciples
+  thumbnail: images/social-card.png
+  subject: Physics
+  # Bindery media configuration
+  plugins:
+    - node_modules/@quadriviumpress/myst-media/export.mjs
+  # End Bindery media configuration
   keywords:
     - classical mechanics
     - Lagrangian mechanics
@@ -27,6 +33,78 @@ project:
     heading_2: false
     heading_3: false
     equation: false
+  error_rules:
+    - id: static-action-file-copied
+      severity: warn
+    - rule: link-resolves
+      severity: ignore
+      keys:
+        - "{http,https}://**"
+    - rule: doi-link-valid
+      severity: ignore
+  downloads:
+    - file: exports/variational-principles.pdf
+      title: Download the book (PDF)
+      static: true
+    - file: exports/variational-principles.docx
+      title: Download the book (Word)
+      static: true
+  exports:
+    - id: book
+      format: pdf+tex
+      template: ./templates/book
+      output: exports/variational-principles.pdf
+      articles:
+        - file: front/preface.md
+          level: 0
+        - file: front/prologue.md
+          level: 0
+        - file: chapters/ch-01-a-brief-history-of-classical-mechanics.md
+          level: 0
+        - file: chapters/ch-02-review-of-newtonian-mechanics.md
+          level: 0
+        - file: chapters/ch-03-linear-oscillators.md
+          level: 0
+        - file: chapters/ch-04-nonlinear-systems-and-chaos.md
+          level: 0
+        - file: chapters/ch-05-calculus-of-variations.md
+          level: 0
+        - file: chapters/ch-06-lagrangian-dynamics.md
+          level: 0
+        - file: chapters/ch-07-symmetries-invariance-and-the-hamiltonian.md
+          level: 0
+        - file: chapters/ch-08-hamiltonian-mechanics.md
+          level: 0
+        - file: chapters/ch-09-hamiltons-action-principle.md
+          level: 0
+        - file: chapters/ch-10-nonconservative-systems.md
+          level: 0
+        - file: chapters/ch-11-conservative-two-body-central-forces.md
+          level: 0
+        - file: chapters/ch-12-non-inertial-reference-frames.md
+          level: 0
+        - file: chapters/ch-13-rigid-body-rotation.md
+          level: 0
+        - file: chapters/ch-14-coupled-linear-oscillators.md
+          level: 0
+        - file: chapters/ch-15-advanced-hamiltonian-mechanics.md
+          level: 0
+        - file: chapters/ch-16-analytical-formulations-for-continuous-systems.md
+          level: 0
+        - file: chapters/ch-17-relativistic-mechanics.md
+          level: 0
+        - file: chapters/ch-18-the-transition-to-quantum-physics.md
+          level: 0
+        - file: chapters/ch-19-mathematical-methods-for-classical-mechanics.md
+          level: 0
+        - title: "Closing"
+          level: -1
+        - file: back/epilogue.md
+          level: 0
+        - file: back/glossary.md
+          level: 0
+        - file: back/errata.md
+          level: 0
   abbreviations:
     FWHM: full width at half maximum
     LIGO: Laser Interferometer Gravitational-Wave Observatory
@@ -73,3 +151,10 @@ site:
   actions:
     - title: Original textbook
       url: http://classicalmechanics.lib.rochester.edu/
+  nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
+    - title: Sources & Attribution
+      url: /sources
+    - title: Contribute
+      url: https://github.com/QuadriviumPress/variationalPrinciples/issues/new?labels=correction
