@@ -11,6 +11,12 @@ label: ch-10-nonconservative-systems
 
 [Summary](#review-10-summary)
 
+```{tip} As you read
+:class: qp-chapter
+
+Mark where energy leaves the modeled system. How is that transfer represented in the equations?
+```
+
 ## 10.1: Introduction to Nonconservative Systems
 
 Hamilton’s action principle, Lagrangian mechanics, and Hamiltonian mechanics, all exploit the concept of action which is a single, invariant, quantity. These algebraic formulations of mechanics all are based on energy, which is a scalar quantity, and thus these formulations are easier to handle than the vector concept of force employed in Newtonian mechanics. Algebraic formulations provide a powerful and elegant approach to understand and develop the equations of motion of systems in nature. Chapters $6 − 9$ applied variational principles to Hamilton’s action principle which led to the Lagrangian, and Hamiltonian formulations that simplify determination of the equations of motion for systems in classical mechanics.

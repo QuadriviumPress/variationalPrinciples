@@ -11,6 +11,12 @@ label: ch-08-hamiltonian-mechanics
 
 [Exercises](#review-08-exercises) · [Summary](#review-08-summary)
 
+```{tip} As you read
+:class: qp-chapter
+
+Write down the coordinates and conjugate momenta for one example. Which variables are independent in phase space?
+```
+
 ## 8.1: Introduction
 
 The three major formulations of classical mechanics are

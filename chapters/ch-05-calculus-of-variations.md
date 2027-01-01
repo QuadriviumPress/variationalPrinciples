@@ -11,6 +11,12 @@ label: ch-05-calculus-of-variations
 
 [Exercises](#review-05-exercises) · [Summary](#review-05-summary)
 
+```{tip} As you read
+:class: qp-chapter
+
+Vary a trial curve while holding its endpoints fixed. Identify the condition that makes its first variation vanish.
+```
+
 ## 5.1: Introduction to the Calculus of Variations
 
 During the $18^{th}$ century, Bernoulli, who was a student of Leibniz, developed the field of variational calculus which underlies the integral variational approach to mechanics. He solved the brachistochrone problem which involves finding the path for which the transit time between two points is the shortest. The integral variational approach also underlies Fermat’s principle in optics, which can be used to derive that the angle of reflection equals the angle of incidence, as well as derive Snell’s law. Other applications of the calculus of variations include solving the catenary problem, finding the maximum and minimum distances between two points on a surface, polygon shapes having the maximum ratio of enclosed area to perimeter, or maximizing profit in economics. Bernoulli, developed the principle of virtual work used to describe equilibrium in static systems, and d’Alembert extended the principle of virtual work to dynamical systems. Euler, the preeminent Swiss mathematician of the $18^{th}$ century and a student of Bernoulli, developed the calculus of variations with full mathematical rigor. The culmination of the development of the Lagrangian variational approach to classical mechanics was done by Lagrange (1736-1813), who was a student of Euler.

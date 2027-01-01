@@ -11,6 +11,12 @@ label: ch-03-linear-oscillators
 
 [Exercises](#review-03-exercises) · [Summary](#review-03-summary)
 
+```{tip} As you read
+:class: qp-chapter
+
+Compare an oscillator’s natural frequency with its driving frequency. Which determines the steady response after transients decay?
+```
+
 ## 3.1: Introduction to Linear Oscillators
 
 Oscillations are a ubiquitous feature in nature. Examples are periodic motion of planets, the rise and fall of the tides, water waves, pendulum in a clock, musical instruments, sound waves, electromagnetic waves, and wave-particle duality in quantal physics. Oscillatory systems all have the same basic mathematical form although the names of the variables and parameters are different. The classical linear theory of oscillations will be assumed in this chapter since:

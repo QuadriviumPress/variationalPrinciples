@@ -11,6 +11,12 @@ label: ch-13-rigid-body-rotation
 
 [Exercises](#review-13-exercises) · [Summary](#review-13-summary)
 
+```{tip} As you read
+:class: qp-chapter
+
+Choose two rotation axes through the same body. Predict which has the larger moment of inertia and justify your choice.
+```
+
 ## 13.1: Introduction to Rigid-body Rotation
 
 Rigid-body rotation features prominently in science, engineering, and sports. Prior chapters have focused primarily on motion of point particles. This chapter extends the discussion to motion of finite-sized rigid bodies. A rigid body is a collection of particles where the relative separations remain rigidly fixed. In real life, there is always some motion between individual atoms, but usually this microscopic motion can be neglected when describing macroscopic properties. Note that the concept of perfect rigidity has limitations in the theory of relativity since information cannot travel faster than the velocity of light, and thus signals cannot be transmitted instantaneously between the ends of a rigid body which is implied if the body had perfect rigidity.

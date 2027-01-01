@@ -11,6 +11,12 @@ label: ch-06-lagrangian-dynamics
 
 [Exercises](#review-06-exercises) · [Summary](#review-06-summary)
 
+```{tip} As you read
+:class: qp-chapter
+
+Count a constrained system’s degrees of freedom before choosing coordinates. Which forces disappear from the resulting equations?
+```
+
 ## 6.1: Introduction to Lagrangian Dynamics
 
 Newtonian mechanics is based on vector observables such as momentum and force, and Newton’s equations of motion can be derived if the forces are known. However, Newtonian mechanics becomes difficult for many-body systems when constraint forces apply. The alternative algebraic Lagrangian mechanics approach is based on the concept of scalar energies which circumvent many of the difficulties in handling constraint forces and many-body systems.

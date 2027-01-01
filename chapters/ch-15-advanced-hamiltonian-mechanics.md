@@ -11,6 +11,12 @@ label: ch-15-advanced-hamiltonian-mechanics
 
 [Exercises](#review-15-exercises) · [Summary](#review-15-summary)
 
+```{tip} As you read
+:class: qp-chapter
+
+Trace one canonical transformation. Check which features of Hamilton’s equations remain unchanged.
+```
+
 ## 15.1: Introduction to Advanced Hamiltonian Mechanics
 
 This study of classical mechanics has involved climbing a vast mountain of knowledge, while the pathway to the top has led us to elegant and beautiful theories that underlie much of modern physics. Being so close to the summit provides the opportunity to take a few extra steps in order to provide a glimpse of applications to physics at the summit. These are described in chapters $15 − 18$.

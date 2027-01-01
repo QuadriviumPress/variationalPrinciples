@@ -11,6 +11,12 @@ label: ch-11-conservative-two-body-central-forces
 
 [Exercises](#review-11-exercises) · [Summary](#review-11-summary)
 
+```{tip} As you read
+:class: qp-chapter
+
+Separate center-of-mass and relative motion. Which mass appears in the effective one-body equation?
+```
+
 ## 11.1: Introduction to Conservative two-body Central Forces
 
 Conservative two-body central forces are important in physics because of the pivotal role that the Coulomb and the gravitational forces play in nature. The Coulomb force plays a role in electrodynamics, molecular, atomic, and nuclear physics, while the gravitational force plays an analogous role in celestial mechanics. Therefore this chapter focuses on the physics of systems involving conservative two-body central forces because of the importance and ubiquity of these conservative two-body central forces in nature.

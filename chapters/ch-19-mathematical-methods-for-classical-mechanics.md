@@ -11,6 +11,12 @@ label: ch-19-mathematical-methods-for-classical-mechanics
 
 [Problems 19.3](#review-19-19-3) · [Problems 19.4](#review-19-19-4) · [Exercises 19.5](#review-19-19-5) · [Exercises 19.7](#review-19-19-7)
 
+```{tip} As you read
+:class: qp-chapter
+
+Choose one mathematical identity and test it on a simple function before applying it to a mechanics problem.
+```
+
 ## 19.1: Introduction
 
 Development of classical mechanics has involved a close and synergistic interweaving of physics and mathematics, that continues to play a key role in these fields. The concepts of scalar and vector fields play a pivotal role in describing the force fields and particle motion in both the Newtonian formulation of classical mechanics and electromagnetism. Thus it is imperative that you be familiar with the sophisticated mathematical formalism used to treat multivariate scalar and vector fields in classical mechanics. Ordinary and partial differential equations up to second order, as well as integration of algebraic and trigonometric functions play a major role in classical mechanics. It is assumed that you already have a working knowledge of differential and integral calculus in sufficient depth to handle this material. Computer codes, such as Mathematica, MatLab, and Maple, or symbolic calculators, can be used to obtain mathematical solutions for complicated cases.

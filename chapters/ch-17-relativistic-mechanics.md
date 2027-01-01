@@ -11,6 +11,12 @@ label: ch-17-relativistic-mechanics
 
 [Exercises](#review-17-exercises) · [Summary](#review-17-summary)
 
+```{tip} As you read
+:class: qp-chapter
+
+Compare the relativistic and Newtonian momentum formulas in the low-speed limit. Where do their predictions begin to separate?
+```
+
 ## 17.1: Introduction to Relativistic Mechanics
 
 Newtonian mechanics incorporates the Newtonian concept of the complete separation of space and time. This theory reigned supreme from inception, in 1687, until November 1905 when Einstein pioneered the Special Theory of Relativity. Relativistic mechanics undermines the Newtonian concepts of absoluteness of time that is inherent to Newton’s formulation, as well as when recast in the Lagrangian and Hamiltonian formulations of classical mechanics. Relativistic mechanics has had a profound impact on twentieth-century physics and the philosophy of science. Classical mechanics is an approximation of relativistic mechanics that is valid for velocities much less than the velocity of light in vacuum. The term “relativity” refers to the fact that physical measurements are always made relative to some chosen reference frame. Naively one may think that the transformation between different reference frames is trivial and contains little underlying physics. However, Einstein showed that the results of measurements depend on the choice of coordinate system, which revolutionized our concept of space and time.

@@ -11,6 +11,12 @@ label: ch-09-hamiltons-action-principle
 
 [Summary](#review-09-summary)
 
+```{tip} As you read
+:class: qp-chapter
+
+Compare the action along nearby paths. Why does stationary action allow more possibilities than a minimum?
+```
+
 ## 9.1: Introduction to Hamilton's Action Principle
 
 Hamilton’s principle of stationary action was introduced in two papers published by Hamilton in $1834$ and $1835.$ Hamilton’s Action Principle provides the foundation for building Lagrangian mechanics that had been pioneered $46$ years earlier. Hamilton’s Principle now underlies theoretical physics and many other disciplines in mathematics and economics. In $1834$ Hamilton was seeking a theory of optics when he developed both his principle of stationary action, plus the field of Hamiltonian mechanics.

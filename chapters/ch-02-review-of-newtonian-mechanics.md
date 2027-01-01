@@ -11,6 +11,12 @@ label: ch-02-review-of-newtonian-mechanics
 
 [Exercises](#review-02-exercises) · [Summary](#review-02-summary)
 
+```{tip} As you read
+:class: qp-chapter
+
+Choose a system of particles and draw its boundary. Which internal forces cancel from the total momentum balance?
+```
+
 ## 2.1: Introduction to Newtonian Mechanics
 
 It is assumed that the reader has been introduced to Newtonian mechanics applied to one or two point objects. This chapter reviews Newtonian mechanics for motion of many-body systems as well as for macroscopic sized bodies. Newton’s Law of Gravitation also is reviewed. The purpose of this review is to ensure that the reader has a solid foundation of elementary Newtonian mechanics upon which to build the powerful analytic Lagrangian and Hamiltonian approaches to classical dynamics.
