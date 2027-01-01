@@ -1,6 +1,6 @@
 ---
 title: "2. Review of Newtonian Mechanics"
-short_title: "Chapter 2"
+short_title: "Chapter 2. Review of Newtonian Mechanics"
 label: ch-02-review-of-newtonian-mechanics
 ---
 

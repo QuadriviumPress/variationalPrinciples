@@ -1,6 +1,6 @@
 ---
 title: "7. Symmetries, Invariance and the Hamiltonian"
-short_title: "Chapter 7"
+short_title: "Chapter 7. Symmetries, Invariance and the Hamiltonian"
 label: ch-07-symmetries-invariance-and-the-hamiltonian
 ---
 

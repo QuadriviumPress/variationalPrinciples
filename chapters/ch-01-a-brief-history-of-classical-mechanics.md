@@ -1,6 +1,6 @@
 ---
 title: "1. A brief History of Classical Mechanics"
-short_title: "Chapter 1"
+short_title: "Chapter 1. A brief History of Classical Mechanics"
 label: ch-01-a-brief-history-of-classical-mechanics
 ---
 

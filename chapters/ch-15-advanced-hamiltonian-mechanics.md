@@ -1,6 +1,6 @@
 ---
 title: "15. Advanced Hamiltonian Mechanics"
-short_title: "Chapter 15"
+short_title: "Chapter 15. Advanced Hamiltonian Mechanics"
 label: ch-15-advanced-hamiltonian-mechanics
 ---
 

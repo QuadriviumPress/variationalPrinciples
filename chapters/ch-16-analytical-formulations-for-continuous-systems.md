@@ -1,6 +1,6 @@
 ---
 title: "16. Analytical Formulations for Continuous Systems"
-short_title: "Chapter 16"
+short_title: "Chapter 16. Analytical Formulations for Continuous Systems"
 label: ch-16-analytical-formulations-for-continuous-systems
 ---
 

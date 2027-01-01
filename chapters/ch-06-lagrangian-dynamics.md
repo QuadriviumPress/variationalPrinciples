@@ -1,6 +1,6 @@
 ---
 title: "6. Lagrangian Dynamics"
-short_title: "Chapter 6"
+short_title: "Chapter 6. Lagrangian Dynamics"
 label: ch-06-lagrangian-dynamics
 ---
 

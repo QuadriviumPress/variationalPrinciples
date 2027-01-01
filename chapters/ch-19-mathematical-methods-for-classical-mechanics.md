@@ -1,6 +1,6 @@
 ---
 title: "19. Mathematical Methods for Classical Mechanics"
-short_title: "Chapter 19"
+short_title: "Chapter 19. Mathematical Methods for Classical Mechanics"
 label: ch-19-mathematical-methods-for-classical-mechanics
 ---
 

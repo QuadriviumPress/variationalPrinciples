@@ -1,6 +1,6 @@
 ---
 title: "18. The Transition to Quantum Physics"
-short_title: "Chapter 18"
+short_title: "Chapter 18. The Transition to Quantum Physics"
 label: ch-18-the-transition-to-quantum-physics
 ---
 

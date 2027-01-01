@@ -1,6 +1,6 @@
 ---
 title: "14. Coupled Linear Oscillators"
-short_title: "Chapter 14"
+short_title: "Chapter 14. Coupled Linear Oscillators"
 label: ch-14-coupled-linear-oscillators
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "13. Rigid-body Rotation"
-short_title: "Chapter 13"
+short_title: "Chapter 13. Rigid-body Rotation"
 label: ch-13-rigid-body-rotation
 ---
 

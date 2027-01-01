@@ -1,6 +1,6 @@
 ---
 title: "3. Linear Oscillators"
-short_title: "Chapter 3"
+short_title: "Chapter 3. Linear Oscillators"
 label: ch-03-linear-oscillators
 ---
 

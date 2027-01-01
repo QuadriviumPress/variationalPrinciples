@@ -1,6 +1,6 @@
 ---
 title: "11. Conservative two-body Central Forces"
-short_title: "Chapter 11"
+short_title: "Chapter 11. Conservative two-body Central Forces"
 label: ch-11-conservative-two-body-central-forces
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "10. Nonconservative Systems"
-short_title: "Chapter 10"
+short_title: "Chapter 10. Nonconservative Systems"
 label: ch-10-nonconservative-systems
 ---
 

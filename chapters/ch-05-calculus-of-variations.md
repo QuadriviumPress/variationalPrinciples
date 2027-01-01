@@ -1,6 +1,6 @@
 ---
 title: "5. Calculus of Variations"
-short_title: "Chapter 5"
+short_title: "Chapter 5. Calculus of Variations"
 label: ch-05-calculus-of-variations
 ---
 

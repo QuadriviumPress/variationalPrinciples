@@ -1,6 +1,6 @@
 ---
 title: "8. Hamiltonian Mechanics"
-short_title: "Chapter 8"
+short_title: "Chapter 8. Hamiltonian Mechanics"
 label: ch-08-hamiltonian-mechanics
 ---
 
