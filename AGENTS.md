@@ -29,7 +29,7 @@ npm run crawl
 
 - Print exports: `build:exports`, `build:pdf`, `build:docx`.
 
-- `verify` runs `myst-tools structure` for labels, references, links, images, footnotes and fences. `check:project` (`scripts/verify_book.py`) holds the checks that only this book needs: the outline.
+- `verify` runs `myst-tools structure` for labels, references, links, images, footnotes and fences. It then runs `python3 scripts/verify_book.py` to check the outline.
 - `convert` (`sh scripts/build.sh`) and `crawl` (`python3 scripts/crawl_libretexts.py`) are source-conversion tools. They are not part of `check`.
 - Chapters now hold hand corrections (figure captions, alternative text and small
   text fixes) that `convert` does not know about. Running it overwrites them.
