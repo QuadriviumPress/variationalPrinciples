@@ -9,7 +9,7 @@ label: ch-07-symmetries-invariance-and-the-hamiltonian
 
 # 7. Symmetries, Invariance and the Hamiltonian
 
-[Exercises](#review-07-exercises) · [Summary](#review-07-summary) · [Before you move on](#check-07)
+[Exercises](#review-07-exercises) · [Summary](#review-07-summary) · [Recognizing a cyclic angle](#worked-07) · [Before you move on](#check-07)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -1209,6 +1209,27 @@ The generalized energy, and corresponding Hamiltonian, equal the total energy if
 2) The**potential energy is not velocity dependent,**thus the terms $\frac{\partial U}{\partial \dot{q}_{i}}=0.$
 
 Chapter $8$ will introduce Hamiltonian mechanics that is built on the Hamiltonian, and chapter $15$ will explore applications of Hamiltonian mechanics.
+
+(worked-07)=
+## Recognizing a cyclic angle
+
+**Quick reference** — When a coordinate is absent from the Lagrangian and no external generalized force acts on it, its conjugate momentum is constant.
+
+```{admonition} Worked example
+**Problem** — For $L=m(\dot r^2+r^2\dot\theta^2)/2-V(r)$, what stays fixed if the radius changes?
+
+**Strategy** — Check for explicit dependence on the angle and differentiate with respect to its velocity.
+
+**Solution** — The angle is absent, so $p_\theta=mr^2\dot\theta$ is constant.
+
+**Check** — Doubling the radius divides the angular speed by four at fixed angular momentum.
+```
+
+```{warning} Common mistake
+A cyclic coordinate can change with time. The conservation law applies to its momentum.
+```
+
+**Explore further** — See [generalized coordinates and Lagrange’s equations](https://quadriviumpress.com/modernClassicalMechanics/ch-14-lagrangian-mechanics/) in *Modern Classical Mechanics*.
 
 (check-07)=
 ## Before you move on

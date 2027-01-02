@@ -9,7 +9,7 @@ label: ch-11-conservative-two-body-central-forces
 
 # 11. Conservative two-body Central Forces
 
-[Exercises](#review-11-exercises) · [Summary](#review-11-summary) · [Before you move on](#check-11)
+[Exercises](#review-11-exercises) · [Summary](#review-11-summary) · [Reducing a two-body problem](#worked-11) · [Before you move on](#check-11)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -2119,6 +2119,27 @@ $$
 ### Two-body kinematics
 
 The transformation from the center-of-momentum frame to laboratory frames of reference was introduced. Such transformations are used extensively in many fields of physics for theoretical modeling of scattering, and for analysis of experiment data.
+
+(worked-11)=
+## Reducing a two-body problem
+
+**Quick reference** — For two positive masses, the reduced mass satisfies $1/\mu=1/m_1+1/m_2$.
+
+```{admonition} Worked example
+**Problem** — Two particles have masses 2 kg and 6 kg. Which mass enters their relative kinetic energy?
+
+**Strategy** — Form the product of the masses divided by their sum.
+
+**Solution** — The reduced mass is $2(6)/(2+6)=1.5$ kg.
+
+**Check** — It is smaller than either mass and approaches 2 kg if the second mass becomes very large.
+```
+
+```{warning} Common mistake
+The total mass belongs to center-of-mass motion. The relative coordinate uses the reduced mass.
+```
+
+**Explore further** — See [center-of-mass motion](https://quadriviumpress.com/principlesOfMechanics/ch-06-system-of-particles/) in *Principles of Mechanics*.
 
 (check-11)=
 ## Before you move on

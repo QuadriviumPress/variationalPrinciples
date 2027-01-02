@@ -22,6 +22,8 @@ Read the [Preface](front/preface.md) and [Prologue](front/prologue.md), or begin
 Use the chapter summaries to review the main results. Where an exercise
 section is available, try deriving each result before consulting the text.
 
+**Worked examples** · [Testing an endpoint variation](chapters/ch-05-calculus-of-variations.md#worked-05) · [Recognizing a cyclic angle](chapters/ch-07-symmetries-invariance-and-the-hamiltonian.md#worked-07) · [Reducing a two-body problem](chapters/ch-11-conservative-two-body-central-forces.md#worked-11)
+
 ## Quick review
 
 Try each question before opening it. Follow the link inside to review the topic.

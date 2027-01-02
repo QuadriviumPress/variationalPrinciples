@@ -9,7 +9,7 @@ label: ch-05-calculus-of-variations
 
 # 5. Calculus of Variations
 
-[Exercises](#review-05-exercises) · [Summary](#review-05-summary) · [Before you move on](#check-05)
+[Exercises](#review-05-exercises) · [Summary](#review-05-summary) · [Testing an endpoint variation](#worked-05) · [Before you move on](#check-05)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -1225,6 +1225,27 @@ g_k(y_i;x)=0
 $$
 
 The advantage of using the Lagrange multiplier approach is that the variational procedure simultaneously determines both the equations of motion for the $N$ variables plus the $m$ constraint forces acting on the system.
+
+(worked-05)=
+## Testing an endpoint variation
+
+**Quick reference** — For fixed endpoints on $[0,1]$, a trial variation $\eta$ must satisfy $\eta(0)=\eta(1)=0$.
+
+```{admonition} Worked example
+**Problem** — Can $\eta(t)=t(1-t)$ vary a path while holding both ends fixed?
+
+**Strategy** — Evaluate the proposed variation at each boundary and at one interior point.
+
+**Solution** — Both endpoints give zero, while $\eta(1/2)=1/4$. Adding a small multiple changes the interior only.
+
+**Check** — The difference between the varied and original paths vanishes at both ends for any multiplier.
+```
+
+```{warning} Common mistake
+The variation must vanish at fixed endpoints. The original path can have nonzero endpoint values.
+```
+
+**Explore further** — See [numerical experiments with trial paths](https://quadriviumpress.com/modernClassicalMechanics/ch-12-calculus-of-variations/) in *Modern Classical Mechanics*.
 
 (check-05)=
 ## Before you move on
