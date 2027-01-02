@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-06-lagrangian-dynamics.pdf
+    title: Download chapter PDF
+    static: true
 title: "6. Lagrangian Dynamics"
 short_title: "Chapter 6. Lagrangian Dynamics"
 label: ch-06-lagrangian-dynamics

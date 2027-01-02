@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-04-nonlinear-systems-and-chaos.pdf
+    title: Download chapter PDF
+    static: true
 title: "4. Nonlinear Systems and Chaos"
 short_title: "Chapter 4. Nonlinear Systems and Chaos"
 label: ch-04-nonlinear-systems-and-chaos

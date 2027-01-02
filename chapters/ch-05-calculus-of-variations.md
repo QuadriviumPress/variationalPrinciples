@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-05-calculus-of-variations.pdf
+    title: Download chapter PDF
+    static: true
 title: "5. Calculus of Variations"
 short_title: "Chapter 5. Calculus of Variations"
 label: ch-05-calculus-of-variations

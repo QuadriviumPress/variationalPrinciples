@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-17-relativistic-mechanics.pdf
+    title: Download chapter PDF
+    static: true
 title: "17. Relativistic Mechanics"
 short_title: "Chapter 17. Relativistic Mechanics"
 label: ch-17-relativistic-mechanics

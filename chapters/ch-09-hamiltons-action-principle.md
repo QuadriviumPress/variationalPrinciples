@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-09-hamiltons-action-principle.pdf
+    title: Download chapter PDF
+    static: true
 title: "9. Hamilton's Action Principle"
 short_title: "Chapter 9. Hamilton's Action Principle"
 label: ch-09-hamiltons-action-principle

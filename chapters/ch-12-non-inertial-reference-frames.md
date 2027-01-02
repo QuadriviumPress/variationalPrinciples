@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-12-non-inertial-reference-frames.pdf
+    title: Download chapter PDF
+    static: true
 title: "12. Non-inertial Reference Frames"
 short_title: "Chapter 12. Non-inertial Reference Frames"
 label: ch-12-non-inertial-reference-frames

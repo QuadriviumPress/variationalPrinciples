@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-01-a-brief-history-of-classical-mechanics.pdf
+    title: Download chapter PDF
+    static: true
 title: "1. A brief History of Classical Mechanics"
 short_title: "Chapter 1. A brief History of Classical Mechanics"
 label: ch-01-a-brief-history-of-classical-mechanics

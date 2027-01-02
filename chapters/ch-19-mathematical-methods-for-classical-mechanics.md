@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-19-mathematical-methods-for-classical-mechanics.pdf
+    title: Download chapter PDF
+    static: true
 title: "19. Mathematical Methods for Classical Mechanics"
 short_title: "Chapter 19. Mathematical Methods for Classical Mechanics"
 label: ch-19-mathematical-methods-for-classical-mechanics

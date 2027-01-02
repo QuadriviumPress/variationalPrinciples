@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-14-coupled-linear-oscillators.pdf
+    title: Download chapter PDF
+    static: true
 title: "14. Coupled Linear Oscillators"
 short_title: "Chapter 14. Coupled Linear Oscillators"
 label: ch-14-coupled-linear-oscillators

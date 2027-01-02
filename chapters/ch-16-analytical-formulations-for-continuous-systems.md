@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-16-analytical-formulations-for-continuous-systems.pdf
+    title: Download chapter PDF
+    static: true
 title: "16. Analytical Formulations for Continuous Systems"
 short_title: "Chapter 16. Analytical Formulations for Continuous Systems"
 label: ch-16-analytical-formulations-for-continuous-systems

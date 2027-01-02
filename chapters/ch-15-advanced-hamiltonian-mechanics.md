@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-15-advanced-hamiltonian-mechanics.pdf
+    title: Download chapter PDF
+    static: true
 title: "15. Advanced Hamiltonian Mechanics"
 short_title: "Chapter 15. Advanced Hamiltonian Mechanics"
 label: ch-15-advanced-hamiltonian-mechanics

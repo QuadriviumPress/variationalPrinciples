@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-10-nonconservative-systems.pdf
+    title: Download chapter PDF
+    static: true
 title: "10. Nonconservative Systems"
 short_title: "Chapter 10. Nonconservative Systems"
 label: ch-10-nonconservative-systems

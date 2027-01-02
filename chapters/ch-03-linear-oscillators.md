@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-03-linear-oscillators.pdf
+    title: Download chapter PDF
+    static: true
 title: "3. Linear Oscillators"
 short_title: "Chapter 3. Linear Oscillators"
 label: ch-03-linear-oscillators

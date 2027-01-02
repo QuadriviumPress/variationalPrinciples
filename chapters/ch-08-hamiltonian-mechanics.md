@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-08-hamiltonian-mechanics.pdf
+    title: Download chapter PDF
+    static: true
 title: "8. Hamiltonian Mechanics"
 short_title: "Chapter 8. Hamiltonian Mechanics"
 label: ch-08-hamiltonian-mechanics

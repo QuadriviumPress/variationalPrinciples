@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-07-symmetries-invariance-and-the-hamiltonian.pdf
+    title: Download chapter PDF
+    static: true
 title: "7. Symmetries, Invariance and the Hamiltonian"
 short_title: "Chapter 7. Symmetries, Invariance and the Hamiltonian"
 label: ch-07-symmetries-invariance-and-the-hamiltonian
