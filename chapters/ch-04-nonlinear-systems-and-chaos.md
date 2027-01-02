@@ -9,7 +9,7 @@ label: ch-04-nonlinear-systems-and-chaos
 
 # 4. Nonlinear Systems and Chaos
 
-[Exercises](#review-04-exercises) · [Summary](#review-04-summary)
+[Exercises](#review-04-exercises) · [Summary](#review-04-summary) · [Before you move on](#check-04)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -802,3 +802,10 @@ Non-linear equations can lead to unexpected behavior for wave packet propagation
 The complicated phenomena exhibited by the above non-linear systems is not restricted to classical mechanics, rather it is a manifestation of the mathematical behavior of the solutions of the differential equations involved. That is, this behavior is a general manifestation of the behavior of solutions for second-order differential equations. Exploration of this complex motion has only become feasible with the advent of powerful computer facilities during the past three decades. The breadth of phenomena exhibited by these examples is manifest in other nonlinear systems, ranging from many-body motion, weather patterns, growth of biological species, epidemics, motion of electrons in atoms, etc. Other examples of non-linear equations of motion not discussed here, are the three-body problem, which is mentioned in chapter $11$, and turbulence in fluid flow which is discussed in chapter $16$.
 
 It is stressed that the behavior discussed in this chapter is very different from the random walk problem which is a stochastic process where each step is purely random and not deterministic. This chapter has assumed that the motion is fully deterministic and rigorously follows the laws of classical mechanics. Even though the motion is fully deterministic, and follows the laws of classical mechanics, the motion is extremely sensitive to the initial conditions and the non-linearities can lead to chaos. Computer modeling is the only viable approach for predicting the behavior of such non-linear systems. The complexity of solving non-linear equations is the reason that this book will continue to consider only linear systems. Fortunately, in nature, non-linear systems can be approximately linear when the small-amplitude assumption is applicable.
+
+(check-04)=
+## Before you move on
+
+What would you look for when comparing trajectories with nearby initial conditions?
+
+Next · [5. Calculus of Variations](ch-05-calculus-of-variations.md)

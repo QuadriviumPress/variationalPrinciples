@@ -9,7 +9,7 @@ label: ch-18-the-transition-to-quantum-physics
 
 # 18. The Transition to Quantum Physics
 
-[Summary](#review-18-summary)
+[Summary](#review-18-summary) · [Before you move on](#check-18)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -360,3 +360,10 @@ This discussion has barely scratched the surface of the correspondence between c
 “Quantum Mechanics” by P.A.M. Dirac, Oxford Press, 1947,
 
 “Conceptual Development of Quantum Mechanics” by Max Jammer, Mc Graw Hill 1966.
+
+(check-18)=
+## Before you move on
+
+What classical quantity corresponds to the phase in a semiclassical description?
+
+Next · [19. Mathematical Methods for Classical Mechanics](ch-19-mathematical-methods-for-classical-mechanics.md)

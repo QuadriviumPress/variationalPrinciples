@@ -9,7 +9,7 @@ label: ch-02-review-of-newtonian-mechanics
 
 # 2. Review of Newtonian Mechanics
 
-[Exercises](#review-02-exercises) · [Summary](#review-02-summary)
+[Exercises](#review-02-exercises) · [Summary](#review-02-summary) · [Before you move on](#check-02)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -2488,3 +2488,10 @@ The laws of gravitation and electrostatics can be expressed in a more useful for
 ::::
 
 Both the gravitational and electrostatic central fields are conservative making it possible to use the concept of the scalar potential field $\phi$. This concept is especially useful for solving some problems since the potential can be evaluated using a scalar integral. An alternate approach is to solve Poisson’s equation if the boundary values and mass distributions are known. The methods of solution of Newton’s law of gravitation are identical to those used in electrostatics and are readily accessible in the literature.
+
+(check-02)=
+## Before you move on
+
+Which assumptions let you replace a system of particles by its center of mass?
+
+Next · [3. Linear Oscillators](ch-03-linear-oscillators.md)

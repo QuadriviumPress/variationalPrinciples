@@ -9,7 +9,7 @@ label: ch-10-nonconservative-systems
 
 # 10. Nonconservative Systems
 
-[Summary](#review-10-summary)
+[Summary](#review-10-summary) · [Before you move on](#check-10)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -544,3 +544,10 @@ The Rayleigh dissipation function $\mathcal{R(}\mathbf{q},\mathbf{\dot{q}})$ pro
 ### Dissipative Lagrangians or Hamiltonians
 
 New degrees of freedom or effective forces can be postulated that are then incorporated into the Lagrangian or the Hamiltonian in order to mimic the effects of the nonconservative forces. This approach has been used for special cases.
+
+(check-10)=
+## Before you move on
+
+Which term accounts for energy loss in a damped oscillator model?
+
+Next · [11. Conservative two-body Central Forces](ch-11-conservative-two-body-central-forces.md)

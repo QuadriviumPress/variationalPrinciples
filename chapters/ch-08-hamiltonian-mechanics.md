@@ -9,7 +9,7 @@ label: ch-08-hamiltonian-mechanics
 
 # 8. Hamiltonian Mechanics
 
-[Exercises](#review-08-exercises) · [Summary](#review-08-summary)
+[Exercises](#review-08-exercises) · [Summary](#review-08-summary) · [Before you move on](#check-08)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -1269,3 +1269,10 @@ Lagrangian and the Hamiltonian dynamics are two powerful and related variational
 For a system with $n$ generalized coordinates, plus $m$ constraint forces that are not required to be known, then the Lagrangian approach, using a minimal set of generalized coordinates, reduces to only $s=n-m$ *second-order* differential equations and unknowns compared to the Newtonian approach where there are $n+m$ unknowns. Alternatively, use of Lagrange multipliers allows determination of the constraint forces resulting in $n+m$ second order equations and unknowns. The Lagrangian potential function is limited to conservative forces, Lagrange multipliers can be used to handle holonomic forces of constraint, while generalized forces can be used to handle non-conservative and non-holonomic forces. The advantage of the Lagrange equations of motion is that they can deal with any type of force, conservative or non-conservative, and they directly determine $q$, $\dot{q}$ rather than $q,p$ which then requires relating $p$ to $\dot{q}$.
 
 For a system with $n$ generalized coordinates, the Hamiltonian approach determines $2n$ *first-order* differential equations which are easier to solve than second-order equations. However, the $2n$ solutions must be combined to determine the equations of motion. The Hamiltonian approach is superior to the Lagrange approach in its ability to obtain an analytical solution of the integrals of the motion. Hamiltonian dynamics also has a means of determining the unknown variables for which the solution assumes a soluble form. Important applications of Hamiltonian mechanics are to quantum mechanics and statistical mechanics, where quantum analogs of $q_{i}$ and $p_{i},$ can be used to relate to the fundamental variables of Hamiltonian mechanics. This does not apply for the variables $q_{i}$ and $\dot{q}_{i}$ of Lagrangian mechanics. The Hamiltonian approach is especially powerful when the system has $m$ cyclic variables, then the $m$ conjugate momenta $p_{i}$ are constants. Thus the $m$ conjugate variables $\left( q_{i},p_{i}\right)$ can be factored out of the Hamiltonian, which reduces the number of conjugate variables required to $n-m$. This is not possible using the Lagrangian approach since, even though the $m$ coordinates $q_{i}$ can be factored out, the velocities $\dot{q}_{i}$ still must be included, thus the $n$ conjugate variables must be included. The Lagrange approach is advantageous for obtaining a numerical solution of systems in classical mechanics. However, Hamiltonian mechanics expresses the variables in terms of the fundamental canonical variables $(\mathbf{q,p})$ which provides a more fundamental insight into the underlying physics.<sup>2</sup>
+
+(check-08)=
+## Before you move on
+
+How do you obtain the canonical momentum from the Lagrangian?
+
+Next · [9. Hamilton's Action Principle](ch-09-hamiltons-action-principle.md)

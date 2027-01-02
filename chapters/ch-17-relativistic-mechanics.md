@@ -9,7 +9,7 @@ label: ch-17-relativistic-mechanics
 
 # 17. Relativistic Mechanics
 
-[Exercises](#review-17-exercises) · [Summary](#review-17-summary)
+[Exercises](#review-17-exercises) · [Summary](#review-17-summary) · [Before you move on](#check-17)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -1233,3 +1233,10 @@ An elementary summary was given of the fundamental concepts of the General Theor
 ### Philosophical implications
 
 Newton’s equations of motion, and his Law of Gravitation, that reigned supreme from 1687 to 1905, have been toppled from the throne by Einstein’s theories of relativistic mechanics. By contrast, the complete independence to coordinate frames in Lagrangian, and Hamiltonian formulations of classical mechanics, plus the underlying Principle of Least Action, are equally valid in both the relativistic and non-relativistic regimes. As a consequence, relativistic Lagrangian and Hamiltonian formulations underlie much of modern physics, especially quantum physics, which explains why relativistic mechanics plays such an important role in classical dynamics.
+
+(check-17)=
+## Before you move on
+
+Which classical result should your relativistic expression approach at low speed?
+
+Next · [18. The Transition to Quantum Physics](ch-18-the-transition-to-quantum-physics.md)

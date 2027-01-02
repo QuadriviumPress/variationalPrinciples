@@ -9,7 +9,7 @@ label: ch-05-calculus-of-variations
 
 # 5. Calculus of Variations
 
-[Exercises](#review-05-exercises) · [Summary](#review-05-summary)
+[Exercises](#review-05-exercises) · [Summary](#review-05-summary) · [Before you move on](#check-05)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -35,6 +35,7 @@ $$
 
 The calculus of variations provides the mathematics required to determine the path that minimizes the action integral. This variational approach is both elegant and beautiful, and has withstood the rigors of experimental confirmation. In fact, not only is it an exceedingly powerful alternative approach to the intuitive Newtonian approach in classical mechanics, but Hamilton’s variational principle now is recognized to be more fundamental than Newton’s Laws of Motion. The Lagrangian and Hamiltonian variational approaches to mechanics are the only approaches that can handle the Theory of Relativity, statistical mechanics, and the dichotomy of philosophical approaches to quantum physics.
 
+(quick-review-2)=
 ## 5.2: Euler’s Differential Equation
 
 The calculus of variations, presented here, underlies the powerful variational approaches that were developed for classical mechanics. Variational calculus, developed for classical mechanics, now has become an essential approach to many other disciplines in science, engineering, economics, and medicine.
@@ -1224,3 +1225,10 @@ g_k(y_i;x)=0
 $$
 
 The advantage of using the Lagrange multiplier approach is that the variational procedure simultaneously determines both the equations of motion for the $N$ variables plus the $m$ constraint forces acting on the system.
+
+(check-05)=
+## Before you move on
+
+Which boundary term vanishes when the endpoints of a varied path are fixed?
+
+Next · [6. Lagrangian Dynamics](ch-06-lagrangian-dynamics.md)

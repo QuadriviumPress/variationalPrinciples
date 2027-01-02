@@ -9,7 +9,7 @@ label: ch-03-linear-oscillators
 
 # 3. Linear Oscillators
 
-[Exercises](#review-03-exercises) · [Summary](#review-03-summary)
+[Exercises](#review-03-exercises) · [Summary](#review-03-summary) · [Before you move on](#check-03)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -27,6 +27,7 @@ Oscillations are a ubiquitous feature in nature. Examples are periodic motion of
 
 3. The linear theory allows most problems to be solved explicitly in closed form. This is in contrast to non-linear system where the motion can be complicated and even chaotic as discussed in chapter $4$.
 
+(quick-review-1)=
 ## 3.2: Linear Restoring Forces
 
 An oscillatory system requires that there be a stable equilibrium about which the oscillations occur. Consider a conservative system with potential energy $U$ for which the force is given by
@@ -1762,3 +1763,10 @@ $$
 $$
 
 This applies to all forms of wave motion, including sound waves, water waves, electromagnetic waves, or matter waves.
+
+(check-03)=
+## Before you move on
+
+How would you distinguish underdamped and overdamped motion from a displacement graph?
+
+Next · [4. Nonlinear Systems and Chaos](ch-04-nonlinear-systems-and-chaos.md)

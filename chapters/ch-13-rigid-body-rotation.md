@@ -9,7 +9,7 @@ label: ch-13-rigid-body-rotation
 
 # 13. Rigid-body Rotation
 
-[Exercises](#review-13-exercises) · [Summary](#review-13-summary)
+[Exercises](#review-13-exercises) · [Summary](#review-13-summary) · [Before you move on](#check-13)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -2466,3 +2466,10 @@ The non-holonomic motion of rolling wheels was introduced, as well as the import
 ### Rotation of deformable bodies
 
 The complicated non-holonomic motion involving rotation of deformable bodies was introduced.
+
+(check-13)=
+## Before you move on
+
+Why might angular momentum point in a different direction from angular velocity?
+
+Next · [14. Coupled Linear Oscillators](ch-14-coupled-linear-oscillators.md)

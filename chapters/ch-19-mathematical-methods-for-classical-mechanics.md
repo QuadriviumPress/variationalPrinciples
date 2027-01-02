@@ -9,7 +9,7 @@ label: ch-19-mathematical-methods-for-classical-mechanics
 
 # 19. Mathematical Methods for Classical Mechanics
 
-[Problems 19.3](#review-19-19-3) · [Problems 19.4](#review-19-19-4) · [Exercises 19.5](#review-19-19-5) · [Exercises 19.7](#review-19-19-7)
+[Problems 19.3](#review-19-19-3) · [Problems 19.4](#review-19-19-4) · [Exercises 19.5](#review-19-19-5) · [Exercises 19.7](#review-19-19-7) · [Before you move on](#check-19)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -3261,3 +3261,8 @@ Thornton has expanded the outstanding collection of challenging problems in this
 [Vir15] E.G. Virga, Phys, Rev. **E91** (2015) 013203
 
 [Win67] A.T. Winfree, J. Theoretical Biology **16** (1967) 15
+
+(check-19)=
+## Before you move on
+
+Choose a mathematical method from this chapter and identify a mechanics problem where it simplifies the calculation.

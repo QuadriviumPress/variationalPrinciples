@@ -9,12 +9,15 @@ label: ch-01-a-brief-history-of-classical-mechanics
 
 # 1. A brief History of Classical Mechanics
 
+[1.1: Introduction](#topic-01-1) · [1.5: Variational methods in physics](#topic-01-5) · [1.6: The 20th Century Revolution in Physics](#topic-01-6) · [Before you move on](#check-01)
+
 ```{tip} As you read
 :class: qp-chapter
 
 Compare two historical descriptions of motion. Which quantities did each treat as the starting point for prediction?
 ```
 
+(topic-01-1)=
 ## 1.1: Introduction
 
 This chapter briefly reviews the historical evolution of classical mechanics since considerable insight can be gained from study of the history of science. There are two dramatically different approaches used in classical mechanics. The first is the vectorial approach of Newton which is based on vector quantities like momentum, force, and acceleration. The second is the analytical approach of {term}`Lagrange`, {term}`Euler`, Hamilton, and Jacobi, that is based on the concept of least action and variational calculus. The more intuitive Newtonian picture reigned supreme in classical mechanics until the start of the twentieth century. Variational principles, which were developed during the nineteenth century, never aroused much enthusiasm in scientific circles due to philosophical objections to the underlying concepts; this approach was merely tolerated as an efficient tool for exploiting classical mechanics. A dramatic advance in the philosophy of scientific thinking occurred at the start of the 20$^{th}$ century leading to widespread acceptance of the superiority of variational principles.
@@ -61,6 +64,7 @@ The Age of Enlightenment is a term used to describe a phase in Western philosoph
 Chronological roadmap of the parallel development of the Newtonian and Variational-principles approaches to classical mechanics.
 :::
 
+(topic-01-5)=
 ## 1.5: Variational methods in physics
 
 **Pierre de Fermat (1601-1665)** revived the principle of least time, which states that *light travels between two given points along the path of shortest time* and was used to derive Snell’s law in 1657. This enunciation of variational principles in physics played a key role in the historical development of the variational principle of least action that underlies the analytical formulations of classical mechanics.
@@ -107,6 +111,7 @@ The last two decades of the 19$^{th}$ century saw the culmination of classical p
 
 [^1-5-1]: {term}`Teleology` is any philosophical account that holds that final causes exist in nature, analogous to purposes found in human actions, nature inherently tends toward definite ends.
 
+(topic-01-6)=
 ## 1.6: The 20th Century Revolution in Physics
 
 The two greatest achievements of modern physics occurred in the beginning of the 20th century. The first was Einstein’s development of the Theory of Relativity; the Special Theory of Relativity in 1905 and the {term}`General Theory of Relativity` in 1915. This was followed in 1925 by the development of quantum mechanics.
@@ -126,3 +131,10 @@ The 2015 observation of gravitational waves is a remarkable recent confirmation 
 The focus of this book is to introduce the general principles of the mathematical variational principle approach, and its applications to classical mechanics. It will be shown that the variational principles, that were developed in classical mechanics, now play a crucial role in modern physics and mathematics, plus many other fields of science and technology.
 
 Excellent sources of information regarding the history of major players in the field of classical mechanics can be found on Wikipedia, and the book “Variational Principle of Mechanics” by Lanczos.[La49]
+
+(check-01)=
+## Before you move on
+
+Compare how two historical approaches describe the same mechanical motion.
+
+Next · [2. Review of Newtonian Mechanics](ch-02-review-of-newtonian-mechanics.md)

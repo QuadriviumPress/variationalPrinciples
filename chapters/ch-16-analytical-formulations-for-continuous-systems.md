@@ -9,7 +9,7 @@ label: ch-16-analytical-formulations-for-continuous-systems
 
 # 16. Analytical Formulations for Continuous Systems
 
-[Summary](#review-16-summary)
+[Summary](#review-16-summary) · [Before you move on](#check-16)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -984,3 +984,10 @@ where $\mu \boldsymbol{\nabla}^2\mathbf{v}$ is the viscosity drag term. The left
 The Reynolds number is a dimensionless number that characterizes the ratio of inertial forces to viscous forces in a viscous medium. The evolution of flow from laminar flow to turbulent flow, with increase of Reynolds number, was discussed.
 
 The classical mechanics of continuous fields encompasses a remarkably broad range of phenomena with important applications to laminar and turbulent fluid flow, gravitation, electromagnetism, relativity, and quantum fields.
+
+(check-16)=
+## Before you move on
+
+What changes when you replace a finite set of coordinates with a continuous field?
+
+Next · [17. Relativistic Mechanics](ch-17-relativistic-mechanics.md)

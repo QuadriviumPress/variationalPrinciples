@@ -9,7 +9,7 @@ label: ch-15-advanced-hamiltonian-mechanics
 
 # 15. Advanced Hamiltonian Mechanics
 
-[Exercises](#review-15-exercises) · [Summary](#review-15-summary)
+[Exercises](#review-15-exercises) · [Summary](#review-15-summary) · [Before you move on](#check-15)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -2672,3 +2672,10 @@ S(\mathbf{q},\mathbf{p},t) = \int^{t_2}_{t_1}L(\mathbf{q}, \mathbf{\dot{q}},t) d
 $$
 
 These functions are analogous to electric potential, in that the observables are derived by taking derivatives of the Lagrangian function $L(\mathbf{q}, \mathbf{\dot{q}},t)$ or the action functional $S(\mathbf{q},\mathbf{p},t)$. The Lagrangian formulation is more convenient for deriving the equations of motion for simple mechanical systems. The Hamiltonian formulation has a greater arsenal of techniques for solving complicated problems plus it uses the canonical variables $(q_i, p_i)$ which are the variables of choice for applications to quantum mechanics and statistical mechanics.
+
+(check-15)=
+## Before you move on
+
+How would you check whether a transformation is canonical?
+
+Next · [16. Analytical Formulations for Continuous Systems](ch-16-analytical-formulations-for-continuous-systems.md)

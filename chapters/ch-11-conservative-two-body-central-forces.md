@@ -9,7 +9,7 @@ label: ch-11-conservative-two-body-central-forces
 
 # 11. Conservative two-body Central Forces
 
-[Exercises](#review-11-exercises) · [Summary](#review-11-summary)
+[Exercises](#review-11-exercises) · [Summary](#review-11-summary) · [Before you move on](#check-11)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -2119,3 +2119,10 @@ $$
 ### Two-body kinematics
 
 The transformation from the center-of-momentum frame to laboratory frames of reference was introduced. Such transformations are used extensively in many fields of physics for theoretical modeling of scattering, and for analysis of experiment data.
+
+(check-11)=
+## Before you move on
+
+How does the reduced mass simplify a two-body problem?
+
+Next · [12. Non-inertial Reference Frames](ch-12-non-inertial-reference-frames.md)

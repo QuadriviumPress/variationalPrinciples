@@ -9,7 +9,7 @@ label: ch-12-non-inertial-reference-frames
 
 # 12. Non-inertial Reference Frames
 
-[Exercises](#review-12-exercises) · [Summary](#review-12-summary)
+[Exercises](#review-12-exercises) · [Summary](#review-12-summary) · [Before you move on](#check-12)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -1298,3 +1298,10 @@ It was shown that for non-inertial systems, identical equations of motion are de
 ### Terrestrial manifestations of rotation
 
 Examples of motion in rotating frames presented in the chapter included projectile motion with respect to the surface of the Earth, rotation alignment of nucleons in rotating nuclei, and weather phenomena.
+
+(check-12)=
+## Before you move on
+
+Which apparent forces depend on velocity in a rotating frame?
+
+Next · [13. Rigid-body Rotation](ch-13-rigid-body-rotation.md)

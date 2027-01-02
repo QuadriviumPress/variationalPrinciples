@@ -9,7 +9,7 @@ label: ch-06-lagrangian-dynamics
 
 # 6. Lagrangian Dynamics
 
-[Exercises](#review-06-exercises) · [Summary](#review-06-summary)
+[Exercises](#review-06-exercises) · [Summary](#review-06-summary) · [Before you move on](#check-06)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -1831,3 +1831,10 @@ Note that the generalized impulse $\tilde{Q}_{j}$ can be a translational impulse
 #### Comparison of Newtonian and Lagrangian mechanics:
 
 In contrast to Newtonian mechanics, which is based on knowing all the vector forces acting on a system, Lagrangian mechanics can derive the equations of motion using generalized coordinates without requiring knowledge of the constraint forces acting on the system. Lagrangian mechanics provides a remarkably powerful, and incredibly consistent, approach to solving for the equations of motion in classical mechanics which is especially powerful for handling systems that are subject to holonomic constraints.
+
+(check-06)=
+## Before you move on
+
+How can a choice of generalized coordinates eliminate a constraint force from the equations?
+
+Next · [7. Symmetries, Invariance and the Hamiltonian](ch-07-symmetries-invariance-and-the-hamiltonian.md)

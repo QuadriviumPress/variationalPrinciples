@@ -9,7 +9,7 @@ label: ch-07-symmetries-invariance-and-the-hamiltonian
 
 # 7. Symmetries, Invariance and the Hamiltonian
 
-[Exercises](#review-07-exercises) · [Summary](#review-07-summary)
+[Exercises](#review-07-exercises) · [Summary](#review-07-summary) · [Before you move on](#check-07)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -319,6 +319,7 @@ An interesting example of Noether’s theorem applies to diatomic molecules such
 An example of Noether’s theorem is in nuclear physics where some nuclei have a spheroidal shape similar to an american football or a rugby ball. This spheroidal shape has an axis of symmetry along the long axis. The Lagrangian is rotationally invariant about the symmetry axis resulting in the angular momentum about the symmetry axis being conserved in addition to conservation of the total angular momentum.
 ::::
 
+(quick-review-3)=
 ## 7.5: Cyclic Coordinates
 
 Translational and rotational invariance occurs when a system has a cyclic coordinate $q_{k}.$ *A cyclic coordinate is one that does not explicitly appear in the Lagrangian*. The term cyclic is a natural name when one has cylindrical or spherical symmetry. In Hamiltonian mechanics a cyclic coordinate often is called an *ignorable coordinate* . By virtue of Lagrange’s equations
@@ -1208,3 +1209,10 @@ The generalized energy, and corresponding Hamiltonian, equal the total energy if
 2) The**potential energy is not velocity dependent,**thus the terms $\frac{\partial U}{\partial \dot{q}_{i}}=0.$
 
 Chapter $8$ will introduce Hamiltonian mechanics that is built on the Hamiltonian, and chapter $15$ will explore applications of Hamiltonian mechanics.
+
+(check-07)=
+## Before you move on
+
+Which symmetry leads to conservation of angular momentum?
+
+Next · [8. Hamiltonian Mechanics](ch-08-hamiltonian-mechanics.md)

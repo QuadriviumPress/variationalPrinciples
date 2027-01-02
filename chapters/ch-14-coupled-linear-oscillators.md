@@ -9,7 +9,7 @@ label: ch-14-coupled-linear-oscillators
 
 # 14. Coupled Linear Oscillators
 
-[Exercises](#review-14-exercises) · [Summary](#review-14-summary)
+[Exercises](#review-14-exercises) · [Summary](#review-14-summary) · [Before you move on](#check-14)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -2298,3 +2298,10 @@ It was shown that linearly-damped coupled oscillator systems can be solved analy
 ### Collective synchronization of coupled oscillators
 
 The Kuramoto schematic phase model was used to illustrate how weak residual forces can cause collective synchronization of the motion of many coupled oscillators. This is applicable to many large coupled systems such as nuclei, molecules, and biological systems.
+
+(check-14)=
+## Before you move on
+
+How would you recognize a normal mode in a recording of coupled motion?
+
+Next · [15. Advanced Hamiltonian Mechanics](ch-15-advanced-hamiltonian-mechanics.md)

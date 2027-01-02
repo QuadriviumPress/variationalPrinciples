@@ -9,7 +9,7 @@ label: ch-09-hamiltons-action-principle
 
 # 9. Hamilton's Action Principle
 
-[Summary](#review-09-summary)
+[Summary](#review-09-summary) · [Before you move on](#check-09)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -630,3 +630,10 @@ It was shown that there is a continuum of equivalent standard Lagrangians that l
 ### Application of Hamilton’s Action Principle to mechanics
 
 The derivation of the equations of motion for any system can be separated into a hierarchical set of three stages in both sophistication and understanding. Variational principles are employed during the primary “action” stage and secondary “Hamilton/Lagrangian” stage to derive the required equations of motion, which then are solved during the third “equations-of-motion stage”. Hamilton’s Action Principle, is a scalar function that is the basis for deriving the Lagrangian and Hamiltonian functions. The primary “action stage” uses Hamilton’s Action functional, $S = \int^{t_f}_{t_i} L (\mathbf{q},\mathbf{\dot{q}},t) dt$ to derive the Lagrangian and Hamiltonian functionals that are based on Hamilton’s action functional and provide the most fundamental and sophisticated level of understanding. The second “Hamiltonian/Lagrangian stage” involves using the Lagrangian and Hamiltonian functionals to derive the equations of motion. The third “equations-of-motion stage” uses the derived equations of motion to solve for the motion subject to a given set of initial boundary conditions. The Newtonian mechanics approach bypasses the primary “action” stage, as well as the secondary “Hamiltonian/Lagrangian” stage. That is, Newtonian mechanics starts at the third “equations-of-motion” stage, which does not allow exploiting the considerable advantages provided by use of action, the Lagrangian, and the Hamiltonian. Newtonian mechanics requires that all the active forces be included when deriving the equations of motion, which involves dealing with vector quantities. This is in contrast to the action, Lagrangian, and Hamiltonian which are scalar functionals. Both the primary “action” stage, and the secondary “Lagrangian/Hamiltonian” stage, exploit the powerful arsenal of mathematical techniques that have been developed for exploiting variational principles.
+
+(check-09)=
+## Before you move on
+
+How would you test whether the action is stationary under a small path variation?
+
+Next · [10. Nonconservative Systems](ch-10-nonconservative-systems.md)
